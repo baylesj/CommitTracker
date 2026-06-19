@@ -1,0 +1,711 @@
+<svg width="4000" height="2000" viewBox="-0.025 -0.025 2.05 1.05" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    path {
+      fill: none;
+      stroke-linecap: round;
+      stroke-opacity: 0.4;
+    }
+
+    text {
+      text-anchor: middle;
+      alignment-baseline: hanging;
+    }
+  </style>
+  <g opacity="0.4">
+<path d="M0.687 0.716 Q0.880 0.752 0.993 0.666" stroke="hsl(0.0,100%,35%)" stroke-width="0.00110"></path>
+<path d="M0.687 0.716 Q0.845 0.667 0.783 0.579" stroke="hsl(0.0,100%,35%)" stroke-width="0.00151"></path>
+<path d="M0.687 0.716 Q0.638 0.781 0.754 0.819" stroke="hsl(0.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.993 0.666 Q0.751 0.695 0.754 0.819" stroke="hsl(0.0,100%,35%)" stroke-width="0.03084"></path>
+<path d="M0.993 0.666 Q1.009 0.589 0.861 0.564" stroke="hsl(0.0,100%,35%)" stroke-width="0.05006"></path>
+<path d="M0.993 0.666 Q1.181 0.609 1.111 0.505" stroke="hsl(0.0,100%,35%)" stroke-width="0.03723"></path>
+<path d="M0.993 0.666 Q0.888 0.285 0.121 0.253" stroke="hsl(0.0,100%,35%)" stroke-width="0.01853"></path>
+<path d="M0.993 0.666 Q0.859 0.626 0.752 0.682" stroke="hsl(0.0,100%,35%)" stroke-width="0.02218"></path>
+<path d="M0.993 0.666 Q0.766 0.419 0.233 0.475" stroke="hsl(0.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.993 0.666 Q1.062 0.315 0.392 0.205" stroke="hsl(0.0,100%,35%)" stroke-width="0.00877"></path>
+<path d="M0.993 0.666 Q0.989 0.241 0.159 0.150" stroke="hsl(0.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.993 0.666 Q0.958 0.580 0.783 0.579" stroke="hsl(0.0,100%,35%)" stroke-width="0.00476"></path>
+<path d="M0.993 0.666 Q1.071 0.369 0.508 0.266" stroke="hsl(0.0,100%,35%)" stroke-width="0.00075"></path>
+<path d="M0.993 0.666 Q0.905 0.297 0.165 0.258" stroke="hsl(0.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.993 0.666 Q0.857 0.633 0.762 0.692" stroke="hsl(0.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.783 0.579 Q0.834 0.587 0.861 0.564" stroke="hsl(0.0,100%,35%)" stroke-width="0.01986"></path>
+<path d="M0.783 0.579 Q0.887 0.313 0.392 0.205" stroke="hsl(0.0,100%,35%)" stroke-width="0.00592"></path>
+<path d="M0.783 0.579 Q0.818 0.664 0.993 0.666" stroke="hsl(0.0,100%,35%)" stroke-width="0.00534"></path>
+<path d="M0.783 0.579 Q1.006 0.607 1.111 0.505" stroke="hsl(0.0,100%,35%)" stroke-width="0.01510"></path>
+<path d="M0.783 0.579 Q0.576 0.693 0.754 0.819" stroke="hsl(0.0,100%,35%)" stroke-width="0.00163"></path>
+<path d="M0.783 0.579 Q0.814 0.239 0.159 0.150" stroke="hsl(0.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.783 0.579 Q0.684 0.624 0.752 0.682" stroke="hsl(0.0,100%,35%)" stroke-width="0.00168"></path>
+<path d="M0.783 0.579 Q0.713 0.283 0.121 0.253" stroke="hsl(0.0,100%,35%)" stroke-width="0.00552"></path>
+<path d="M0.783 0.579 Q0.625 0.628 0.687 0.716" stroke="hsl(0.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.783 0.579 Q0.648 0.544 0.550 0.602" stroke="hsl(0.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.783 0.579 Q0.591 0.417 0.233 0.475" stroke="hsl(0.0,100%,35%)" stroke-width="0.00145"></path>
+<path d="M0.783 0.579 Q0.886 0.214 0.198 0.084" stroke="hsl(0.0,100%,35%)" stroke-width="0.00099"></path>
+<path d="M0.783 0.579 Q0.611 0.370 0.167 0.408" stroke="hsl(0.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.754 0.819 Q0.996 0.790 0.993 0.666" stroke="hsl(0.0,100%,35%)" stroke-width="0.01963"></path>
+<path d="M0.754 0.819 Q1.065 0.439 0.392 0.205" stroke="hsl(0.0,100%,35%)" stroke-width="0.00354"></path>
+<path d="M0.754 0.819 Q0.890 0.409 0.121 0.253" stroke="hsl(0.0,100%,35%)" stroke-width="0.00581"></path>
+<path d="M0.754 0.819 Q1.012 0.713 0.861 0.564" stroke="hsl(0.0,100%,35%)" stroke-width="0.00441"></path>
+<path d="M0.754 0.819 Q1.184 0.733 1.111 0.505" stroke="hsl(0.0,100%,35%)" stroke-width="0.00813"></path>
+<path d="M0.754 0.819 Q0.768 0.543 0.233 0.475" stroke="hsl(0.0,100%,35%)" stroke-width="0.00134"></path>
+<path d="M0.754 0.819 Q0.862 0.750 0.752 0.682" stroke="hsl(0.0,100%,35%)" stroke-width="0.00151"></path>
+<path d="M0.754 0.819 Q0.961 0.705 0.783 0.579" stroke="hsl(0.0,100%,35%)" stroke-width="0.00110"></path>
+<path d="M0.754 0.819 Q0.992 0.365 0.159 0.150" stroke="hsl(0.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.754 0.819 Q0.884 0.701 0.683 0.612" stroke="hsl(0.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.754 0.819 Q1.201 0.832 1.323 0.617" stroke="hsl(0.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.754 0.819 Q0.989 0.503 0.425 0.319" stroke="hsl(0.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.754 0.819 Q0.789 0.496 0.167 0.408" stroke="hsl(0.0,100%,35%)" stroke-width="0.00058"></path>
+<path d="M0.631 0.734 Q0.831 0.687 0.783 0.579" stroke="hsl(0.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.631 0.734 Q0.866 0.772 0.993 0.666" stroke="hsl(0.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.631 0.734 Q0.882 0.695 0.861 0.564" stroke="hsl(0.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.463 0.611 Q0.700 0.667 0.861 0.564" stroke="hsl(0.0,100%,35%)" stroke-width="0.00186"></path>
+<path d="M0.463 0.611 Q0.872 0.687 1.111 0.505" stroke="hsl(0.0,100%,35%)" stroke-width="0.00331"></path>
+<path d="M0.463 0.611 Q0.579 0.363 0.121 0.253" stroke="hsl(0.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.463 0.611 Q0.649 0.659 0.783 0.579" stroke="hsl(0.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.861 0.564 Q1.034 0.584 1.111 0.505" stroke="hsl(0.0,100%,35%)" stroke-width="0.06690"></path>
+<path d="M0.861 0.564 Q0.846 0.641 0.993 0.666" stroke="hsl(0.0,100%,35%)" stroke-width="0.03845"></path>
+<path d="M0.861 0.564 Q0.604 0.670 0.754 0.819" stroke="hsl(0.0,100%,35%)" stroke-width="0.00563"></path>
+<path d="M0.861 0.564 Q0.740 0.260 0.121 0.253" stroke="hsl(0.0,100%,35%)" stroke-width="0.00999"></path>
+<path d="M0.861 0.564 Q0.915 0.291 0.392 0.205" stroke="hsl(0.0,100%,35%)" stroke-width="0.00116"></path>
+<path d="M0.861 0.564 Q0.811 0.556 0.783 0.579" stroke="hsl(0.0,100%,35%)" stroke-width="0.00854"></path>
+<path d="M0.861 0.564 Q0.923 0.344 0.508 0.266" stroke="hsl(0.0,100%,35%)" stroke-width="0.00064"></path>
+<path d="M0.861 0.564 Q0.618 0.394 0.233 0.475" stroke="hsl(0.0,100%,35%)" stroke-width="0.00279"></path>
+<path d="M0.861 0.564 Q0.712 0.601 0.752 0.682" stroke="hsl(0.0,100%,35%)" stroke-width="0.02195"></path>
+<path d="M0.861 0.564 Q0.841 0.216 0.159 0.150" stroke="hsl(0.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.861 0.564 Q0.709 0.608 0.762 0.692" stroke="hsl(0.0,100%,35%)" stroke-width="0.00331"></path>
+<path d="M0.861 0.564 Q0.639 0.347 0.167 0.408" stroke="hsl(0.0,100%,35%)" stroke-width="0.00064"></path>
+<path d="M0.861 0.564 Q1.050 0.683 1.323 0.617" stroke="hsl(0.0,100%,35%)" stroke-width="0.00070"></path>
+<path d="M1.111 0.505 Q0.923 0.562 0.993 0.666" stroke="hsl(0.0,100%,35%)" stroke-width="0.03171"></path>
+<path d="M1.111 0.505 Q0.939 0.485 0.861 0.564" stroke="hsl(0.0,100%,35%)" stroke-width="0.04727"></path>
+<path d="M1.111 0.505 Q0.817 0.181 0.121 0.253" stroke="hsl(0.0,100%,35%)" stroke-width="0.00308"></path>
+<path d="M1.111 0.505 Q0.789 0.522 0.752 0.682" stroke="hsl(0.0,100%,35%)" stroke-width="0.00482"></path>
+<path d="M1.111 0.505 Q0.681 0.590 0.754 0.819" stroke="hsl(0.0,100%,35%)" stroke-width="0.00447"></path>
+<path d="M1.111 0.505 Q0.919 0.137 0.159 0.150" stroke="hsl(0.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M1.111 0.505 Q0.992 0.211 0.392 0.205" stroke="hsl(0.0,100%,35%)" stroke-width="0.00151"></path>
+<path d="M1.111 0.505 Q0.702 0.428 0.463 0.611" stroke="hsl(0.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M1.111 0.505 Q0.696 0.314 0.233 0.475" stroke="hsl(0.0,100%,35%)" stroke-width="0.00070"></path>
+<path d="M1.111 0.505 Q0.888 0.476 0.783 0.579" stroke="hsl(0.0,100%,35%)" stroke-width="0.00337"></path>
+<path d="M1.111 0.505 Q0.811 0.473 0.683 0.612" stroke="hsl(0.0,100%,35%)" stroke-width="0.00052"></path>
+<path d="M1.111 0.505 Q0.716 0.268 0.167 0.408" stroke="hsl(0.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M1.111 0.505 Q1.128 0.603 1.323 0.617" stroke="hsl(0.0,100%,35%)" stroke-width="0.00116"></path>
+<path d="M1.111 0.505 Q0.991 0.112 0.198 0.084" stroke="hsl(0.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.121 0.253 Q0.295 0.283 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.04751"></path>
+<path d="M0.121 0.253 Q0.226 0.634 0.993 0.666" stroke="hsl(180.0,100%,35%)" stroke-width="0.01295"></path>
+<path d="M0.121 0.253 Q0.304 0.337 0.508 0.266" stroke="hsl(180.0,100%,35%)" stroke-width="0.01074"></path>
+<path d="M0.121 0.253 Q0.408 0.258 0.482 0.119" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.121 0.253 Q0.020 0.340 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.01556"></path>
+<path d="M0.121 0.253 Q-0.001 0.386 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.01893"></path>
+<path d="M0.121 0.253 Q0.116 0.345 0.295 0.367" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.121 0.253 Q0.191 0.548 0.783 0.579" stroke="hsl(180.0,100%,35%)" stroke-width="0.00116"></path>
+<path d="M0.121 0.253 Q0.242 0.557 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00842"></path>
+<path d="M0.121 0.253 Q0.171 0.331 0.335 0.324" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.121 0.253 Q0.222 0.209 0.159 0.150" stroke="hsl(180.0,100%,35%)" stroke-width="0.00650"></path>
+<path d="M0.121 0.253 Q-0.015 0.662 0.754 0.819" stroke="hsl(180.0,100%,35%)" stroke-width="0.00279"></path>
+<path d="M0.121 0.253 Q0.162 0.348 0.356 0.348" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.121 0.253 Q-0.035 0.472 0.358 0.596" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.121 0.253 Q0.415 0.292 0.555 0.157" stroke="hsl(180.0,100%,35%)" stroke-width="0.00070"></path>
+<path d="M0.121 0.253 Q0.864 0.379 1.273 0.044" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.121 0.253 Q0.361 0.185 0.281 0.053" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.121 0.253 Q0.414 0.577 1.111 0.505" stroke="hsl(180.0,100%,35%)" stroke-width="0.00180"></path>
+<path d="M0.121 0.253 Q0.332 0.216 0.307 0.105" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.121 0.253 Q0.126 0.359 0.333 0.380" stroke="hsl(180.0,100%,35%)" stroke-width="0.00116"></path>
+<path d="M0.121 0.253 Q0.234 0.345 0.439 0.310" stroke="hsl(180.0,100%,35%)" stroke-width="0.00337"></path>
+<path d="M0.121 0.253 Q0.071 0.385 0.317 0.438" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.121 0.253 Q0.093 0.594 0.752 0.682" stroke="hsl(180.0,100%,35%)" stroke-width="0.00052"></path>
+<path d="M0.121 0.253 Q0.176 0.344 0.366 0.337" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.121 0.253 Q0.514 0.130 0.360 -0.089" stroke="hsl(180.0,100%,35%)" stroke-width="0.00052"></path>
+<path d="M0.121 0.253 Q0.665 0.599 1.460 0.409" stroke="hsl(180.0,100%,35%)" stroke-width="0.00052"></path>
+<path d="M0.121 0.253 Q0.501 0.746 1.547 0.669" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.121 0.253 Q0.220 0.347 0.425 0.319" stroke="hsl(180.0,100%,35%)" stroke-width="0.00441"></path>
+<path d="M0.121 0.253 Q0.792 0.472 1.367 0.192" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.121 0.253 Q0.167 0.355 0.377 0.355" stroke="hsl(180.0,100%,35%)" stroke-width="0.00163"></path>
+<path d="M0.121 0.253 Q0.190 0.344 0.383 0.330" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.341 0.308 Q0.275 0.236 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M0.341 0.308 Q0.449 0.266 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.341 0.308 Q0.396 0.540 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.392 0.205 Q0.218 0.174 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.02369"></path>
+<path d="M0.392 0.205 Q0.117 0.262 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.01324"></path>
+<path d="M0.392 0.205 Q0.082 0.584 0.754 0.819" stroke="hsl(180.0,100%,35%)" stroke-width="0.00064"></path>
+<path d="M0.392 0.205 Q0.506 0.180 0.482 0.119" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.392 0.205 Q0.190 0.515 0.752 0.682" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.392 0.205 Q0.096 0.308 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.01301"></path>
+<path d="M0.392 0.205 Q0.401 0.258 0.508 0.266" stroke="hsl(180.0,100%,35%)" stroke-width="0.00441"></path>
+<path d="M0.392 0.205 Q0.339 0.478 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00116"></path>
+<path d="M0.392 0.205 Q0.961 0.301 1.273 0.044" stroke="hsl(180.0,100%,35%)" stroke-width="0.00174"></path>
+<path d="M0.392 0.205 Q0.319 0.130 0.159 0.150" stroke="hsl(180.0,100%,35%)" stroke-width="0.00180"></path>
+<path d="M0.392 0.205 Q0.324 0.555 0.993 0.666" stroke="hsl(180.0,100%,35%)" stroke-width="0.00418"></path>
+<path d="M0.392 0.205 Q0.259 0.269 0.356 0.348" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.392 0.205 Q0.511 0.498 1.111 0.505" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M0.392 0.205 Q0.890 0.393 1.367 0.192" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.392 0.205 Q0.331 0.267 0.439 0.310" stroke="hsl(180.0,100%,35%)" stroke-width="0.00261"></path>
+<path d="M0.392 0.205 Q0.289 0.470 0.783 0.579" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.392 0.205 Q0.392 0.105 0.198 0.084" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.392 0.205 Q0.586 0.203 0.625 0.108" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.392 0.205 Q0.808 0.010 0.520 -0.235" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.392 0.205 Q0.259 0.282 0.380 0.364" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.392 0.205 Q0.406 0.261 0.521 0.267" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.392 0.205 Q0.512 0.213 0.555 0.157" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.233 0.475 Q0.529 0.372 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00354"></path>
+<path d="M0.233 0.475 Q0.355 0.342 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00494"></path>
+<path d="M0.233 0.475 Q0.254 0.429 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00964"></path>
+<path d="M0.233 0.475 Q0.460 0.723 0.993 0.666" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.233 0.475 Q0.468 0.434 0.439 0.310" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.233 0.475 Q1.098 0.468 1.273 0.044" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M0.233 0.475 Q0.456 0.298 0.159 0.150" stroke="hsl(180.0,100%,35%)" stroke-width="0.00099"></path>
+<path d="M0.233 0.475 Q0.425 0.637 0.783 0.579" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.233 0.475 Q0.528 0.272 0.198 0.084" stroke="hsl(180.0,100%,35%)" stroke-width="0.00093"></path>
+<path d="M0.233 0.475 Q0.476 0.645 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00238"></path>
+<path d="M0.233 0.475 Q0.327 0.683 0.752 0.682" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.233 0.475 Q0.359 0.447 0.333 0.380" stroke="hsl(180.0,100%,35%)" stroke-width="0.00052"></path>
+<path d="M0.233 0.475 Q0.218 0.751 0.754 0.819" stroke="hsl(180.0,100%,35%)" stroke-width="0.00105"></path>
+<path d="M0.233 0.475 Q0.665 0.764 1.323 0.617" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M0.233 0.475 Q1.026 0.561 1.367 0.192" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.233 0.475 Q0.648 0.665 1.111 0.505" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.233 0.475 Q0.424 0.432 0.383 0.330" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.233 0.475 Q0.199 0.560 0.358 0.596" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.167 0.408 Q0.443 0.351 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.01347"></path>
+<path d="M0.167 0.408 Q0.269 0.321 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00755"></path>
+<path d="M0.167 0.408 Q1.012 0.448 1.273 0.044" stroke="hsl(180.0,100%,35%)" stroke-width="0.00226"></path>
+<path d="M0.167 0.408 Q0.374 0.702 0.993 0.666" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.167 0.408 Q0.147 0.455 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.01388"></path>
+<path d="M0.167 0.408 Q0.132 0.731 0.754 0.819" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.167 0.408 Q0.432 0.479 0.627 0.366" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.167 0.408 Q0.370 0.277 0.159 0.150" stroke="hsl(180.0,100%,35%)" stroke-width="0.00180"></path>
+<path d="M0.167 0.408 Q0.562 0.645 1.111 0.505" stroke="hsl(180.0,100%,35%)" stroke-width="0.00087"></path>
+<path d="M0.167 0.408 Q0.390 0.625 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.167 0.408 Q0.368 0.415 0.425 0.319" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.167 0.408 Q0.240 0.662 0.752 0.682" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.167 0.408 Q0.579 0.744 1.323 0.617" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.167 0.408 Q0.463 0.268 0.253 0.093" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.167 0.408 Q0.315 0.424 0.377 0.355" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.597 0.125 Q0.257 0.094 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.597 0.125 Q0.432 0.124 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.496 0.435 Q0.628 0.299 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.041 0.442 Q0.232 0.363 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.159 0.150 Q-0.064 0.327 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00436"></path>
+<path d="M0.159 0.150 Q0.800 0.320 1.273 0.044" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M0.159 0.150 Q0.057 0.194 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00499"></path>
+<path d="M0.159 0.150 Q0.232 0.224 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00482"></path>
+<path d="M0.159 0.150 Q-0.044 0.281 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00267"></path>
+<path d="M0.159 0.150 Q0.163 0.575 0.993 0.666" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.159 0.150 Q0.179 0.498 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.159 0.150 Q0.156 0.288 0.425 0.319" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.159 0.150 Q0.103 0.296 0.377 0.355" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.281 0.053 Q0.216 0.151 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00174"></path>
+<path d="M0.281 0.053 Q0.147 0.502 0.993 0.666" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.281 0.053 Q0.041 0.121 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M0.281 0.053 Q-0.080 0.255 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.281 0.053 Q0.225 0.205 0.508 0.266" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.281 0.053 Q0.335 0.445 1.111 0.505" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.281 0.053 Q0.163 0.425 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.281 0.053 Q0.112 0.416 0.783 0.579" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.752 0.682 Q0.885 0.723 0.993 0.666" stroke="hsl(0.0,100%,35%)" stroke-width="0.00865"></path>
+<path d="M0.752 0.682 Q0.901 0.645 0.861 0.564" stroke="hsl(0.0,100%,35%)" stroke-width="0.01684"></path>
+<path d="M0.752 0.682 Q0.954 0.372 0.392 0.205" stroke="hsl(0.0,100%,35%)" stroke-width="0.00070"></path>
+<path d="M0.752 0.682 Q1.073 0.665 1.111 0.505" stroke="hsl(0.0,100%,35%)" stroke-width="0.00697"></path>
+<path d="M0.752 0.682 Q0.644 0.751 0.754 0.819" stroke="hsl(0.0,100%,35%)" stroke-width="0.00128"></path>
+<path d="M0.752 0.682 Q0.665 0.589 0.463 0.611" stroke="hsl(0.0,100%,35%)" stroke-width="0.00302"></path>
+<path d="M0.752 0.682 Q0.780 0.341 0.121 0.253" stroke="hsl(0.0,100%,35%)" stroke-width="0.00075"></path>
+<path d="M0.752 0.682 Q0.658 0.475 0.233 0.475" stroke="hsl(0.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.752 0.682 Q0.851 0.637 0.783 0.579" stroke="hsl(0.0,100%,35%)" stroke-width="0.00151"></path>
+<path d="M0.752 0.682 Q0.749 0.689 0.762 0.692" stroke="hsl(0.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.752 0.682 Q1.090 0.764 1.323 0.617" stroke="hsl(0.0,100%,35%)" stroke-width="0.00070"></path>
+<path d="M0.752 0.682 Q0.679 0.429 0.167 0.408" stroke="hsl(0.0,100%,35%)" stroke-width="0.00081"></path>
+<path d="M0.198 0.084 Q0.198 0.183 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00436"></path>
+<path d="M0.198 0.084 Q-0.098 0.287 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00430"></path>
+<path d="M0.198 0.084 Q0.145 0.457 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00494"></path>
+<path d="M0.198 0.084 Q0.271 0.060 0.241 0.020" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M0.198 0.084 Q0.129 0.534 0.993 0.666" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.198 0.084 Q0.264 0.085 0.281 0.053" stroke="hsl(180.0,100%,35%)" stroke-width="0.00964"></path>
+<path d="M0.198 0.084 Q-0.004 0.494 0.752 0.682" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.198 0.084 Q-0.112 0.563 0.754 0.819" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.198 0.084 Q0.024 0.153 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.198 0.084 Q0.317 0.477 1.111 0.505" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.198 0.084 Q0.094 0.448 0.783 0.579" stroke="hsl(180.0,100%,35%)" stroke-width="0.00203"></path>
+<path d="M0.198 0.084 Q0.261 0.093 0.293 0.064" stroke="hsl(180.0,100%,35%)" stroke-width="0.00308"></path>
+<path d="M0.198 0.084 Q-0.077 0.240 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.683 0.612 Q0.759 0.615 0.783 0.579" stroke="hsl(0.0,100%,35%)" stroke-width="0.00064"></path>
+<path d="M0.683 0.612 Q0.552 0.730 0.754 0.819" stroke="hsl(0.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.683 0.612 Q0.982 0.644 1.111 0.505" stroke="hsl(0.0,100%,35%)" stroke-width="0.00192"></path>
+<path d="M0.683 0.612 Q0.810 0.624 0.861 0.564" stroke="hsl(0.0,100%,35%)" stroke-width="0.00261"></path>
+<path d="M0.683 0.612 Q0.999 0.742 1.323 0.617" stroke="hsl(0.0,100%,35%)" stroke-width="0.00064"></path>
+<path d="M1.323 0.617 Q1.134 0.498 0.861 0.564" stroke="hsl(0.0,100%,35%)" stroke-width="0.00436"></path>
+<path d="M1.323 0.617 Q1.306 0.518 1.111 0.505" stroke="hsl(0.0,100%,35%)" stroke-width="0.00772"></path>
+<path d="M1.323 0.617 Q0.877 0.604 0.754 0.819" stroke="hsl(0.0,100%,35%)" stroke-width="0.00052"></path>
+<path d="M1.323 0.617 Q0.985 0.535 0.752 0.682" stroke="hsl(0.0,100%,35%)" stroke-width="0.00052"></path>
+<path d="M1.323 0.617 Q1.013 0.194 0.121 0.253" stroke="hsl(0.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M1.323 0.617 Q0.891 0.328 0.233 0.475" stroke="hsl(0.0,100%,35%)" stroke-width="0.00081"></path>
+<path d="M1.323 0.617 Q1.114 0.150 0.159 0.150" stroke="hsl(0.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M1.323 0.617 Q1.007 0.486 0.683 0.612" stroke="hsl(0.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M1.323 0.617 Q0.912 0.281 0.167 0.408" stroke="hsl(0.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.333 0.380 Q0.207 0.407 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00325"></path>
+<path d="M0.333 0.380 Q0.328 0.274 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00639"></path>
+<path d="M0.333 0.380 Q0.503 0.304 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00110"></path>
+<path d="M0.333 0.380 Q0.227 0.361 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00215"></path>
+<path d="M0.333 0.380 Q0.430 0.230 0.159 0.150" stroke="hsl(180.0,100%,35%)" stroke-width="0.00070"></path>
+<path d="M0.333 0.380 Q0.450 0.578 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M0.333 0.380 Q0.622 0.598 1.111 0.505" stroke="hsl(180.0,100%,35%)" stroke-width="0.00070"></path>
+<path d="M0.333 0.380 Q1.000 0.493 1.367 0.192" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.333 0.380 Q0.346 0.285 0.165 0.258" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.425 0.319 Q0.500 0.255 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.425 0.319 Q0.326 0.225 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00122"></path>
+<path d="M0.425 0.319 Q0.225 0.312 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00105"></path>
+<path d="M0.380 0.364 Q0.339 0.257 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00209"></path>
+<path d="M0.380 0.364 Q0.514 0.287 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00064"></path>
+<path d="M0.380 0.364 Q0.218 0.390 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.380 0.364 Q0.238 0.344 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.380 0.364 Q0.203 0.666 0.754 0.819" stroke="hsl(180.0,100%,35%)" stroke-width="0.00064"></path>
+<path d="M0.439 0.310 Q0.326 0.218 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.02770"></path>
+<path d="M0.439 0.310 Q0.500 0.248 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.01905"></path>
+<path d="M0.439 0.310 Q0.431 0.599 0.993 0.666" stroke="hsl(180.0,100%,35%)" stroke-width="0.00192"></path>
+<path d="M0.439 0.310 Q0.224 0.305 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00674"></path>
+<path d="M0.439 0.310 Q0.619 0.542 1.111 0.505" stroke="hsl(180.0,100%,35%)" stroke-width="0.00575"></path>
+<path d="M0.439 0.310 Q0.427 0.174 0.159 0.150" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.439 0.310 Q0.396 0.513 0.783 0.579" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M0.439 0.310 Q0.297 0.559 0.752 0.682" stroke="hsl(180.0,100%,35%)" stroke-width="0.00064"></path>
+<path d="M0.439 0.310 Q0.613 0.223 0.482 0.119" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.439 0.310 Q0.447 0.522 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00087"></path>
+<path d="M0.439 0.310 Q0.366 0.325 0.380 0.364" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.439 0.310 Q0.204 0.351 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00459"></path>
+<path d="M0.439 0.310 Q0.509 0.302 0.508 0.266" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.439 0.310 Q0.514 0.305 0.521 0.267" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.439 0.310 Q0.189 0.627 0.754 0.819" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.253 0.093 Q0.233 0.177 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00174"></path>
+<path d="M0.253 0.093 Q0.059 0.147 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00105"></path>
+<path d="M0.253 0.093 Q-0.042 0.234 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00064"></path>
+<path d="M0.253 0.093 Q0.160 0.103 0.159 0.150" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.253 0.093 Q-0.063 0.280 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M1.273 0.044 Q0.705 -0.052 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00569"></path>
+<path d="M1.273 0.044 Q0.530 -0.082 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00366"></path>
+<path d="M1.273 0.044 Q0.429 0.005 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00232"></path>
+<path d="M1.273 0.044 Q0.409 0.052 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00203"></path>
+<path d="M1.273 0.044 Q0.714 0.002 0.508 0.266" stroke="hsl(180.0,100%,35%)" stroke-width="0.00238"></path>
+<path d="M1.273 0.044 Q0.636 0.299 0.993 0.666" stroke="hsl(180.0,100%,35%)" stroke-width="0.00052"></path>
+<path d="M1.273 0.044 Q0.652 0.222 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M1.273 0.044 Q0.824 0.242 1.111 0.505" stroke="hsl(180.0,100%,35%)" stroke-width="0.00052"></path>
+<path d="M1.273 0.044 Q0.632 -0.126 0.159 0.150" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M1.273 0.044 Q1.202 0.137 1.367 0.192" stroke="hsl(180.0,100%,35%)" stroke-width="0.00151"></path>
+<path d="M1.273 0.044 Q0.704 -0.151 0.198 0.084" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M1.367 0.192 Q0.879 0.057 0.508 0.266" stroke="hsl(180.0,100%,35%)" stroke-width="0.00087"></path>
+<path d="M1.367 0.192 Q0.870 0.003 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00151"></path>
+<path d="M1.367 0.192 Q0.797 -0.071 0.159 0.150" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M1.367 0.192 Q0.801 0.354 0.993 0.666" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M1.367 0.192 Q0.594 0.060 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00081"></path>
+<path d="M1.367 0.192 Q0.696 -0.027 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00558"></path>
+<path d="M1.367 0.192 Q0.559 0.383 0.754 0.819" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M1.367 0.192 Q0.574 0.107 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00157"></path>
+<path d="M1.367 0.192 Q0.989 0.297 1.111 0.505" stroke="hsl(180.0,100%,35%)" stroke-width="0.00070"></path>
+<path d="M1.367 0.192 Q0.817 0.277 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00052"></path>
+<path d="M1.367 0.192 Q0.667 0.314 0.752 0.682" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M1.367 0.192 Q1.439 0.100 1.273 0.044" stroke="hsl(180.0,100%,35%)" stroke-width="0.00366"></path>
+<path d="M0.319 0.629 Q0.521 0.401 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00203"></path>
+<path d="M0.319 0.629 Q0.642 0.705 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00116"></path>
+<path d="M0.319 0.629 Q1.065 0.747 1.460 0.409" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.319 0.629 Q0.420 0.488 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.335 0.324 Q0.285 0.246 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00267"></path>
+<path d="M0.335 0.324 Q0.459 0.276 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.335 0.324 Q0.390 0.627 0.993 0.666" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.335 0.324 Q0.163 0.379 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.407 0.433 Q0.408 0.286 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.407 0.433 Q0.286 0.419 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.555 0.157 Q0.261 0.118 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00650"></path>
+<path d="M0.555 0.157 Q0.435 0.148 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00604"></path>
+<path d="M0.555 0.157 Q0.139 0.252 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00215"></path>
+<path d="M0.555 0.157 Q0.374 0.210 0.439 0.310" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M0.377 0.355 Q0.209 0.386 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.377 0.355 Q0.331 0.253 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00238"></path>
+<path d="M0.377 0.355 Q0.230 0.340 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00256"></path>
+<path d="M0.377 0.355 Q0.452 0.557 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.377 0.355 Q0.432 0.209 0.159 0.150" stroke="hsl(180.0,100%,35%)" stroke-width="0.00093"></path>
+<path d="M0.508 0.266 Q0.499 0.212 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00784"></path>
+<path d="M0.508 0.266 Q0.431 0.563 0.993 0.666" stroke="hsl(180.0,100%,35%)" stroke-width="0.00563"></path>
+<path d="M0.508 0.266 Q0.446 0.486 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00105"></path>
+<path d="M0.508 0.266 Q0.224 0.269 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00064"></path>
+<path d="M0.508 0.266 Q0.997 0.401 1.367 0.192" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.508 0.266 Q0.325 0.182 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00517"></path>
+<path d="M0.508 0.266 Q0.203 0.315 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00093"></path>
+<path d="M0.508 0.266 Q0.297 0.523 0.752 0.682" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.508 0.266 Q0.618 0.506 1.111 0.505" stroke="hsl(180.0,100%,35%)" stroke-width="0.00052"></path>
+<path d="M0.508 0.266 Q0.424 0.276 0.425 0.319" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.508 0.266 Q0.366 0.277 0.356 0.348" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.331 0.417 Q0.235 0.427 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.405 0.277 Q0.283 0.208 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00348"></path>
+<path d="M0.405 0.277 Q0.457 0.238 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00343"></path>
+<path d="M0.405 0.277 Q0.388 0.589 0.993 0.666" stroke="hsl(180.0,100%,35%)" stroke-width="0.00145"></path>
+<path d="M0.405 0.277 Q0.161 0.342 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00093"></path>
+<path d="M0.405 0.277 Q0.323 0.315 0.380 0.364" stroke="hsl(180.0,100%,35%)" stroke-width="0.00058"></path>
+<path d="M0.405 0.277 Q0.384 0.164 0.159 0.150" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.165 0.258 Q0.322 0.277 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00209"></path>
+<path d="M0.165 0.258 Q0.261 0.339 0.439 0.310" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.165 0.258 Q0.147 0.247 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00389"></path>
+<path d="M0.165 0.258 Q0.218 0.542 0.783 0.579" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.165 0.258 Q0.046 0.334 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00087"></path>
+<path d="M0.165 0.258 Q0.441 0.571 1.111 0.505" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.165 0.258 Q0.011 0.656 0.754 0.819" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.165 0.258 Q0.253 0.628 0.993 0.666" stroke="hsl(180.0,100%,35%)" stroke-width="0.00261"></path>
+<path d="M0.165 0.258 Q0.269 0.551 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M0.165 0.258 Q0.119 0.588 0.752 0.682" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.165 0.258 Q0.026 0.380 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.165 0.258 Q0.032 0.494 0.463 0.611" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.165 0.258 Q0.246 0.341 0.425 0.319" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.762 0.692 Q0.898 0.725 0.993 0.666" stroke="hsl(0.0,100%,35%)" stroke-width="0.00209"></path>
+<path d="M0.762 0.692 Q0.657 0.754 0.754 0.819" stroke="hsl(0.0,100%,35%)" stroke-width="0.00087"></path>
+<path d="M0.762 0.692 Q1.086 0.668 1.111 0.505" stroke="hsl(0.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.762 0.692 Q0.914 0.648 0.861 0.564" stroke="hsl(0.0,100%,35%)" stroke-width="0.00203"></path>
+<path d="M0.762 0.692 Q0.765 0.685 0.752 0.682" stroke="hsl(0.0,100%,35%)" stroke-width="0.00099"></path>
+<path d="M0.321 0.249 Q0.218 0.211 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00157"></path>
+<path d="M0.321 0.249 Q0.331 0.303 0.439 0.310" stroke="hsl(180.0,100%,35%)" stroke-width="0.00134"></path>
+<path d="M0.321 0.249 Q0.117 0.298 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M0.321 0.249 Q0.511 0.535 1.111 0.505" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M1.465 0.456 Q1.336 0.579 1.547 0.669" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M1.465 0.456 Q1.499 0.431 1.460 0.409" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M1.465 0.456 Q0.955 0.085 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M1.547 0.669 Q1.272 0.557 0.993 0.666" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M1.460 0.409 Q0.916 0.063 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00296"></path>
+<path d="M1.460 0.409 Q1.296 0.557 1.547 0.669" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M1.460 0.409 Q1.425 0.434 1.465 0.456" stroke="hsl(180.0,100%,35%)" stroke-width="0.00116"></path>
+<path d="M1.460 0.409 Q1.037 0.367 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M1.460 0.409 Q0.814 0.151 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00174"></path>
+<path d="M1.460 0.409 Q1.371 0.326 1.189 0.351" stroke="hsl(180.0,100%,35%)" stroke-width="0.00058"></path>
+<path d="M1.460 0.409 Q1.467 0.366 1.385 0.353" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M1.460 0.409 Q0.794 0.197 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M1.460 0.409 Q1.377 0.407 1.355 0.447" stroke="hsl(180.0,100%,35%)" stroke-width="0.00058"></path>
+<path d="M1.460 0.409 Q1.593 0.392 1.589 0.324" stroke="hsl(180.0,100%,35%)" stroke-width="0.00058"></path>
+<path d="M1.460 0.409 Q1.530 0.500 1.722 0.486" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M1.460 0.409 Q1.626 0.443 1.729 0.369" stroke="hsl(180.0,100%,35%)" stroke-width="0.00052"></path>
+<path d="M0.295 0.367 Q0.299 0.275 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00209"></path>
+<path d="M0.295 0.367 Q0.474 0.305 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00081"></path>
+<path d="M0.295 0.367 Q0.281 0.554 0.644 0.602" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.295 0.367 Q0.198 0.362 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.717 0.195 Q0.547 0.135 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00163"></path>
+<path d="M0.717 0.195 Q0.373 0.105 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00174"></path>
+<path d="M0.717 0.195 Q0.413 0.212 0.380 0.364" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.717 0.195 Q0.251 0.238 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00099"></path>
+<path d="M0.521 0.267 Q0.507 0.210 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00389"></path>
+<path d="M0.521 0.267 Q0.332 0.180 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00377"></path>
+<path d="M0.521 0.267 Q0.373 0.287 0.380 0.364" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.521 0.267 Q0.210 0.314 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00075"></path>
+<path d="M0.511 0.396 Q0.309 0.380 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.350 0.122 Q0.306 0.172 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.427 0.411 Q0.400 0.271 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.427 0.411 Q0.575 0.301 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.482 0.119 Q0.368 0.144 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00662"></path>
+<path d="M0.482 0.119 Q0.194 0.114 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00290"></path>
+<path d="M0.482 0.119 Q0.093 0.201 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.356 0.348 Q0.489 0.284 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00290"></path>
+<path d="M0.356 0.348 Q0.315 0.254 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00697"></path>
+<path d="M0.356 0.348 Q0.213 0.341 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00192"></path>
+<path d="M0.356 0.348 Q0.608 0.578 1.111 0.505" stroke="hsl(180.0,100%,35%)" stroke-width="0.00058"></path>
+<path d="M0.356 0.348 Q0.436 0.557 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.356 0.348 Q0.414 0.348 0.425 0.319" stroke="hsl(180.0,100%,35%)" stroke-width="0.00192"></path>
+<path d="M0.356 0.348 Q0.193 0.387 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.356 0.348 Q0.178 0.663 0.754 0.819" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.356 0.348 Q0.498 0.338 0.508 0.266" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.356 0.348 Q0.361 0.356 0.377 0.355" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.295 0.132 Q0.111 0.158 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00087"></path>
+<path d="M0.295 0.132 Q0.286 0.188 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00064"></path>
+<path d="M0.295 0.132 Q-0.010 0.291 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.307 0.105 Q0.096 0.142 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00616"></path>
+<path d="M0.307 0.105 Q-0.026 0.275 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00087"></path>
+<path d="M0.307 0.105 Q0.209 0.234 0.439 0.310" stroke="hsl(180.0,100%,35%)" stroke-width="0.00105"></path>
+<path d="M0.307 0.105 Q0.270 0.172 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00389"></path>
+<path d="M0.175 -0.012 Q0.111 0.140 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.175 -0.012 Q-0.064 0.110 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.588 0.432 Q0.672 0.279 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.588 0.432 Q0.611 0.341 0.439 0.310" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.317 0.438 Q0.367 0.306 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.366 0.337 Q0.311 0.246 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00354"></path>
+<path d="M0.366 0.337 Q0.485 0.276 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00256"></path>
+<path d="M0.366 0.337 Q0.424 0.338 0.439 0.310" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.366 0.337 Q0.189 0.379 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00070"></path>
+<path d="M0.264 0.031 Q0.136 0.417 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00070"></path>
+<path d="M0.264 0.031 Q0.015 0.113 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00110"></path>
+<path d="M0.264 0.031 Q-0.013 0.454 0.752 0.682" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.264 0.031 Q0.189 0.143 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00105"></path>
+<path d="M0.264 0.031 Q0.128 0.205 0.439 0.310" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.338 0.140 Q0.313 0.183 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.293 0.086 Q0.073 0.135 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.293 0.086 Q0.248 0.165 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00070"></path>
+<path d="M0.293 0.086 Q-0.048 0.268 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.430 0.244 Q0.443 0.216 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.430 0.244 Q0.268 0.186 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00064"></path>
+<path d="M0.430 0.244 Q0.389 0.490 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.430 0.244 Q0.146 0.320 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00070"></path>
+<path d="M0.149 0.130 Q0.211 0.216 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00070"></path>
+<path d="M0.149 0.130 Q-0.065 0.273 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.149 0.130 Q0.142 0.567 0.993 0.666" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.149 0.130 Q0.037 0.186 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00064"></path>
+<path d="M0.448 0.368 Q0.551 0.275 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00116"></path>
+<path d="M0.448 0.368 Q0.377 0.245 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00116"></path>
+<path d="M0.448 0.368 Q0.423 0.347 0.377 0.355" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.383 0.330 Q0.607 0.563 1.111 0.505" stroke="hsl(180.0,100%,35%)" stroke-width="0.00093"></path>
+<path d="M0.383 0.330 Q0.313 0.239 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00174"></path>
+<path d="M0.383 0.330 Q0.412 0.333 0.425 0.319" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.383 0.330 Q0.212 0.326 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.383 0.330 Q0.435 0.543 0.861 0.564" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.383 0.330 Q0.354 0.334 0.356 0.348" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M1.589 0.324 Q1.456 0.341 1.460 0.409" stroke="hsl(180.0,100%,35%)" stroke-width="0.00128"></path>
+<path d="M1.589 0.324 Q0.810 0.082 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M1.589 0.324 Q1.622 0.375 1.729 0.369" stroke="hsl(180.0,100%,35%)" stroke-width="0.00064"></path>
+<path d="M0.182 0.115 Q0.041 0.172 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.107 0.441 Q0.143 0.484 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.603 0.583 Q0.747 0.625 0.861 0.564" stroke="hsl(0.0,100%,35%)" stroke-width="0.00105"></path>
+<path d="M0.603 0.583 Q0.919 0.645 1.111 0.505" stroke="hsl(0.0,100%,35%)" stroke-width="0.00093"></path>
+<path d="M0.603 0.583 Q0.626 0.321 0.121 0.253" stroke="hsl(0.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.603 0.583 Q0.697 0.617 0.783 0.579" stroke="hsl(0.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.603 0.583 Q0.525 0.408 0.167 0.408" stroke="hsl(0.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.340 0.588 Q0.499 0.377 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.611 0.712 Q0.804 0.680 0.783 0.579" stroke="hsl(0.0,100%,35%)" stroke-width="0.00093"></path>
+<path d="M0.611 0.712 Q0.702 0.732 0.762 0.692" stroke="hsl(0.0,100%,35%)" stroke-width="0.00070"></path>
+<path d="M0.611 0.712 Q0.705 0.725 0.752 0.682" stroke="hsl(0.0,100%,35%)" stroke-width="0.00343"></path>
+<path d="M0.385 0.749 Q0.650 0.448 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.385 0.749 Q0.824 0.478 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.363 -0.251 Q-0.161 -0.048 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.625 0.108 Q0.257 0.080 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00314"></path>
+<path d="M0.625 0.108 Q0.432 0.110 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00366"></path>
+<path d="M0.625 0.108 Q0.545 0.085 0.482 0.119" stroke="hsl(180.0,100%,35%)" stroke-width="0.00197"></path>
+<path d="M0.625 0.108 Q0.156 0.167 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.499 0.100 Q0.362 0.131 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00052"></path>
+<path d="M0.499 0.100 Q0.188 0.101 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.499 0.100 Q0.376 0.188 0.521 0.267" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.499 0.100 Q0.229 0.208 0.380 0.364" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.385 0.420 Q0.436 0.362 0.335 0.324" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.385 0.420 Q0.386 0.283 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.581 0.329 Q0.587 0.229 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.581 0.329 Q0.290 0.333 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.335 0.442 Q0.430 0.383 0.335 0.324" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.335 0.442 Q0.481 0.261 0.159 0.150" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.335 0.442 Q0.258 0.438 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00081"></path>
+<path d="M0.335 0.442 Q0.380 0.305 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00075"></path>
+<path d="M1.135 0.929 Q1.239 0.683 0.783 0.579" stroke="hsl(0.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.978 0.738 Q1.043 0.705 0.993 0.666" stroke="hsl(0.0,100%,35%)" stroke-width="0.00064"></path>
+<path d="M0.306 0.412 Q0.341 0.296 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.306 0.412 Q0.515 0.326 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.306 0.412 Q0.219 0.429 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M1.355 0.447 Q1.437 0.449 1.460 0.409" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M1.355 0.447 Q0.792 0.190 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M1.722 0.486 Q1.652 0.395 1.460 0.409" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M1.729 0.369 Q1.562 0.336 1.460 0.409" stroke="hsl(180.0,100%,35%)" stroke-width="0.00110"></path>
+<path d="M1.729 0.369 Q0.917 0.077 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M1.729 0.369 Q0.896 0.123 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M1.729 0.369 Q1.480 0.333 1.355 0.447" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M1.729 0.369 Q1.695 0.319 1.589 0.324" stroke="hsl(180.0,100%,35%)" stroke-width="0.00052"></path>
+<path d="M1.227 0.249 Q0.845 0.060 0.392 0.205" stroke="hsl(0.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M1.227 0.249 Q0.964 0.354 1.111 0.505" stroke="hsl(0.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.283 0.109 Q0.087 0.149 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00070"></path>
+<path d="M0.283 0.109 Q0.262 0.179 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00058"></path>
+<path d="M0.283 0.109 Q0.200 0.241 0.439 0.310" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.126 0.119 Q0.087 0.480 0.783 0.579" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.126 0.119 Q0.256 0.117 0.281 0.053" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M0.095 0.329 Q0.047 0.430 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.439 -0.010 Q0.069 0.058 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.360 0.689 Q0.589 0.423 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.242 0.119 Q0.249 0.192 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.367 -0.129 Q-0.062 0.013 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.306 0.421 Q0.348 0.300 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00052"></path>
+<path d="M0.357 0.444 Q0.392 0.301 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.357 0.444 Q0.567 0.331 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.174 0.122 Q0.043 0.177 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00058"></path>
+<path d="M0.174 0.122 Q-0.078 0.311 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.621 0.841 Q0.912 0.742 0.783 0.579" stroke="hsl(0.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.621 0.841 Q0.963 0.751 0.861 0.564" stroke="hsl(0.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.339 0.480 Q0.412 0.323 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.554 0.361 Q0.424 0.220 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.554 0.361 Q0.523 0.314 0.425 0.319" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.303 0.474 Q0.389 0.327 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.303 0.474 Q0.564 0.357 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.216 0.412 Q0.174 0.447 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.576 0.389 Q0.457 0.230 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.576 0.389 Q0.570 0.322 0.439 0.310" stroke="hsl(180.0,100%,35%)" stroke-width="0.00046"></path>
+<path d="M0.576 0.389 Q0.498 0.325 0.356 0.348" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.586 0.331 Q0.416 0.199 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.586 0.331 Q0.530 0.291 0.439 0.310" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.065 0.150 Q0.124 0.305 0.439 0.310" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.065 0.150 Q0.011 0.213 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.541 0.357 Q0.292 0.354 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.541 0.357 Q0.414 0.221 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00041"></path>
+<path d="M0.541 0.357 Q0.455 0.328 0.380 0.364" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.319 -0.035 Q-0.011 0.069 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.319 -0.035 Q0.164 0.099 0.392 0.205" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+<path d="M0.265 0.425 Q0.229 0.397 0.167 0.408" stroke="hsl(180.0,100%,35%)" stroke-width="0.00035"></path>
+<path d="M0.265 0.425 Q0.209 0.444 0.233 0.475" stroke="hsl(180.0,100%,35%)" stroke-width="0.00029"></path>
+<path d="M0.265 0.425 Q0.400 0.401 0.383 0.330" stroke="hsl(180.0,100%,35%)" stroke-width="0.00023"></path>
+<path d="M0.502 0.458 Q0.476 0.279 0.121 0.253" stroke="hsl(180.0,100%,35%)" stroke-width="0.00017"></path>
+</g>
+<text x="0.687" y="0.713" font-size="0.006920" fill="hsl(0.0,100%,20%)">afdx</text>
+<text x="0.993" y="0.632" font-size="0.068863" fill="hsl(0.0,100%,20%)">bclayton</text>
+<text x="0.783" y="0.560" font-size="0.036473" fill="hsl(0.0,100%,20%)">rharrison</text>
+<text x="0.754" y="0.799" font-size="0.038999" fill="hsl(0.0,100%,20%)">amaiorano</text>
+<text x="0.631" y="0.732" font-size="0.004571" fill="hsl(0.0,100%,20%)">vasniktel</text>
+<text x="0.463" y="0.605" font-size="0.012166" fill="hsl(0.0,100%,20%)">alanbaker</text>
+<text x="0.861" y="0.528" font-size="0.071505" fill="hsl(0.0,100%,20%)">dsinclair</text>
+<text x="1.111" y="0.473" font-size="0.062993" fill="hsl(0.0,100%,20%)">jrprice</text>
+<text x="0.121" y="0.216" font-size="0.073332" fill="hsl(180.0,100%,20%)">cwallez</text>
+<text x="0.341" y="0.306" font-size="0.004276" fill="hsl(180.0,100%,20%)">albin.bernhardsson</text>
+<text x="0.392" y="0.174" font-size="0.061835" fill="hsl(180.0,100%,20%)">enga</text>
+<text x="0.233" y="0.454" font-size="0.042101" fill="hsl(180.0,100%,20%)">kainino</text>
+<text x="0.167" y="0.388" font-size="0.041255" fill="hsl(180.0,100%,20%)">lokokung</text>
+<text x="0.597" y="0.124" font-size="0.002799" fill="hsl(180.0,100%,20%)">aleksi</text>
+<text x="0.496" y="0.433" font-size="0.002639" fill="hsl(180.0,100%,20%)">aleksi.sapon</text>
+<text x="0.041" y="0.441" font-size="0.002286" fill="hsl(180.0,100%,20%)">alex.vestin</text>
+<text x="0.159" y="0.138" font-size="0.023345" fill="hsl(180.0,100%,20%)">bajones</text>
+<text x="0.281" y="0.046" font-size="0.015016" fill="hsl(180.0,100%,20%)">ynovikov</text>
+<text x="0.752" y="0.663" font-size="0.039366" fill="hsl(0.0,100%,20%)">dneto</text>
+<text x="0.987" y="0.816" font-size="0.000933" fill="hsl(0.0,100%,20%)">sugoi</text>
+<text x="0.945" y="0.749" font-size="0.000933" fill="hsl(0.0,100%,20%)">armansito</text>
+<text x="0.198" y="0.072" font-size="0.022664" fill="hsl(180.0,100%,20%)">bsheedy</text>
+<text x="0.683" y="0.606" font-size="0.010760" fill="hsl(0.0,100%,20%)">chouinard</text>
+<text x="0.627" y="0.364" font-size="0.003095" fill="hsl(180.0,100%,20%)">kbr</text>
+<text x="1.323" y="0.608" font-size="0.017306" fill="hsl(0.0,100%,20%)">petermcneeley</text>
+<text x="0.980" y="0.770" font-size="0.000933" fill="hsl(0.0,100%,20%)">mikt</text>
+<text x="0.333" y="0.371" font-size="0.016375" fill="hsl(180.0,100%,20%)">beaufort.francois</text>
+<text x="0.425" y="0.312" font-size="0.013327" fill="hsl(180.0,100%,20%)">geofflang</text>
+<text x="0.380" y="0.359" font-size="0.010597" fill="hsl(180.0,100%,20%)">rafael.cintron</text>
+<text x="0.439" y="0.293" font-size="0.034961" fill="hsl(180.0,100%,20%)">jiawei.shao</text>
+<text x="0.253" y="0.089" font-size="0.008397" fill="hsl(180.0,100%,20%)">sunnyps</text>
+<text x="1.273" y="0.034" font-size="0.021215" fill="hsl(180.0,100%,20%)">shrekshao</text>
+<text x="1.367" y="0.184" font-size="0.017356" fill="hsl(180.0,100%,20%)">gman</text>
+<text x="0.695" y="0.124" font-size="0.002086" fill="hsl(180.0,100%,20%)">amir</text>
+<text x="0.319" y="0.625" font-size="0.008134" fill="hsl(180.0,100%,20%)">jaswant.panchumarti</text>
+<text x="0.302" y="-0.010" font-size="0.002086" fill="hsl(180.0,100%,20%)">aredulla</text>
+<text x="0.335" y="0.320" font-size="0.008240" fill="hsl(180.0,100%,20%)">arthursonzogni</text>
+<text x="0.618" y="-0.259" font-size="0.000933" fill="hsl(180.0,100%,20%)">khaslett</text>
+<text x="0.407" y="0.431" font-size="0.002951" fill="hsl(180.0,100%,20%)">austineng</text>
+<text x="0.126" y="0.098" font-size="0.001866" fill="hsl(180.0,100%,20%)">avi</text>
+<text x="0.555" y="0.149" font-size="0.015613" fill="hsl(180.0,100%,20%)">yunchao.he</text>
+<text x="0.142" y="0.108" font-size="0.000933" fill="hsl(180.0,100%,20%)">headlessclayton</text>
+<text x="0.377" y="0.349" font-size="0.012022" fill="hsl(180.0,100%,20%)">kylechar</text>
+<text x="0.508" y="0.253" font-size="0.025773" fill="hsl(180.0,100%,20%)">senorblanco</text>
+<text x="0.624" y="0.141" font-size="0.001320" fill="hsl(180.0,100%,20%)">brucedawson</text>
+<text x="0.331" y="0.415" font-size="0.004571" fill="hsl(180.0,100%,20%)">kjlubick</text>
+<text x="0.405" y="0.271" font-size="0.012725" fill="hsl(180.0,100%,20%)">brandon1.jones</text>
+<text x="0.165" y="0.252" font-size="0.013808" fill="hsl(180.0,100%,20%)">zhaoming.jiang</text>
+<text x="0.762" y="0.686" font-size="0.013195" fill="hsl(0.0,100%,20%)">sarahmashay</text>
+<text x="0.502" y="0.704" font-size="0.001616" fill="hsl(0.0,100%,20%)">allydonaldson</text>
+<text x="0.424" y="0.407" font-size="0.000933" fill="hsl(180.0,100%,20%)">mehmetoguzderin</text>
+<text x="0.321" y="0.245" font-size="0.007806" fill="hsl(180.0,100%,20%)">shanxing.mei</text>
+<text x="1.465" y="0.453" font-size="0.005676" fill="hsl(180.0,100%,20%)">bentonian</text>
+<text x="1.547" y="0.667" font-size="0.004571" fill="hsl(180.0,100%,20%)">nexa</text>
+<text x="1.460" y="0.402" font-size="0.014958" fill="hsl(180.0,100%,20%)">jimblackler</text>
+<text x="1.189" y="0.349" font-size="0.003847" fill="hsl(180.0,100%,20%)">bkaya</text>
+<text x="1.385" y="0.352" font-size="0.002286" fill="hsl(180.0,100%,20%)">alfiebaxter</text>
+<text x="0.295" y="0.363" font-size="0.007287" fill="hsl(180.0,100%,20%)">blundell</text>
+<text x="0.644" y="0.601" font-size="0.001866" fill="hsl(180.0,100%,20%)">nicolettep</text>
+<text x="0.717" y="0.191" font-size="0.008552" fill="hsl(180.0,100%,20%)">natlee</text>
+<text x="0.521" y="0.261" font-size="0.012166" fill="hsl(180.0,100%,20%)">bryan.bernhart</text>
+<text x="0.241" y="0.018" font-size="0.002639" fill="hsl(180.0,100%,20%)">gbeaty</text>
+<text x="0.122" y="0.094" font-size="0.000933" fill="hsl(180.0,100%,20%)">chanli</text>
+<text x="0.293" y="0.060" font-size="0.007106" fill="hsl(180.0,100%,20%)">jonathanjlee</text>
+<text x="0.815" y="0.606" font-size="0.001866" fill="hsl(0.0,100%,20%)">cabral.brc</text>
+<text x="0.392" y="-1.635" font-size="0.001616" fill="hsl(180.0,100%,20%)">capn</text>
+<text x="0.511" y="0.395" font-size="0.002469" fill="hsl(180.0,100%,20%)">ccameron</text>
+<text x="0.662" y="0.576" font-size="0.001616" fill="hsl(0.0,100%,20%)">cdesouza</text>
+<text x="0.350" y="0.121" font-size="0.002469" fill="hsl(180.0,100%,20%)">cduvall</text>
+<text x="0.719" y="-0.249" font-size="0.001616" fill="hsl(0.0,100%,20%)">cedric.meuter</text>
+<text x="0.427" y="0.409" font-size="0.003095" fill="hsl(180.0,100%,20%)">cjj19970505</text>
+<text x="0.482" y="0.112" font-size="0.013965" fill="hsl(180.0,100%,20%)">penghuang</text>
+<text x="0.323" y="0.026" font-size="0.000933" fill="hsl(180.0,100%,20%)">fhorschig</text>
+<text x="0.714" y="-0.063" font-size="0.002086" fill="hsl(180.0,100%,20%)">jamesgk</text>
+<text x="0.356" y="0.340" font-size="0.016348" fill="hsl(180.0,100%,20%)">lehoangquyen</text>
+<text x="0.358" y="0.594" font-size="0.002799" fill="hsl(180.0,100%,20%)">fbeaufort</text>
+<text x="0.295" y="0.129" font-size="0.005195" fill="hsl(180.0,100%,20%)">hogehoge</text>
+<text x="0.307" y="0.098" font-size="0.013902" fill="hsl(180.0,100%,20%)">hao.x.li</text>
+<text x="0.175" y="-0.013" font-size="0.003364" fill="hsl(180.0,100%,20%)">rockot</text>
+<text x="0.588" y="0.430" font-size="0.003232" fill="hsl(180.0,100%,20%)">jiajia.qin</text>
+<text x="0.317" y="0.436" font-size="0.003364" fill="hsl(180.0,100%,20%)">thakis</text>
+<text x="0.550" y="0.601" font-size="0.001866" fill="hsl(0.0,100%,20%)">jmadill</text>
+<text x="0.366" y="0.331" font-size="0.010679" fill="hsl(180.0,100%,20%)">shaobo.yan</text>
+<text x="1.101" y="1.346" font-size="0.001866" fill="hsl(0.0,100%,20%)">johnstiles</text>
+<text x="0.264" y="0.027" font-size="0.007106" fill="hsl(180.0,100%,20%)">tommek</text>
+<text x="0.240" y="-0.401" font-size="0.000933" fill="hsl(180.0,100%,20%)">sque</text>
+<text x="0.338" y="0.138" font-size="0.002951" fill="hsl(180.0,100%,20%)">zmo</text>
+<text x="0.360" y="-0.090" font-size="0.002951" fill="hsl(180.0,100%,20%)">digit</text>
+<text x="0.293" y="0.083" font-size="0.004665" fill="hsl(180.0,100%,20%)">hob</text>
+<text x="0.360" y="0.566" font-size="0.000933" fill="hsl(180.0,100%,20%)">afakhry</text>
+<text x="0.345" y="0.652" font-size="0.000933" fill="hsl(180.0,100%,20%)">oshima</text>
+<text x="0.430" y="0.241" font-size="0.005752" fill="hsl(180.0,100%,20%)">idanr</text>
+<text x="0.435" y="1.055" font-size="0.001320" fill="hsl(180.0,100%,20%)">tandrii</text>
+<text x="0.149" y="0.127" font-size="0.005360" fill="hsl(180.0,100%,20%)">tiszka</text>
+<text x="0.448" y="0.365" font-size="0.006598" fill="hsl(180.0,100%,20%)">hitawala</text>
+<text x="0.383" y="0.326" font-size="0.008501" fill="hsl(180.0,100%,20%)">shaoboyan</text>
+<text x="1.589" y="0.320" font-size="0.007464" fill="hsl(180.0,100%,20%)">sainitarun</text>
+<text x="0.182" y="0.114" font-size="0.002639" fill="hsl(180.0,100%,20%)">cwoffenden</text>
+<text x="0.279" y="0.812" font-size="0.001616" fill="hsl(180.0,100%,20%)">danakj</text>
+<text x="0.107" y="0.440" font-size="0.002286" fill="hsl(180.0,100%,20%)">db</text>
+<text x="0.603" y="0.579" font-size="0.006464" fill="hsl(0.0,100%,20%)">diejorarr</text>
+<text x="0.340" y="0.587" font-size="0.002469" fill="hsl(180.0,100%,20%)">diyou.dev</text>
+<text x="0.611" y="0.707" font-size="0.008852" fill="hsl(0.0,100%,20%)">dj2</text>
+<text x="0.522" y="0.579" font-size="0.001866" fill="hsl(180.0,100%,20%)">dloehr</text>
+<text x="1.691" y="0.944" font-size="0.001616" fill="hsl(180.0,100%,20%)">drogonmar</text>
+<text x="1.488" y="0.905" font-size="0.000933" fill="hsl(180.0,100%,20%)">shyguy6551</text>
+<text x="0.648" y="1.493" font-size="0.002286" fill="hsl(0.0,100%,20%)">yiwzhang</text>
+<text x="0.633" y="0.453" font-size="0.000933" fill="hsl(0.0,100%,20%)">ddoman</text>
+<text x="0.385" y="0.748" font-size="0.003491" fill="hsl(180.0,100%,20%)">elie.michel.fr</text>
+<text x="0.363" y="-0.252" font-size="0.002799" fill="hsl(180.0,100%,20%)">eliemichel</text>
+<text x="0.341" y="-0.577" font-size="0.001616" fill="hsl(180.0,100%,20%)">emelucci</text>
+<text x="0.625" y="0.102" font-size="0.011949" fill="hsl(180.0,100%,20%)">jie.a.chen</text>
+<text x="0.520" y="-0.236" font-size="0.001616" fill="hsl(180.0,100%,20%)">toji</text>
+<text x="0.419" y="0.068" font-size="0.000933" fill="hsl(180.0,100%,20%)">mtklein</text>
+<text x="0.205" y="-0.076" font-size="0.001320" fill="hsl(180.0,100%,20%)">mehe</text>
+<text x="0.499" y="0.098" font-size="0.005195" fill="hsl(180.0,100%,20%)">enrico.galli</text>
+<text x="0.385" y="0.418" font-size="0.002639" fill="hsl(180.0,100%,20%)">frankchavez</text>
+<text x="0.274" y="0.571" font-size="0.001866" fill="hsl(180.0,100%,20%)">fs-eire</text>
+<text x="0.565" y="0.402" font-size="0.000933" fill="hsl(180.0,100%,20%)">fmalita</text>
+<text x="1.635" y="0.678" font-size="0.002951" fill="hsl(180.0,100%,20%)">hans</text>
+<text x="1.572" y="0.789" font-size="0.000933" fill="hsl(180.0,100%,20%)">hwennborg</text>
+<text x="0.581" y="0.328" font-size="0.003491" fill="hsl(180.0,100%,20%)">hocheung</text>
+<text x="0.428" y="0.426" font-size="0.001866" fill="hsl(180.0,100%,20%)">iannucci</text>
+<text x="0.335" y="0.440" font-size="0.005827" fill="hsl(180.0,100%,20%)">jabgonzalez</text>
+<text x="0.339" y="0.929" font-size="0.002286" fill="hsl(180.0,100%,20%)">jacksonrl</text>
+<text x="1.135" y="0.928" font-size="0.002286" fill="hsl(0.0,100%,20%)">jamessliu2020</text>
+<text x="0.916" y="0.921" font-size="0.001320" fill="hsl(0.0,100%,20%)">paulthomson</text>
+<text x="0.978" y="0.737" font-size="0.003732" fill="hsl(0.0,100%,20%)">jason.erb</text>
+<text x="0.306" y="0.411" font-size="0.003614" fill="hsl(180.0,100%,20%)">jiajie.hu</text>
+<text x="0.483" y="0.410" font-size="0.001616" fill="hsl(180.0,100%,20%)">jianlin.qiu</text>
+<text x="1.608" y="0.407" font-size="0.000933" fill="hsl(180.0,100%,20%)">artyompp</text>
+<text x="1.316" y="-0.668" font-size="0.000933" fill="hsl(180.0,100%,20%)">vantablack</text>
+<text x="1.335" y="0.377" font-size="0.000933" fill="hsl(180.0,100%,20%)">mako</text>
+<text x="1.355" y="0.444" font-size="0.005025" fill="hsl(180.0,100%,20%)">nikigupta</text>
+<text x="1.722" y="0.484" font-size="0.003364" fill="hsl(180.0,100%,20%)">rsinghla</text>
+<text x="1.729" y="0.366" font-size="0.007637" fill="hsl(180.0,100%,20%)">mridulgoyal</text>
+<text x="1.227" y="0.247" font-size="0.003095" fill="hsl(0.0,100%,20%)">jojwang</text>
+<text x="1.081" y="0.582" font-size="0.000933" fill="hsl(0.0,100%,20%)">gavinmak</text>
+<text x="1.108" y="0.419" font-size="0.000933" fill="hsl(0.0,100%,20%)">mlcui</text>
+<text x="0.283" y="0.107" font-size="0.004758" fill="hsl(180.0,100%,20%)">junwei.fu</text>
+<text x="0.301" y="1.793" font-size="0.000933" fill="hsl(180.0,100%,20%)">ningxin.hu</text>
+<text x="0.126" y="0.117" font-size="0.004475" fill="hsl(180.0,100%,20%)">jwata</text>
+<text x="0.310" y="-0.138" font-size="0.002086" fill="hsl(180.0,100%,20%)">ukai</text>
+<text x="0.584" y="0.404" font-size="0.000933" fill="hsl(180.0,100%,20%)">syoussefi</text>
+<text x="0.095" y="0.328" font-size="0.002951" fill="hsl(180.0,100%,20%)">liza</text>
+<text x="0.253" y="-0.328" font-size="0.001616" fill="hsl(180.0,100%,20%)">manuel.winkler</text>
+<text x="0.439" y="-0.011" font-size="0.002286" fill="hsl(180.0,100%,20%)">michaelludwig</text>
+<text x="0.109" y="0.109" font-size="0.001616" fill="hsl(180.0,100%,20%)">micheal.reed</text>
+<text x="0.224" y="0.502" font-size="0.001866" fill="hsl(180.0,100%,20%)">nickchavez</text>
+<text x="0.415" y="0.856" font-size="0.002086" fill="hsl(180.0,100%,20%)">patrto</text>
+<text x="0.339" y="0.465" font-size="0.002469" fill="hsl(180.0,100%,20%)">pkasting</text>
+<text x="0.706" y="0.593" font-size="0.001320" fill="hsl(0.0,100%,20%)">mmoroz</text>
+<text x="0.360" y="0.688" font-size="0.002639" fill="hsl(180.0,100%,20%)">rop</text>
+<text x="1.048" y="0.984" font-size="0.001866" fill="hsl(0.0,100%,20%)">sankhesh.jhaveri</text>
+<text x="0.855" y="0.315" font-size="0.001866" fill="hsl(180.0,100%,20%)">savella</text>
+<text x="0.242" y="0.117" font-size="0.002799" fill="hsl(180.0,100%,20%)">srijan.dhungana6</text>
+<text x="0.367" y="-0.130" font-size="0.002086" fill="hsl(180.0,100%,20%)">stephen</text>
+<text x="0.306" y="0.419" font-size="0.003491" fill="hsl(180.0,100%,20%)">stha09</text>
+<text x="0.357" y="0.443" font-size="0.003232" fill="hsl(180.0,100%,20%)">tangm</text>
+<text x="0.206" y="0.110" font-size="0.001866" fill="hsl(180.0,100%,20%)">thomasanderson</text>
+<text x="0.174" y="0.120" font-size="0.004665" fill="hsl(180.0,100%,20%)">tikuta</text>
+<text x="0.621" y="0.840" font-size="0.002799" fill="hsl(0.0,100%,20%)">titouan</text>
+<text x="0.339" y="0.479" font-size="0.002286" fill="hsl(180.0,100%,20%)">vadimsh</text>
+<text x="0.635" y="0.327" font-size="0.001616" fill="hsl(180.0,100%,20%)">vasilyt</text>
+<text x="0.554" y="0.359" font-size="0.003614" fill="hsl(180.0,100%,20%)">victorvianna</text>
+<text x="0.712" y="0.170" font-size="0.000933" fill="hsl(180.0,100%,20%)">davidben</text>
+<text x="0.303" y="0.473" font-size="0.002469" fill="hsl(180.0,100%,20%)">vollick</text>
+<text x="0.677" y="1.181" font-size="0.001866" fill="hsl(0.0,100%,20%)">vplotkin</text>
+<text x="1.657" y="0.510" font-size="0.001616" fill="hsl(180.0,100%,20%)">vrepets</text>
+<text x="0.493" y="0.085" font-size="0.001866" fill="hsl(180.0,100%,20%)">wangqing-hf</text>
+<text x="0.216" y="0.411" font-size="0.002286" fill="hsl(180.0,100%,20%)">wcandillon</text>
+<text x="0.576" y="0.387" font-size="0.004276" fill="hsl(180.0,100%,20%)">xing.xu</text>
+<text x="0.586" y="0.330" font-size="0.003614" fill="hsl(180.0,100%,20%)">xinghua.cao</text>
+<text x="0.065" y="0.149" font-size="0.002951" fill="hsl(180.0,100%,20%)">yang.gu</text>
+<text x="0.541" y="0.355" font-size="0.004067" fill="hsl(180.0,100%,20%)">ygu</text>
+<text x="0.319" y="-0.037" font-size="0.002469" fill="hsl(180.0,100%,20%)">yizhou.jiang</text>
+<text x="0.265" y="0.423" font-size="0.003847" fill="hsl(180.0,100%,20%)">yulong.fs</text>
+<text x="0.502" y="0.457" font-size="0.002639" fill="hsl(180.0,100%,20%)">zhuangxu</text>
+</svg>

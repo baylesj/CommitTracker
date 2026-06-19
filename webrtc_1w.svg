@@ -1,0 +1,39 @@
+<svg width="4000" height="2000" viewBox="-0.025 -0.025 2.05 1.05" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    path {
+      fill: none;
+      stroke-linecap: round;
+      stroke-opacity: 0.4;
+    }
+
+    text {
+      text-anchor: middle;
+      alignment-baseline: hanging;
+    }
+  </style>
+  <g opacity="0.4">
+<path d="M1.421 0.324 Q1.187 0.185 0.863 0.269" stroke="hsl(0.0,100%,35%)" stroke-width="0.01129"></path>
+<path d="M1.421 0.324 Q0.984 0.661 1.545 0.948" stroke="hsl(0.0,100%,35%)" stroke-width="0.01129"></path>
+<path d="M1.421 0.324 Q1.459 0.172 1.170 0.120" stroke="hsl(0.0,100%,35%)" stroke-width="0.01129"></path>
+<path d="M0.863 0.269 Q1.097 0.408 1.421 0.324" stroke="hsl(0.0,100%,35%)" stroke-width="0.16941"></path>
+<path d="M0.863 0.269 Q0.610 0.611 1.222 0.810" stroke="hsl(0.0,100%,35%)" stroke-width="0.01129"></path>
+<path d="M0.863 0.269 Q0.661 0.745 1.545 0.948" stroke="hsl(0.0,100%,35%)" stroke-width="0.01129"></path>
+<path d="M1.545 0.948 Q1.743 0.809 1.516 0.682" stroke="hsl(180.0,100%,35%)" stroke-width="0.01129"></path>
+<path d="M1.545 0.948 Q1.980 0.844 1.873 0.610" stroke="hsl(180.0,100%,35%)" stroke-width="0.01129"></path>
+<path d="M1.545 0.948 Q1.748 0.472 0.863 0.269" stroke="hsl(180.0,100%,35%)" stroke-width="0.01129"></path>
+<path d="M1.545 0.948 Q1.494 0.814 1.222 0.810" stroke="hsl(180.0,100%,35%)" stroke-width="0.01129"></path>
+<path d="M0.698 0.996 Q0.629 0.920 0.466 0.937" stroke="hsl(0.0,100%,35%)" stroke-width="0.01129"></path>
+<path d="M0.698 0.996 Q1.363 0.665 0.863 0.269" stroke="hsl(0.0,100%,35%)" stroke-width="0.02259"></path>
+<path d="M0.698 0.996 Q1.055 0.861 0.870 0.657" stroke="hsl(0.0,100%,35%)" stroke-width="0.01129"></path>
+</g>
+<text x="1.421" y="0.268" font-size="0.113389" fill="hsl(0.0,100%,20%)">danilchap</text>
+<text x="0.863" y="0.207" font-size="0.122474" fill="hsl(0.0,100%,20%)">hta</text>
+<text x="1.545" y="0.915" font-size="0.065465" fill="hsl(180.0,100%,20%)">mbonadei</text>
+<text x="1.170" y="0.106" font-size="0.026726" fill="hsl(0.0,100%,20%)">jakobi</text>
+<text x="1.222" y="0.791" font-size="0.037796" fill="hsl(180.0,100%,20%)">jleconte</text>
+<text x="1.516" y="0.669" font-size="0.026726" fill="hsl(180.0,100%,20%)">dct</text>
+<text x="1.873" y="0.596" font-size="0.026726" fill="hsl(180.0,100%,20%)">tommi</text>
+<text x="0.698" y="0.969" font-size="0.053452" fill="hsl(0.0,100%,20%)">philipp.hancke</text>
+<text x="0.466" y="0.924" font-size="0.026726" fill="hsl(0.0,100%,20%)">guidou</text>
+<text x="0.870" y="0.644" font-size="0.026726" fill="hsl(0.0,100%,20%)">boivie</text>
+</svg>
