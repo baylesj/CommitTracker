@@ -1,0 +1,122 @@
+{
+ "Individuals": {
+  "forever": 2793
+ },
+ "Unknown": {
+  "forever": 1075
+ },
+ "Google": {
+  "forever": 149541
+ },
+ "IBM": {
+  "forever": 2815
+ },
+ "Igalia": {
+  "forever": 739
+ },
+ "Microsoft": {
+  "forever": 1136
+ },
+ "Meta": {
+  "forever": 52
+ },
+ "ARM": {
+  "forever": 967
+ },
+ "Yandex": {
+  "forever": 15
+ },
+ "Imagination": {
+  "forever": 847
+ },
+ "Opera": {
+  "forever": 53
+ },
+ "LGE": {
+  "forever": 5
+ },
+ "Intel": {
+  "forever": 1551
+ },
+ "Qt": {
+  "forever": 2
+ },
+ "Cloudflare": {
+  "forever": 9
+ },
+ "Nvidia": {
+  "forever": 3
+ },
+ "Jetbrains": {
+  "forever": 1
+ },
+ "Netflix": {
+  "forever": 7
+ },
+ "Samsung": {
+  "forever": 13
+ },
+ "Tencent": {
+  "forever": 3
+ },
+ "Alibaba": {
+  "forever": 11
+ },
+ "Amazon": {
+  "forever": 2
+ },
+ "Bloomberg": {
+  "forever": 26
+ },
+ "UC Santa Barbara": {
+  "forever": 1
+ },
+ "RT-RK": {
+  "forever": 17
+ },
+ "Rivos": {
+  "forever": 291
+ },
+ "Mozilla": {
+  "forever": 23
+ },
+ "MIPS": {
+  "forever": 267
+ },
+ "Vewd": {
+  "forever": 22
+ },
+ "Cisco": {
+  "forever": 2
+ },
+ "Redhat": {
+  "forever": 2629
+ },
+ "Szeged": {
+  "forever": 9
+ },
+ "Loongson": {
+  "forever": 1250
+ },
+ "MediaTek": {
+  "forever": 1
+ },
+ "Island": {
+  "forever": 2
+ },
+ "Linaro": {
+  "forever": 5
+ },
+ "Chinese Academy of Sciences": {
+  "forever": 1703
+ },
+ "Gentoo": {
+  "forever": 1
+ },
+ "SiFive": {
+  "forever": 5
+ },
+ "ByteDance": {
+  "forever": 190
+ }
+}

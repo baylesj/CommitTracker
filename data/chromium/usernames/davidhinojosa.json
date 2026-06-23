@@ -1,0 +1,168 @@
+[
+ {
+  "date": "2025-11-12T17:47:15Z",
+  "kind": "author",
+  "peers": [
+   "bpastene",
+   "sshrimp"
+  ],
+  "additions": 6,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2026-01-26T17:12:59Z",
+  "kind": "author",
+  "peers": [
+   "bpastene",
+   "sshrimp"
+  ],
+  "additions": 180,
+  "deletions": 12,
+  "files": 3
+ },
+ {
+  "date": "2026-01-27T20:37:47Z",
+  "kind": "author",
+  "peers": [
+   "agrieve",
+   "sshrimp"
+  ],
+  "additions": 5,
+  "deletions": 5,
+  "files": 1
+ },
+ {
+  "date": "2026-02-04T21:08:24Z",
+  "kind": "author",
+  "peers": [
+   "bpastene",
+   "sshrimp"
+  ],
+  "additions": 633,
+  "deletions": 0,
+  "files": 6
+ },
+ {
+  "date": "2026-01-29T21:58:47Z",
+  "kind": "author",
+  "peers": [
+   "bpastene",
+   "sshrimp"
+  ],
+  "additions": 7,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-02-24T14:33:43Z",
+  "kind": "author",
+  "peers": [
+   "bpastene",
+   "sshrimp"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-03-25T19:20:32Z",
+  "kind": "author",
+  "peers": [
+   "bpastene",
+   "sshrimp"
+  ],
+  "additions": 52,
+  "deletions": 102,
+  "files": 3
+ },
+ {
+  "date": "2026-03-30T22:12:08Z",
+  "kind": "author",
+  "peers": [
+   "bpastene",
+   "sshrimp"
+  ],
+  "additions": 25,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-04-02T17:04:38Z",
+  "kind": "author",
+  "peers": [
+   "bpastene",
+   "pasthana"
+  ],
+  "additions": 15,
+  "deletions": 4,
+  "files": 1
+ },
+ {
+  "date": "2026-04-09T22:39:15Z",
+  "kind": "author",
+  "peers": [
+   "bpastene",
+   "pasthana"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-04-10T17:32:39Z",
+  "kind": "author",
+  "peers": [
+   "agrieve",
+   "bpastene",
+   "sshrimp"
+  ],
+  "additions": 6,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-04-17T22:37:43Z",
+  "kind": "author",
+  "peers": [
+   "bpastene",
+   "sshrimp"
+  ],
+  "additions": 36,
+  "deletions": 18,
+  "files": 2
+ },
+ {
+  "date": "2026-04-20T22:47:50Z",
+  "kind": "author",
+  "peers": [
+   "pasthana",
+   "sshrimp"
+  ],
+  "additions": 93,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2026-05-06T19:58:40Z",
+  "kind": "author",
+  "peers": [
+   "bpastene",
+   "sshrimp"
+  ],
+  "additions": 15,
+  "deletions": 2,
+  "files": 4
+ },
+ {
+  "date": "2026-05-19T16:34:03Z",
+  "kind": "author",
+  "peers": [
+   "pasthana",
+   "sshrimp"
+  ],
+  "additions": 116,
+  "deletions": 0,
+  "files": 3
+ }
+]

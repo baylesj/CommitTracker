@@ -1,0 +1,48 @@
+[
+ {
+  "date": "2026-04-27T18:29:17Z",
+  "kind": "author",
+  "peers": [
+   "meacer",
+   "tmathmeyer"
+  ],
+  "additions": 1879,
+  "deletions": 480,
+  "files": 24
+ },
+ {
+  "date": "2026-04-28T22:53:55Z",
+  "kind": "author",
+  "peers": [
+   "dalecurtis",
+   "meacer",
+   "sanfin"
+  ],
+  "additions": 1897,
+  "deletions": 497,
+  "files": 26
+ },
+ {
+  "date": "2026-02-17T23:55:43Z",
+  "kind": "author",
+  "peers": [
+   "eugene",
+   "ntfschr",
+   "tmathmeyer"
+  ],
+  "additions": 56,
+  "deletions": 1,
+  "files": 6
+ },
+ {
+  "date": "2026-05-08T19:10:15Z",
+  "kind": "author",
+  "peers": [
+   "agrieve",
+   "miketaylr"
+  ],
+  "additions": 74,
+  "deletions": 20,
+  "files": 8
+ }
+]

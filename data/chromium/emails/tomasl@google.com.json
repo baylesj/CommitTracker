@@ -1,0 +1,47 @@
+[
+ {
+  "date": "2026-04-16T13:01:09Z",
+  "kind": "author",
+  "peers": [
+   "olka@chromium.org",
+   "guidou@chromium.org"
+  ],
+  "additions": 89,
+  "deletions": 31,
+  "files": 3
+ },
+ {
+  "date": "2026-06-09T09:21:27Z",
+  "kind": "author",
+  "peers": [
+   "antoniosartori@chromium.org",
+   "dalecurtis@chromium.org",
+   "olka@chromium.org"
+  ],
+  "additions": 242,
+  "deletions": 152,
+  "files": 8
+ },
+ {
+  "date": "2026-06-10T15:36:40Z",
+  "kind": "author",
+  "peers": [
+   "fhernqvist@google.com",
+   "olka@chromium.org"
+  ],
+  "additions": 113,
+  "deletions": 65,
+  "files": 5
+ },
+ {
+  "date": "2026-06-15T15:35:12Z",
+  "kind": "author",
+  "peers": [
+   "sophiechang@chromium.org",
+   "saza@chromium.org"
+  ],
+  "additions": 268,
+  "deletions": 100,
+  "files": 8
+ }
+]

@@ -1,0 +1,24 @@
+[
+ {
+  "date": "2026-06-11T16:29:48Z",
+  "kind": "author",
+  "peers": [
+   "schenney@chromium.org",
+   "fs@opera.com"
+  ],
+  "additions": 4,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-06-14T05:30:26Z",
+  "kind": "author",
+  "peers": [
+   "fwang@igalia.com",
+   "schenney@chromium.org"
+  ],
+  "additions": 54,
+  "deletions": 181,
+  "files": 11
+ }
+]

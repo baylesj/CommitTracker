@@ -1,0 +1,70 @@
+[
+ {
+  "date": "2026-05-12T16:31:51Z",
+  "kind": "author",
+  "peers": [
+   "tluk@chromium.org",
+   "alshawwa@chromium.org"
+  ],
+  "additions": 38,
+  "deletions": 37,
+  "files": 13
+ },
+ {
+  "date": "2026-05-13T17:55:07Z",
+  "kind": "author",
+  "peers": [
+   "alshawwa@chromium.org",
+   "yawfrempong@google.com",
+   "chlily@chromium.org"
+  ],
+  "additions": 67,
+  "deletions": 47,
+  "files": 11
+ },
+ {
+  "date": "2026-05-27T21:24:58Z",
+  "kind": "author",
+  "peers": [
+   "nicolaso@chromium.org",
+   "zmin@chromium.org"
+  ],
+  "additions": 370,
+  "deletions": 56,
+  "files": 13
+ },
+ {
+  "date": "2026-05-27T20:14:10Z",
+  "kind": "author",
+  "peers": [
+   "zmin@chromium.org",
+   "nharper@chromium.org"
+  ],
+  "additions": 36,
+  "deletions": 35,
+  "files": 6
+ },
+ {
+  "date": "2026-06-11T18:11:18Z",
+  "kind": "author",
+  "peers": [
+   "zmin@chromium.org",
+   "ydago@chromium.org",
+   "sdefresne@chromium.org"
+  ],
+  "additions": 825,
+  "deletions": 0,
+  "files": 17
+ },
+ {
+  "date": "2026-06-11T14:33:54Z",
+  "kind": "author",
+  "peers": [
+   "zmin@chromium.org",
+   "michaeldo@chromium.org"
+  ],
+  "additions": 165,
+  "deletions": 164,
+  "files": 23
+ }
+]

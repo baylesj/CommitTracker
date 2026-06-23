@@ -1,0 +1,246 @@
+[
+ {
+  "date": "2026-05-08T19:46:42Z",
+  "kind": "author",
+  "peers": [
+   "pnoland",
+   "skym"
+  ],
+  "additions": 14,
+  "deletions": 15,
+  "files": 4
+ },
+ {
+  "date": "2026-05-15T00:01:44Z",
+  "kind": "author",
+  "peers": [
+   "andreaorru",
+   "evasu",
+   "skym"
+  ],
+  "additions": 75,
+  "deletions": 6,
+  "files": 7
+ },
+ {
+  "date": "2026-05-22T20:00:22Z",
+  "kind": "author",
+  "peers": [
+   "pnoland",
+   "skym"
+  ],
+  "additions": 18,
+  "deletions": 229,
+  "files": 5
+ },
+ {
+  "date": "2026-05-26T22:14:07Z",
+  "kind": "author",
+  "peers": [
+   "ender",
+   "wylieb"
+  ],
+  "additions": 12,
+  "deletions": 3,
+  "files": 1
+ },
+ {
+  "date": "2026-05-27T20:52:35Z",
+  "kind": "author",
+  "peers": [
+   "pnoland",
+   "skym"
+  ],
+  "additions": 3,
+  "deletions": 60,
+  "files": 3
+ },
+ {
+  "date": "2026-05-27T20:47:54Z",
+  "kind": "author",
+  "peers": [
+   "pnoland",
+   "skym"
+  ],
+  "additions": 343,
+  "deletions": 215,
+  "files": 11
+ },
+ {
+  "date": "2026-05-27T18:00:34Z",
+  "kind": "author",
+  "peers": [
+   "pnoland",
+   "skym"
+  ],
+  "additions": 3,
+  "deletions": 64,
+  "files": 3
+ },
+ {
+  "date": "2026-05-27T16:36:10Z",
+  "kind": "author",
+  "peers": [
+   "pnoland",
+   "skym"
+  ],
+  "additions": 2,
+  "deletions": 68,
+  "files": 10
+ },
+ {
+  "date": "2026-05-28T20:22:49Z",
+  "kind": "author",
+  "peers": [
+   "pnoland",
+   "wenyufu"
+  ],
+  "additions": 90,
+  "deletions": 33,
+  "files": 3
+ },
+ {
+  "date": "2026-05-28T17:13:23Z",
+  "kind": "author",
+  "peers": [
+   "pnoland",
+   "skym"
+  ],
+  "additions": 0,
+  "deletions": 69,
+  "files": 7
+ },
+ {
+  "date": "2026-06-03T21:12:48Z",
+  "kind": "author",
+  "peers": [
+   "charlesyc",
+   "skym"
+  ],
+  "additions": 61,
+  "deletions": 11,
+  "files": 3
+ },
+ {
+  "date": "2026-06-03T18:37:59Z",
+  "kind": "author",
+  "peers": [
+   "mklw",
+   "pnoland"
+  ],
+  "additions": 34,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2026-06-04T17:33:08Z",
+  "kind": "author",
+  "peers": [
+   "pnoland",
+   "skym"
+  ],
+  "additions": 33,
+  "deletions": 18,
+  "files": 2
+ },
+ {
+  "date": "2026-06-05T20:52:58Z",
+  "kind": "author",
+  "peers": [
+   "ender",
+   "pnoland"
+  ],
+  "additions": 137,
+  "deletions": 2,
+  "files": 4
+ },
+ {
+  "date": "2026-06-10T19:33:27Z",
+  "kind": "author",
+  "peers": [
+   "pnoland",
+   "skym"
+  ],
+  "additions": 3,
+  "deletions": 3,
+  "files": 2
+ },
+ {
+  "date": "2026-06-11T19:53:54Z",
+  "kind": "author",
+  "peers": [
+   "pnoland",
+   "skym"
+  ],
+  "additions": 35,
+  "deletions": 8,
+  "files": 4
+ },
+ {
+  "date": "2026-06-12T20:01:10Z",
+  "kind": "author",
+  "peers": [
+   "pnoland",
+   "skym"
+  ],
+  "additions": 43,
+  "deletions": 0,
+  "files": 8
+ },
+ {
+  "date": "2026-06-16T23:13:11Z",
+  "kind": "author",
+  "peers": [
+   "pnoland",
+   "skym"
+  ],
+  "additions": 5,
+  "deletions": 3,
+  "files": 3
+ },
+ {
+  "date": "2026-06-16T21:35:32Z",
+  "kind": "author",
+  "peers": [
+   "pnoland",
+   "skym"
+  ],
+  "additions": 198,
+  "deletions": 4,
+  "files": 3
+ },
+ {
+  "date": "2026-06-16T17:16:25Z",
+  "kind": "author",
+  "peers": [
+   "pnoland",
+   "skym"
+  ],
+  "additions": 77,
+  "deletions": 12,
+  "files": 3
+ },
+ {
+  "date": "2026-06-17T17:00:31Z",
+  "kind": "author",
+  "peers": [
+   "charlesyc",
+   "ender",
+   "pnoland"
+  ],
+  "additions": 78,
+  "deletions": 0,
+  "files": 5
+ },
+ {
+  "date": "2026-06-22T20:20:07Z",
+  "kind": "author",
+  "peers": [
+   "pnoland",
+   "skym"
+  ],
+  "additions": 3,
+  "deletions": 5,
+  "files": 1
+ }
+]

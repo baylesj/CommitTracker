@@ -1,0 +1,24 @@
+[
+ {
+  "date": "2026-06-03T03:41:07Z",
+  "kind": "author",
+  "peers": [
+   "freedebreuil",
+   "mustaq"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-17T22:18:25Z",
+  "kind": "author",
+  "peers": [
+   "flackr",
+   "freedebreuil"
+  ],
+  "additions": 4,
+  "deletions": 0,
+  "files": 1
+ }
+]

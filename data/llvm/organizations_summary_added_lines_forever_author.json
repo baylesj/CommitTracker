@@ -1,0 +1,350 @@
+{
+ "Unknown": {
+  "forever": 5375697
+ },
+ "Individuals": {
+  "forever": 20905699
+ },
+ "Samsung": {
+  "forever": 55380
+ },
+ "Apple": {
+  "forever": 5529845
+ },
+ "AMD": {
+  "forever": 9163380
+ },
+ "Meta": {
+  "forever": 461283
+ },
+ "Linux Foundation": {
+  "forever": 558051
+ },
+ "Qualcomm": {
+  "forever": 305631
+ },
+ "ARM": {
+  "forever": 3642175
+ },
+ "Intel": {
+  "forever": 2948218
+ },
+ "SAP": {
+  "forever": 2250
+ },
+ "Microsoft": {
+  "forever": 135394
+ },
+ "Google": {
+  "forever": 4722823
+ },
+ "IBM": {
+  "forever": 1135992
+ },
+ "Polymage Labs": {
+  "forever": 15476
+ },
+ "Nvidia": {
+  "forever": 1004850
+ },
+ "Ericsson": {
+  "forever": 120954
+ },
+ "Linaro": {
+  "forever": 150639
+ },
+ "University of Illinois": {
+  "forever": 305827
+ },
+ "MIPS": {
+  "forever": 109580
+ },
+ "Codeplay": {
+  "forever": 330951
+ },
+ "Redhat": {
+  "forever": 235855
+ },
+ "Tencent": {
+  "forever": 4191
+ },
+ "Northeastern University": {
+  "forever": 1004
+ },
+ "Access Digital": {
+  "forever": 213723
+ },
+ "Imagination": {
+  "forever": 256996
+ },
+ "Jetbrains": {
+  "forever": 8075
+ },
+ "Huawei": {
+  "forever": 90059
+ },
+ "Ubisoft": {
+  "forever": 12641
+ },
+ "Yandex": {
+  "forever": 404
+ },
+ "Canonical": {
+  "forever": 429
+ },
+ "Nuanti": {
+  "forever": 2012
+ },
+ "Mozilla": {
+  "forever": 11601
+ },
+ "Sony": {
+  "forever": 245514
+ },
+ "SN Systems": {
+  "forever": 49664
+ },
+ "SiFive": {
+  "forever": 2559099
+ },
+ "Ladybird": {
+  "forever": 2247
+ },
+ "Cisco": {
+  "forever": 1189
+ },
+ "Azul": {
+  "forever": 132840
+ },
+ "Synopsys": {
+  "forever": 15546
+ },
+ "FreeBSD": {
+  "forever": 49855
+ },
+ "Linux Kernel": {
+  "forever": 3227
+ },
+ "Gentoo": {
+  "forever": 9760
+ },
+ "GraphCore": {
+  "forever": 9155
+ },
+ "Igalia": {
+  "forever": 295709
+ },
+ "LowRISK": {
+  "forever": 91674
+ },
+ "University of Washington": {
+  "forever": 1085
+ },
+ "St Petersburg State University": {
+  "forever": 71234
+ },
+ "Salesforce": {
+  "forever": 5740
+ },
+ "CERN": {
+  "forever": 2468
+ },
+ "X": {
+  "forever": 939
+ },
+ "Sigma technology": {
+  "forever": 7554
+ },
+ "WebKit": {
+  "forever": 16523
+ },
+ "Autodesk": {
+  "forever": 625
+ },
+ "Modular": {
+  "forever": 12860
+ },
+ "Alibaba": {
+  "forever": 143910
+ },
+ "LGE": {
+  "forever": 21
+ },
+ "Collabora": {
+  "forever": 838
+ },
+ "NYU": {
+  "forever": 17778
+ },
+ "ByteDance": {
+  "forever": 135852
+ },
+ "Bloomberg": {
+  "forever": 10327
+ },
+ "Colorado school of Mines": {
+  "forever": 4264
+ },
+ "Adobe": {
+  "forever": 7723
+ },
+ "Loongson": {
+  "forever": 286656
+ },
+ "Qt": {
+  "forever": 4202
+ },
+ "NextSilicon": {
+  "forever": 23859
+ },
+ "Chinese Academy of Sciences": {
+  "forever": 39522
+ },
+ "LLVM": {
+  "forever": 909679
+ },
+ "Amazon": {
+  "forever": 912
+ },
+ "Swansea University": {
+  "forever": 9293
+ },
+ "Hyperconnect": {
+  "forever": 76
+ },
+ "Rivos": {
+  "forever": 103769
+ },
+ "XMOS": {
+  "forever": 15633
+ },
+ "RT-RK": {
+  "forever": 61472
+ },
+ "Saarland Informatics Campus": {
+  "forever": 36396
+ },
+ "SAS": {
+  "forever": 52705
+ },
+ "UC Santa Barbara": {
+  "forever": 2
+ },
+ "Octopus Computing": {
+  "forever": 8057
+ },
+ "GNU": {
+  "forever": 31321
+ },
+ "Cornell university": {
+  "forever": 681
+ },
+ "Szeged": {
+  "forever": 1773
+ },
+ "Debian": {
+  "forever": 10718
+ },
+ "Universität Passau": {
+  "forever": 76747
+ },
+ "Técnico LISBOA": {
+  "forever": 6850
+ },
+ "Epitech": {
+  "forever": 6354
+ },
+ "Rwthaachen University": {
+  "forever": 19340
+ },
+ "ANL": {
+  "forever": 97367
+ },
+ "ACM": {
+  "forever": 22192
+ },
+ "Rutgers": {
+  "forever": 19439
+ },
+ "ENS Rennes": {
+  "forever": 728
+ },
+ "Andes": {
+  "forever": 108561
+ },
+ "University of Tenessee": {
+  "forever": 55423
+ },
+ "Uber": {
+  "forever": 957
+ },
+ "BEC": {
+  "forever": 14086
+ },
+ "Cloudflare": {
+  "forever": 40
+ },
+ "Nokia": {
+  "forever": 7720
+ },
+ "Moritz Systems": {
+  "forever": 22396
+ },
+ "Harvard": {
+  "forever": 4577
+ },
+ "KDE": {
+  "forever": 31
+ },
+ "Suse": {
+  "forever": 209
+ },
+ "NEC": {
+  "forever": 122465
+ },
+ "Qualcoom": {
+  "forever": 4564
+ },
+ "Valve": {
+  "forever": 2684
+ },
+ "MediaTek": {
+  "forever": 2634
+ },
+ "Metrix Constultants": {
+  "forever": 196326
+ },
+ "Broadcom": {
+  "forever": 1531
+ },
+ "Windfall": {
+  "forever": 5949
+ },
+ "Opera": {
+  "forever": 96
+ },
+ "ENS Lyon": {
+  "forever": 235
+ },
+ "Microchip": {
+  "forever": 11459
+ },
+ "Getdesigned": {
+  "forever": 28190
+ },
+ "Purdue University": {
+  "forever": 4902
+ },
+ "Narod": {
+  "forever": 9317
+ },
+ "Xiaomi": {
+  "forever": 32
+ },
+ "Zilliqa": {
+  "forever": 2993
+ },
+ "University of Wisconsin": {
+  "forever": 13578
+ }
+}

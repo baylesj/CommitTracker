@@ -1,0 +1,27 @@
+[
+ {
+  "date": "2026-05-28T07:58:50Z",
+  "kind": "author",
+  "peers": [
+   "ylahodiuk@google.com",
+   "msarda@chromium.org",
+   "jood@google.com"
+  ],
+  "additions": 120,
+  "deletions": 30,
+  "files": 8
+ },
+ {
+  "date": "2026-06-22T15:47:36Z",
+  "kind": "author",
+  "peers": [
+   "mmoskvitin@google.com",
+   "ylahodiuk@google.com",
+   "msalama@chromium.org",
+   "derinel@google.com"
+  ],
+  "additions": 180,
+  "deletions": 4,
+  "files": 16
+ }
+]

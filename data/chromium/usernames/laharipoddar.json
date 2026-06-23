@@ -1,0 +1,35 @@
+[
+ {
+  "date": "2026-05-28T23:34:58Z",
+  "kind": "author",
+  "peers": [
+   "abhayprakash",
+   "sophiechang"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-05T20:16:49Z",
+  "kind": "author",
+  "peers": [
+   "abhayprakash",
+   "sophiechang"
+  ],
+  "additions": 55,
+  "deletions": 0,
+  "files": 4
+ },
+ {
+  "date": "2026-06-15T22:50:18Z",
+  "kind": "author",
+  "peers": [
+   "abhayprakash",
+   "sophiechang"
+  ],
+  "additions": 611,
+  "deletions": 45,
+  "files": 8
+ }
+]

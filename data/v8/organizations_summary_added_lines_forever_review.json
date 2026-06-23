@@ -1,0 +1,72 @@
+{
+ "Individuals": {
+  "forever": 510
+ },
+ "Unknown": {
+  "forever": 5140
+ },
+ "Google": {
+  "forever": 5049906
+ },
+ "IBM": {
+  "forever": 22609
+ },
+ "Igalia": {
+  "forever": 1484
+ },
+ "Microsoft": {
+  "forever": 25047
+ },
+ "Meta": {},
+ "ARM": {
+  "forever": 6357
+ },
+ "Yandex": {},
+ "Imagination": {
+  "forever": 14440
+ },
+ "Opera": {},
+ "LGE": {},
+ "Intel": {
+  "forever": 1686
+ },
+ "Qt": {},
+ "Cloudflare": {},
+ "Nvidia": {},
+ "Jetbrains": {},
+ "Netflix": {},
+ "Samsung": {},
+ "Tencent": {},
+ "Alibaba": {},
+ "Amazon": {},
+ "Bloomberg": {
+  "forever": 30
+ },
+ "UC Santa Barbara": {},
+ "RT-RK": {},
+ "Rivos": {
+  "forever": 3357
+ },
+ "Mozilla": {},
+ "MIPS": {
+  "forever": 9253
+ },
+ "Vewd": {},
+ "Cisco": {},
+ "Redhat": {
+  "forever": 32226
+ },
+ "Szeged": {},
+ "Loongson": {
+  "forever": 31731
+ },
+ "MediaTek": {},
+ "Island": {},
+ "Linaro": {},
+ "Chinese Academy of Sciences": {
+  "forever": 66287
+ },
+ "Gentoo": {},
+ "SiFive": {},
+ "ByteDance": {}
+}

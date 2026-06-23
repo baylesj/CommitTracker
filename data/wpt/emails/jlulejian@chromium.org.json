@@ -1,0 +1,32 @@
+[
+ {
+  "date": "2026-05-27T11:29:21Z",
+  "kind": "author",
+  "peers": [
+   "tjudkins@chromium.org"
+  ],
+  "additions": 3,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-05-29T04:01:54Z",
+  "kind": "author",
+  "peers": [
+   "tjudkins@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-11T01:00:34Z",
+  "kind": "author",
+  "peers": [
+   "tjudkins@chromium.org"
+  ],
+  "additions": 48,
+  "deletions": 22,
+  "files": 1
+ }
+]

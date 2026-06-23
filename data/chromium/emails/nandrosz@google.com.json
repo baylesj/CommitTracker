@@ -1,0 +1,24 @@
+[
+ {
+  "date": "2026-05-26T18:53:53Z",
+  "kind": "author",
+  "peers": [
+   "sauski@google.com",
+   "dewittj@chromium.org"
+  ],
+  "additions": 160,
+  "deletions": 1,
+  "files": 4
+ },
+ {
+  "date": "2026-06-12T00:12:55Z",
+  "kind": "author",
+  "peers": [
+   "dpenning@chromium.org",
+   "estalin@chromium.org"
+  ],
+  "additions": 25,
+  "deletions": 0,
+  "files": 6
+ }
+]

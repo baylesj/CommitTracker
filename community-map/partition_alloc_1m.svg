@@ -1,0 +1,39 @@
+<svg width="4000" height="2000" viewBox="-0.025 -0.025 2.05 1.05" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    path {
+      fill: none;
+      stroke-linecap: round;
+      stroke-opacity: 0.4;
+    }
+
+    text {
+      text-anchor: middle;
+      alignment-baseline: hanging;
+    }
+  </style>
+  <g opacity="0.4">
+<path d="M1.356 0.453 Q1.185 0.199 0.652 0.227" stroke="hsl(0.0,100%,35%)" stroke-width="0.04125"></path>
+<path d="M1.356 0.453 Q1.118 0.108 0.392 0.148" stroke="hsl(0.0,100%,35%)" stroke-width="0.01375"></path>
+<path d="M1.356 0.453 Q1.619 0.319 1.415 0.161" stroke="hsl(0.0,100%,35%)" stroke-width="0.06875"></path>
+<path d="M1.356 0.453 Q1.575 0.392 1.504 0.272" stroke="hsl(0.0,100%,35%)" stroke-width="0.01375"></path>
+<path d="M1.356 0.453 Q1.707 0.431 1.741 0.254" stroke="hsl(0.0,100%,35%)" stroke-width="0.01375"></path>
+<path d="M1.356 0.453 Q1.421 0.642 1.805 0.651" stroke="hsl(0.0,100%,35%)" stroke-width="0.02750"></path>
+<path d="M0.652 0.227 Q0.493 0.392 0.781 0.506" stroke="hsl(180.0,100%,35%)" stroke-width="0.01375"></path>
+<path d="M0.652 0.227 Q0.585 0.136 0.392 0.148" stroke="hsl(180.0,100%,35%)" stroke-width="0.05500"></path>
+<path d="M0.652 0.227 Q1.015 0.252 1.144 0.080" stroke="hsl(180.0,100%,35%)" stroke-width="0.01375"></path>
+<path d="M0.652 0.227 Q1.086 0.347 1.415 0.161" stroke="hsl(180.0,100%,35%)" stroke-width="0.01375"></path>
+<path d="M0.518 0.573 Q0.795 0.336 0.392 0.148" stroke="hsl(180.0,100%,35%)" stroke-width="0.01375"></path>
+<path d="M0.518 0.573 Q1.033 0.681 1.356 0.453" stroke="hsl(180.0,100%,35%)" stroke-width="0.01375"></path>
+<path d="M0.518 0.573 Q0.862 0.427 0.652 0.227" stroke="hsl(180.0,100%,35%)" stroke-width="0.01375"></path>
+</g>
+<text x="1.356" y="0.398" font-size="0.110335" fill="hsl(0.0,100%,20%)">arthursonzogni</text>
+<text x="0.652" y="0.178" font-size="0.097802" fill="hsl(180.0,100%,20%)">tasak</text>
+<text x="0.392" y="0.112" font-size="0.072232" fill="hsl(180.0,100%,20%)">keishi</text>
+<text x="1.415" y="0.125" font-size="0.072232" fill="hsl(0.0,100%,20%)">nuskos</text>
+<text x="1.504" y="0.257" font-size="0.029488" fill="hsl(0.0,100%,20%)">kdlee</text>
+<text x="1.741" y="0.240" font-size="0.029488" fill="hsl(0.0,100%,20%)">wfh</text>
+<text x="1.805" y="0.631" font-size="0.041703" fill="hsl(0.0,100%,20%)">yukishiino</text>
+<text x="0.518" y="0.548" font-size="0.051075" fill="hsl(180.0,100%,20%)">mikt</text>
+<text x="0.781" y="0.491" font-size="0.029488" fill="hsl(180.0,100%,20%)">gab</text>
+<text x="1.144" y="0.065" font-size="0.029488" fill="hsl(180.0,100%,20%)">dcheng</text>
+</svg>

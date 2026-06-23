@@ -1,0 +1,57 @@
+[
+ {
+  "date": "2026-05-20T13:13:51Z",
+  "kind": "author",
+  "peers": [
+   "dullweber",
+   "zalmashni"
+  ],
+  "additions": 37,
+  "deletions": 278,
+  "files": 15
+ },
+ {
+  "date": "2026-05-29T15:26:49Z",
+  "kind": "author",
+  "peers": [
+   "fsenra",
+   "msramek"
+  ],
+  "additions": 32,
+  "deletions": 100,
+  "files": 8
+ },
+ {
+  "date": "2026-06-03T16:20:48Z",
+  "kind": "author",
+  "peers": [
+   "dullweber",
+   "treib"
+  ],
+  "additions": 163,
+  "deletions": 470,
+  "files": 44
+ },
+ {
+  "date": "2026-06-03T11:04:15Z",
+  "kind": "author",
+  "peers": [
+   "treib",
+   "zalmashni"
+  ],
+  "additions": 21,
+  "deletions": 9,
+  "files": 2
+ },
+ {
+  "date": "2026-06-17T13:33:56Z",
+  "kind": "author",
+  "peers": [
+   "dullweber",
+   "zalmashni"
+  ],
+  "additions": 27,
+  "deletions": 1,
+  "files": 8
+ }
+]

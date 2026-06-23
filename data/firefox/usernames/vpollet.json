@@ -1,0 +1,50 @@
+[
+ {
+  "date": "2026-04-30T18:16:26Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 22,
+  "deletions": 3,
+  "files": 1
+ },
+ {
+  "date": "2026-05-15T14:14:12Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 29,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2026-05-19T13:18:26Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 15,
+  "deletions": 3,
+  "files": 2
+ },
+ {
+  "date": "2026-05-27T21:59:25Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 17,
+  "deletions": 4,
+  "files": 2
+ },
+ {
+  "date": "2026-05-27T21:58:59Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 71,
+  "deletions": 1,
+  "files": 2
+ },
+ {
+  "date": "2026-06-18T14:25:05Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 7,
+  "deletions": 0,
+  "files": 1
+ }
+]

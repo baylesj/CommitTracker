@@ -1,0 +1,22 @@
+[
+ {
+  "date": "2026-04-10T04:02:29Z",
+  "kind": "author",
+  "peers": [
+   "szuend@chromium.org"
+  ],
+  "additions": 14,
+  "deletions": 1,
+  "files": 2
+ },
+ {
+  "date": "2026-04-13T18:57:58Z",
+  "kind": "author",
+  "peers": [
+   "pfaffe@chromium.org"
+  ],
+  "additions": 27,
+  "deletions": 2,
+  "files": 2
+ }
+]

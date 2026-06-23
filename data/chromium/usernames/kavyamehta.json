@@ -1,0 +1,25 @@
+[
+ {
+  "date": "2026-05-29T18:19:01Z",
+  "kind": "author",
+  "peers": [
+   "aaronmoss",
+   "kyraseevers",
+   "lucasradaelli"
+  ],
+  "additions": 67,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-05T19:37:46Z",
+  "kind": "author",
+  "peers": [
+   "kyraseevers",
+   "lucasradaelli"
+  ],
+  "additions": 72,
+  "deletions": 0,
+  "files": 1
+ }
+]

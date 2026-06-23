@@ -1,0 +1,33 @@
+<svg width="4000" height="2000" viewBox="-0.025 -0.025 2.05 1.05" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    path {
+      fill: none;
+      stroke-linecap: round;
+      stroke-opacity: 0.4;
+    }
+
+    text {
+      text-anchor: middle;
+      alignment-baseline: hanging;
+    }
+  </style>
+  <g opacity="0.4">
+<path d="M1.379 0.541 Q0.589 0.565 0.464 0.955" stroke="hsl(0.0,100%,35%)" stroke-width="0.01571"></path>
+<path d="M1.379 0.541 Q1.491 0.617 1.664 0.578" stroke="hsl(0.0,100%,35%)" stroke-width="0.03143"></path>
+<path d="M1.379 0.541 Q1.712 0.509 1.724 0.340" stroke="hsl(0.0,100%,35%)" stroke-width="0.01571"></path>
+<path d="M0.464 0.955 Q0.534 0.891 0.424 0.842" stroke="hsl(0.0,100%,35%)" stroke-width="0.03143"></path>
+<path d="M0.464 0.955 Q1.007 0.632 0.495 0.296" stroke="hsl(0.0,100%,35%)" stroke-width="0.01571"></path>
+<path d="M0.464 0.955 Q0.764 0.704 0.340 0.502" stroke="hsl(0.0,100%,35%)" stroke-width="0.01571"></path>
+<path d="M0.495 0.296 Q0.252 0.368 0.340 0.502" stroke="hsl(180.0,100%,35%)" stroke-width="0.06285"></path>
+<path d="M0.495 0.296 Q0.552 0.398 0.763 0.392" stroke="hsl(180.0,100%,35%)" stroke-width="0.07857"></path>
+<path d="M0.495 0.296 Q1.074 0.564 1.724 0.340" stroke="hsl(180.0,100%,35%)" stroke-width="0.01571"></path>
+</g>
+<text x="1.379" y="0.507" font-size="0.066667" fill="hsl(0.0,100%,20%)">helmut</text>
+<text x="0.464" y="0.918" font-size="0.074536" fill="hsl(0.0,100%,20%)">szuend</text>
+<text x="1.664" y="0.555" font-size="0.047140" fill="hsl(0.0,100%,20%)">wolfi</text>
+<text x="1.724" y="0.317" font-size="0.047140" fill="hsl(0.0,100%,20%)">pfaffe</text>
+<text x="0.495" y="0.240" font-size="0.110554" fill="hsl(180.0,100%,20%)">jacktfranklin</text>
+<text x="0.340" y="0.465" font-size="0.074536" fill="hsl(180.0,100%,20%)">kimanh</text>
+<text x="0.763" y="0.355" font-size="0.074536" fill="hsl(180.0,100%,20%)">alinavarkki</text>
+<text x="0.424" y="0.819" font-size="0.047140" fill="hsl(0.0,100%,20%)">leese</text>
+</svg>

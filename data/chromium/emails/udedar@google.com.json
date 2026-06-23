@@ -1,0 +1,57 @@
+[
+ {
+  "date": "2026-05-20T07:36:08Z",
+  "kind": "author",
+  "peers": [
+   "gavinwill@chromium.org",
+   "khorimoto@chromium.org"
+  ],
+  "additions": 3,
+  "deletions": 3,
+  "files": 1
+ },
+ {
+  "date": "2026-05-20T07:29:21Z",
+  "kind": "author",
+  "peers": [
+   "gavinwill@chromium.org",
+   "khorimoto@chromium.org"
+  ],
+  "additions": 3,
+  "deletions": 3,
+  "files": 1
+ },
+ {
+  "date": "2026-05-27T05:37:18Z",
+  "kind": "author",
+  "peers": [
+   "khorimoto@chromium.org",
+   "gavinwill@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-03T05:04:42Z",
+  "kind": "author",
+  "peers": [
+   "khorimoto@chromium.org",
+   "gavinwill@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-06-11T05:05:12Z",
+  "kind": "author",
+  "peers": [
+   "khorimoto@chromium.org",
+   "jimmyxgong@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 40,
+  "files": 8
+ }
+]

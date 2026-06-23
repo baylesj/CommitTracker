@@ -1,0 +1,35 @@
+[
+ {
+  "date": "2026-05-26T19:18:33Z",
+  "kind": "author",
+  "peers": [
+   "syoussefi",
+   "vasilyt"
+  ],
+  "additions": 18,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-06-04T21:28:42Z",
+  "kind": "author",
+  "peers": [
+   "abdolrashidi",
+   "syoussefi"
+  ],
+  "additions": 118,
+  "deletions": 18,
+  "files": 3
+ },
+ {
+  "date": "2026-06-15T18:07:13Z",
+  "kind": "author",
+  "peers": [
+   "geofflang",
+   "syoussefi"
+  ],
+  "additions": 179,
+  "deletions": 1,
+  "files": 3
+ }
+]

@@ -1,0 +1,719 @@
+[
+ {
+  "date": "2026-01-12T16:15:13Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org",
+   "samarchehade@google.com"
+  ],
+  "additions": 5,
+  "deletions": 7,
+  "files": 3
+ },
+ {
+  "date": "2026-01-14T14:16:57Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org",
+   "samarchehade@google.com"
+  ],
+  "additions": 20,
+  "deletions": 12,
+  "files": 4
+ },
+ {
+  "date": "2026-01-14T13:23:22Z",
+  "kind": "author",
+  "peers": [
+   "agonch@google.com",
+   "mlbipin@google.com"
+  ],
+  "additions": 5,
+  "deletions": 6,
+  "files": 2
+ },
+ {
+  "date": "2026-01-14T12:23:29Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org",
+   "triploblastic@google.com"
+  ],
+  "additions": 3,
+  "deletions": 21,
+  "files": 10
+ },
+ {
+  "date": "2026-01-15T15:01:51Z",
+  "kind": "author",
+  "peers": [
+   "samarchehade@google.com",
+   "myuu@google.com"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-01-15T11:21:31Z",
+  "kind": "author",
+  "peers": [
+   "mlbipin@google.com",
+   "bsazonov@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2026-01-19T14:48:13Z",
+  "kind": "author",
+  "peers": [
+   "mlbipin@google.com",
+   "triploblastic@google.com"
+  ],
+  "additions": 1,
+  "deletions": 27,
+  "files": 3
+ },
+ {
+  "date": "2026-01-19T12:49:43Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org",
+   "samarchehade@google.com"
+  ],
+  "additions": 32,
+  "deletions": 0,
+  "files": 7
+ },
+ {
+  "date": "2026-01-26T10:34:10Z",
+  "kind": "author",
+  "peers": [
+   "mlbipin@google.com",
+   "samarchehade@google.com"
+  ],
+  "additions": 5,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-02-03T13:27:15Z",
+  "kind": "author",
+  "peers": [
+   "samarchehade@google.com",
+   "bsazonov@chromium.org"
+  ],
+  "additions": 246,
+  "deletions": 7,
+  "files": 11
+ },
+ {
+  "date": "2026-02-25T09:28:20Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org"
+  ],
+  "additions": 283,
+  "deletions": 33,
+  "files": 14
+ },
+ {
+  "date": "2026-02-26T14:26:43Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org"
+  ],
+  "additions": 287,
+  "deletions": 33,
+  "files": 14
+ },
+ {
+  "date": "2026-03-02T17:39:52Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org"
+  ],
+  "additions": 289,
+  "deletions": 33,
+  "files": 14
+ },
+ {
+  "date": "2026-03-02T16:25:57Z",
+  "kind": "review",
+  "peers": [
+   "josefraska@google.com"
+  ],
+  "additions": 3,
+  "deletions": 16,
+  "files": 2
+ },
+ {
+  "date": "2026-03-04T16:45:19Z",
+  "kind": "author",
+  "peers": [
+   "samarchehade@google.com"
+  ],
+  "additions": 37,
+  "deletions": 26,
+  "files": 2
+ },
+ {
+  "date": "2026-03-04T09:15:26Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-03-11T17:30:11Z",
+  "kind": "author",
+  "peers": [
+   "mlbipin@google.com"
+  ],
+  "additions": 118,
+  "deletions": 9,
+  "files": 8
+ },
+ {
+  "date": "2026-03-11T17:29:42Z",
+  "kind": "author",
+  "peers": [
+   "samarchehade@google.com"
+  ],
+  "additions": 216,
+  "deletions": 11,
+  "files": 5
+ },
+ {
+  "date": "2026-03-11T15:55:39Z",
+  "kind": "author",
+  "peers": [
+   "samarchehade@google.com",
+   "bsazonov@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 60,
+  "files": 2
+ },
+ {
+  "date": "2026-03-16T17:05:20Z",
+  "kind": "author",
+  "peers": [
+   "samarchehade@google.com",
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 237,
+  "deletions": 15,
+  "files": 5
+ },
+ {
+  "date": "2026-03-17T17:56:38Z",
+  "kind": "author",
+  "peers": [
+   "samarchehade@google.com",
+   "agonch@google.com"
+  ],
+  "additions": 13,
+  "deletions": 12,
+  "files": 2
+ },
+ {
+  "date": "2026-03-17T17:44:27Z",
+  "kind": "author",
+  "peers": [
+   "agonch@google.com",
+   "samarchehade@google.com"
+  ],
+  "additions": 214,
+  "deletions": 5,
+  "files": 4
+ },
+ {
+  "date": "2026-03-17T13:37:13Z",
+  "kind": "author",
+  "peers": [
+   "samarchehade@google.com",
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 255,
+  "deletions": 15,
+  "files": 5
+ },
+ {
+  "date": "2026-03-18T10:54:56Z",
+  "kind": "review",
+  "peers": [
+   "samarchehade@google.com"
+  ],
+  "additions": 4,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-03-18T10:37:03Z",
+  "kind": "author",
+  "peers": [
+   "triploblastic@google.com",
+   "lbarczynski@google.com"
+  ],
+  "additions": 0,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-03-17T21:08:00Z",
+  "kind": "review",
+  "peers": [
+   "agonch@google.com"
+  ],
+  "additions": 102,
+  "deletions": 34,
+  "files": 2
+ },
+ {
+  "date": "2026-03-20T12:22:19Z",
+  "kind": "author",
+  "peers": [
+   "lbarczynski@google.com"
+  ],
+  "additions": 18,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-03-20T12:05:23Z",
+  "kind": "review",
+  "peers": [
+   "lbarczynski@google.com"
+  ],
+  "additions": 61,
+  "deletions": 20,
+  "files": 1
+ },
+ {
+  "date": "2026-03-20T11:51:29Z",
+  "kind": "author",
+  "peers": [
+   "samarchehade@google.com"
+  ],
+  "additions": 33,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-03-20T10:42:13Z",
+  "kind": "author",
+  "peers": [
+   "mdjones@chromium.org",
+   "samarchehade@google.com"
+  ],
+  "additions": 165,
+  "deletions": 47,
+  "files": 9
+ },
+ {
+  "date": "2026-03-23T15:39:33Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org"
+  ],
+  "additions": 41,
+  "deletions": 5,
+  "files": 6
+ },
+ {
+  "date": "2026-03-23T11:56:23Z",
+  "kind": "author",
+  "peers": [
+   "samarchehade@google.com"
+  ],
+  "additions": 6,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-04-01T11:23:21Z",
+  "kind": "review",
+  "peers": [
+   "myuu@google.com"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-04-08T18:50:17Z",
+  "kind": "author",
+  "peers": [
+   "triploblastic@google.com",
+   "pnoland@chromium.org"
+  ],
+  "additions": 4,
+  "deletions": 8,
+  "files": 2
+ },
+ {
+  "date": "2026-04-08T16:05:53Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org"
+  ],
+  "additions": 80,
+  "deletions": 17,
+  "files": 5
+ },
+ {
+  "date": "2026-04-08T16:02:48Z",
+  "kind": "author",
+  "peers": [
+   "samarchehade@google.com",
+   "mdjones@chromium.org"
+  ],
+  "additions": 126,
+  "deletions": 13,
+  "files": 6
+ },
+ {
+  "date": "2026-04-08T15:58:37Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org"
+  ],
+  "additions": 200,
+  "deletions": 26,
+  "files": 11
+ },
+ {
+  "date": "2026-04-08T12:20:05Z",
+  "kind": "review",
+  "peers": [
+   "samarchehade@google.com"
+  ],
+  "additions": 18,
+  "deletions": 1,
+  "files": 4
+ },
+ {
+  "date": "2026-04-09T11:36:14Z",
+  "kind": "author",
+  "peers": [
+   "samarchehade@google.com"
+  ],
+  "additions": 2,
+  "deletions": 3,
+  "files": 1
+ },
+ {
+  "date": "2026-04-10T10:56:35Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org"
+  ],
+  "additions": 4,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-04-13T18:37:59Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org"
+  ],
+  "additions": 11,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-04-17T13:24:31Z",
+  "kind": "review",
+  "peers": [
+   "lbarczynski@google.com"
+  ],
+  "additions": 4,
+  "deletions": 7,
+  "files": 1
+ },
+ {
+  "date": "2026-04-21T14:41:29Z",
+  "kind": "author",
+  "peers": [
+   "samarchehade@google.com"
+  ],
+  "additions": 100,
+  "deletions": 8,
+  "files": 5
+ },
+ {
+  "date": "2026-04-21T12:35:20Z",
+  "kind": "author",
+  "peers": [
+   "myuu@google.com"
+  ],
+  "additions": 37,
+  "deletions": 0,
+  "files": 7
+ },
+ {
+  "date": "2026-04-23T20:22:06Z",
+  "kind": "author",
+  "peers": [
+   "clhager@google.com"
+  ],
+  "additions": 3,
+  "deletions": 3,
+  "files": 2
+ },
+ {
+  "date": "2026-04-23T12:41:43Z",
+  "kind": "author",
+  "peers": [
+   "samarchehade@google.com"
+  ],
+  "additions": 100,
+  "deletions": 8,
+  "files": 5
+ },
+ {
+  "date": "2026-04-24T14:51:16Z",
+  "kind": "author",
+  "peers": [
+   "mlbipin@google.com"
+  ],
+  "additions": 3,
+  "deletions": 3,
+  "files": 1
+ },
+ {
+  "date": "2026-04-28T14:48:38Z",
+  "kind": "author",
+  "peers": [
+   "clhager@google.com"
+  ],
+  "additions": 51,
+  "deletions": 11,
+  "files": 3
+ },
+ {
+  "date": "2026-04-28T14:47:55Z",
+  "kind": "author",
+  "peers": [
+   "myuu@google.com"
+  ],
+  "additions": 7,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-04-30T18:08:32Z",
+  "kind": "author",
+  "peers": [
+   "pnoland@chromium.org",
+   "lbarczynski@google.com",
+   "mlbipin@google.com"
+  ],
+  "additions": 57,
+  "deletions": 9,
+  "files": 3
+ },
+ {
+  "date": "2026-04-30T14:41:22Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org"
+  ],
+  "additions": 56,
+  "deletions": 43,
+  "files": 4
+ },
+ {
+  "date": "2026-05-04T11:48:19Z",
+  "kind": "review",
+  "peers": [
+   "bsazonov@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-05-05T15:39:45Z",
+  "kind": "author",
+  "peers": [
+   "myuu@google.com"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-05-06T13:57:29Z",
+  "kind": "author",
+  "peers": [
+   "samarchehade@google.com"
+  ],
+  "additions": 32,
+  "deletions": 3,
+  "files": 3
+ },
+ {
+  "date": "2026-05-07T08:49:24Z",
+  "kind": "review",
+  "peers": [
+   "lbarczynski@google.com"
+  ],
+  "additions": 31,
+  "deletions": 6,
+  "files": 4
+ },
+ {
+  "date": "2026-05-19T12:47:35Z",
+  "kind": "review",
+  "peers": [
+   "bsazonov@chromium.org"
+  ],
+  "additions": 10,
+  "deletions": 16,
+  "files": 2
+ },
+ {
+  "date": "2026-05-27T17:36:16Z",
+  "kind": "author",
+  "peers": [
+   "clhager@google.com"
+  ],
+  "additions": 3,
+  "deletions": 3,
+  "files": 2
+ },
+ {
+  "date": "2026-05-27T13:45:15Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org"
+  ],
+  "additions": 137,
+  "deletions": 21,
+  "files": 6
+ },
+ {
+  "date": "2026-05-27T09:54:20Z",
+  "kind": "author",
+  "peers": [
+   "myuu@google.com"
+  ],
+  "additions": 50,
+  "deletions": 5,
+  "files": 6
+ },
+ {
+  "date": "2026-05-27T08:35:51Z",
+  "kind": "author",
+  "peers": [
+   "triploblastic@google.com"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-05-28T18:29:42Z",
+  "kind": "author",
+  "peers": [
+   "lbarczynski@google.com",
+   "bsazonov@chromium.org"
+  ],
+  "additions": 223,
+  "deletions": 17,
+  "files": 11
+ },
+ {
+  "date": "2026-05-29T09:03:53Z",
+  "kind": "author",
+  "peers": [
+   "samarchehade@google.com"
+  ],
+  "additions": 8,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-05-29T09:03:22Z",
+  "kind": "author",
+  "peers": [
+   "lbarczynski@google.com",
+   "mlbipin@google.com"
+  ],
+  "additions": 52,
+  "deletions": 1,
+  "files": 5
+ },
+ {
+  "date": "2026-06-11T13:33:55Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org"
+  ],
+  "additions": 8,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-06-12T10:35:28Z",
+  "kind": "review",
+  "peers": [
+   "josefraska@google.com"
+  ],
+  "additions": 27,
+  "deletions": 1,
+  "files": 7
+ },
+ {
+  "date": "2026-06-15T10:35:29Z",
+  "kind": "author",
+  "peers": [
+   "mlbipin@google.com"
+  ],
+  "additions": 1,
+  "deletions": 46,
+  "files": 4
+ },
+ {
+  "date": "2026-06-18T09:59:56Z",
+  "kind": "review",
+  "peers": [
+   "samarchehade@google.com"
+  ],
+  "additions": 6,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-06-19T22:26:30Z",
+  "kind": "author",
+  "peers": [
+   "quacksort@google.com",
+   "finnur@chromium.org",
+   "myuu@google.com",
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 26,
+  "deletions": 49,
+  "files": 8
+ },
+ {
+  "date": "2026-06-19T22:04:32Z",
+  "kind": "author",
+  "peers": [
+   "lbarczynski@google.com",
+   "bsazonov@chromium.org"
+  ],
+  "additions": 85,
+  "deletions": 54,
+  "files": 10
+ }
+]

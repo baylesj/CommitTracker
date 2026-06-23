@@ -1,0 +1,42 @@
+{
+ "Individuals": {
+  "forever": 525
+ },
+ "Unknown": {},
+ "Google": {
+  "forever": 7595540
+ },
+ "Nvidia": {
+  "forever": 0
+ },
+ "Microsoft": {
+  "forever": 536
+ },
+ "LGE": {},
+ "Mozilla": {
+  "forever": 368
+ },
+ "Meta": {
+  "forever": 319
+ },
+ "Intel": {
+  "forever": 274
+ },
+ "Hyperconnect": {
+  "forever": 44
+ },
+ "Canonical": {},
+ "UC Santa Barbara": {},
+ "Imagination": {},
+ "Igalia": {},
+ "Opera": {},
+ "Amazon": {},
+ "Cisco": {},
+ "MIPS": {},
+ "Vewd": {},
+ "Collabora": {},
+ "ARM": {},
+ "Samsung": {},
+ "Loongson": {},
+ "Island": {}
+}

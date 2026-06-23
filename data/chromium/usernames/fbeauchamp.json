@@ -1,0 +1,902 @@
+[
+ {
+  "date": "2026-01-16T14:53:46Z",
+  "kind": "author",
+  "peers": [
+   "joemerramos",
+   "sebsg"
+  ],
+  "additions": 94,
+  "deletions": 0,
+  "files": 6
+ },
+ {
+  "date": "2026-01-21T23:18:52Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 26,
+  "deletions": 10,
+  "files": 1
+ },
+ {
+  "date": "2026-01-21T22:05:30Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 116,
+  "deletions": 83,
+  "files": 3
+ },
+ {
+  "date": "2026-01-27T20:18:29Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "joemerramos"
+  ],
+  "additions": 19,
+  "deletions": 4,
+  "files": 4
+ },
+ {
+  "date": "2026-02-06T19:26:43Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "gambard"
+  ],
+  "additions": 62,
+  "deletions": 61,
+  "files": 8
+ },
+ {
+  "date": "2026-02-05T22:38:29Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "gambard",
+   "rsult"
+  ],
+  "additions": 44,
+  "deletions": 38,
+  "files": 12
+ },
+ {
+  "date": "2026-02-05T16:56:45Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 52,
+  "deletions": 26,
+  "files": 6
+ },
+ {
+  "date": "2026-02-03T17:28:07Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 1,
+  "deletions": 11,
+  "files": 3
+ },
+ {
+  "date": "2026-02-03T17:04:18Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "joemerramos"
+  ],
+  "additions": 16,
+  "deletions": 16,
+  "files": 5
+ },
+ {
+  "date": "2026-02-02T21:10:11Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "rohitrao"
+  ],
+  "additions": 151,
+  "deletions": 145,
+  "files": 18
+ },
+ {
+  "date": "2026-02-02T16:54:40Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 31,
+  "deletions": 0,
+  "files": 6
+ },
+ {
+  "date": "2026-02-02T15:23:51Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 19,
+  "deletions": 9,
+  "files": 3
+ },
+ {
+  "date": "2026-01-30T20:46:26Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "kanouche"
+  ],
+  "additions": 22,
+  "deletions": 19,
+  "files": 5
+ },
+ {
+  "date": "2026-01-30T16:29:28Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "joemerramos"
+  ],
+  "additions": 18,
+  "deletions": 18,
+  "files": 6
+ },
+ {
+  "date": "2026-01-30T16:12:47Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "joemerramos"
+  ],
+  "additions": 3,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-01-29T15:50:00Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "joemerramos"
+  ],
+  "additions": 27,
+  "deletions": 26,
+  "files": 14
+ },
+ {
+  "date": "2026-01-29T15:34:39Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 10,
+  "deletions": 48,
+  "files": 3
+ },
+ {
+  "date": "2026-01-29T15:23:47Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "joemerramos"
+  ],
+  "additions": 18,
+  "deletions": 18,
+  "files": 10
+ },
+ {
+  "date": "2026-01-29T14:47:56Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "kanouche"
+  ],
+  "additions": 4,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-01-28T18:54:19Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "kanouche"
+  ],
+  "additions": 7,
+  "deletions": 24,
+  "files": 4
+ },
+ {
+  "date": "2026-01-28T15:32:27Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 15,
+  "deletions": 16,
+  "files": 6
+ },
+ {
+  "date": "2026-02-10T18:19:52Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "sebsg"
+  ],
+  "additions": 135,
+  "deletions": 1,
+  "files": 6
+ },
+ {
+  "date": "2026-02-12T15:51:50Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 7,
+  "deletions": 31,
+  "files": 5
+ },
+ {
+  "date": "2026-02-25T20:15:54Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 2,
+  "deletions": 23,
+  "files": 4
+ },
+ {
+  "date": "2026-02-25T15:36:54Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 45,
+  "deletions": 18,
+  "files": 7
+ },
+ {
+  "date": "2026-02-23T17:04:16Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "gambard"
+  ],
+  "additions": 38,
+  "deletions": 196,
+  "files": 14
+ },
+ {
+  "date": "2026-02-20T18:25:01Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "eic"
+  ],
+  "additions": 142,
+  "deletions": 10,
+  "files": 10
+ },
+ {
+  "date": "2026-02-18T14:12:34Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 70,
+  "deletions": 31,
+  "files": 3
+ },
+ {
+  "date": "2026-02-26T19:51:21Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "gambard",
+   "ginnyhuang"
+  ],
+  "additions": 286,
+  "deletions": 268,
+  "files": 48
+ },
+ {
+  "date": "2026-02-26T16:31:10Z",
+  "kind": "author",
+  "peers": [
+   "marq",
+   "rohitrao"
+  ],
+  "additions": 14,
+  "deletions": 14,
+  "files": 8
+ },
+ {
+  "date": "2026-03-04T19:48:54Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "rohitrao"
+  ],
+  "additions": 221,
+  "deletions": 187,
+  "files": 25
+ },
+ {
+  "date": "2026-03-04T15:26:38Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "gambard"
+  ],
+  "additions": 7,
+  "deletions": 20,
+  "files": 9
+ },
+ {
+  "date": "2026-03-06T18:18:43Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 76,
+  "deletions": 76,
+  "files": 10
+ },
+ {
+  "date": "2026-03-09T20:57:03Z",
+  "kind": "author",
+  "peers": [
+   "kanouche",
+   "nicolasmacbeth"
+  ],
+  "additions": 53,
+  "deletions": 52,
+  "files": 7
+ },
+ {
+  "date": "2026-03-13T14:57:14Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "kanouche"
+  ],
+  "additions": 105,
+  "deletions": 29,
+  "files": 3
+ },
+ {
+  "date": "2026-03-12T19:17:42Z",
+  "kind": "author",
+  "peers": [
+   "kanouche",
+   "nicolasmacbeth"
+  ],
+  "additions": 35,
+  "deletions": 30,
+  "files": 6
+ },
+ {
+  "date": "2026-03-18T16:39:52Z",
+  "kind": "author",
+  "peers": [
+   "sdefresne",
+   "thestig"
+  ],
+  "additions": 30,
+  "deletions": 0,
+  "files": 6
+ },
+ {
+  "date": "2026-03-19T16:34:18Z",
+  "kind": "author",
+  "peers": [
+   "kanouche",
+   "nicolasmacbeth"
+  ],
+  "additions": 0,
+  "deletions": 6,
+  "files": 1
+ },
+ {
+  "date": "2026-03-25T16:08:36Z",
+  "kind": "author",
+  "peers": [
+   "kanouche",
+   "nicolasmacbeth"
+  ],
+  "additions": 261,
+  "deletions": 93,
+  "files": 9
+ },
+ {
+  "date": "2026-03-26T17:03:23Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "ginnyhuang"
+  ],
+  "additions": 154,
+  "deletions": 10,
+  "files": 16
+ },
+ {
+  "date": "2026-03-26T15:07:14Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "rohitrao"
+  ],
+  "additions": 84,
+  "deletions": 83,
+  "files": 13
+ },
+ {
+  "date": "2026-03-30T15:51:21Z",
+  "kind": "author",
+  "peers": [
+   "msarda",
+   "samarchehade"
+  ],
+  "additions": 33,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2026-04-01T13:27:31Z",
+  "kind": "author",
+  "peers": [
+   "gambard",
+   "nicolasmacbeth"
+  ],
+  "additions": 119,
+  "deletions": 117,
+  "files": 39
+ },
+ {
+  "date": "2026-04-08T22:09:04Z",
+  "kind": "author",
+  "peers": [
+   "ellyjones",
+   "nicolasmacbeth",
+   "sebsg"
+  ],
+  "additions": 77,
+  "deletions": 0,
+  "files": 8
+ },
+ {
+  "date": "2026-04-10T19:12:23Z",
+  "kind": "author",
+  "peers": [
+   "kanouche"
+  ],
+  "additions": 375,
+  "deletions": 147,
+  "files": 12
+ },
+ {
+  "date": "2026-04-10T18:41:45Z",
+  "kind": "author",
+  "peers": [
+   "nicolasmacbeth"
+  ],
+  "additions": 153,
+  "deletions": 111,
+  "files": 5
+ },
+ {
+  "date": "2026-04-10T15:23:30Z",
+  "kind": "review",
+  "peers": [
+   "adamta"
+  ],
+  "additions": 183,
+  "deletions": 47,
+  "files": 17
+ },
+ {
+  "date": "2026-04-13T20:52:53Z",
+  "kind": "author",
+  "peers": [
+   "nicolasmacbeth"
+  ],
+  "additions": 209,
+  "deletions": 183,
+  "files": 51
+ },
+ {
+  "date": "2026-04-13T17:45:57Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "huitingyu",
+   "noyau"
+  ],
+  "additions": 227,
+  "deletions": 15,
+  "files": 32
+ },
+ {
+  "date": "2026-04-13T15:42:18Z",
+  "kind": "author",
+  "peers": [
+   "nicolasmacbeth",
+   "sebsg"
+  ],
+  "additions": 1,
+  "deletions": 43,
+  "files": 2
+ },
+ {
+  "date": "2026-04-15T17:24:22Z",
+  "kind": "author",
+  "peers": [
+   "nicolasmacbeth"
+  ],
+  "additions": 49,
+  "deletions": 50,
+  "files": 6
+ },
+ {
+  "date": "2026-04-15T13:17:00Z",
+  "kind": "author",
+  "peers": [
+   "nicolasmacbeth"
+  ],
+  "additions": 20,
+  "deletions": 21,
+  "files": 5
+ },
+ {
+  "date": "2026-04-17T13:35:44Z",
+  "kind": "author",
+  "peers": [
+   "gambard"
+  ],
+  "additions": 83,
+  "deletions": 9,
+  "files": 10
+ },
+ {
+  "date": "2026-04-23T19:22:57Z",
+  "kind": "author",
+  "peers": [
+   "nicolasmacbeth"
+  ],
+  "additions": 38,
+  "deletions": 38,
+  "files": 6
+ },
+ {
+  "date": "2026-04-23T16:24:50Z",
+  "kind": "author",
+  "peers": [
+   "kanouche",
+   "sebsg"
+  ],
+  "additions": 101,
+  "deletions": 29,
+  "files": 9
+ },
+ {
+  "date": "2026-04-23T14:33:28Z",
+  "kind": "author",
+  "peers": [
+   "adamta"
+  ],
+  "additions": 313,
+  "deletions": 461,
+  "files": 12
+ },
+ {
+  "date": "2026-04-25T12:57:36Z",
+  "kind": "review",
+  "peers": [
+   "joemerramos"
+  ],
+  "additions": 17,
+  "deletions": 15,
+  "files": 2
+ },
+ {
+  "date": "2026-04-24T17:37:51Z",
+  "kind": "author",
+  "peers": [
+   "adamta"
+  ],
+  "additions": 4,
+  "deletions": 10,
+  "files": 2
+ },
+ {
+  "date": "2026-04-24T17:28:34Z",
+  "kind": "review",
+  "peers": [
+   "sebsg"
+  ],
+  "additions": 72,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-04-27T14:34:40Z",
+  "kind": "author",
+  "peers": [
+   "adamta"
+  ],
+  "additions": 9,
+  "deletions": 15,
+  "files": 1
+ },
+ {
+  "date": "2026-04-28T17:08:30Z",
+  "kind": "review",
+  "peers": [
+   "adamta"
+  ],
+  "additions": 58,
+  "deletions": 1,
+  "files": 3
+ },
+ {
+  "date": "2026-05-04T16:13:28Z",
+  "kind": "author",
+  "peers": [
+   "nicolasmacbeth"
+  ],
+  "additions": 374,
+  "deletions": 369,
+  "files": 36
+ },
+ {
+  "date": "2026-05-06T15:23:09Z",
+  "kind": "author",
+  "peers": [
+   "adamta"
+  ],
+  "additions": 639,
+  "deletions": 239,
+  "files": 11
+ },
+ {
+  "date": "2026-05-11T19:36:02Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "yasamans"
+  ],
+  "additions": 195,
+  "deletions": 58,
+  "files": 18
+ },
+ {
+  "date": "2026-05-12T16:36:17Z",
+  "kind": "author",
+  "peers": [
+   "adamta"
+  ],
+  "additions": 242,
+  "deletions": 222,
+  "files": 16
+ },
+ {
+  "date": "2026-05-14T19:54:50Z",
+  "kind": "review",
+  "peers": [
+   "mxlg"
+  ],
+  "additions": 32,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-05-15T13:34:45Z",
+  "kind": "author",
+  "peers": [
+   "adamta"
+  ],
+  "additions": 12,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2026-05-19T14:03:25Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "yasamans"
+  ],
+  "additions": 131,
+  "deletions": 41,
+  "files": 8
+ },
+ {
+  "date": "2026-05-20T19:28:51Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "yasamans"
+  ],
+  "additions": 93,
+  "deletions": 598,
+  "files": 10
+ },
+ {
+  "date": "2026-05-20T19:26:56Z",
+  "kind": "author",
+  "peers": [
+   "yasamans"
+  ],
+  "additions": 175,
+  "deletions": 24,
+  "files": 3
+ },
+ {
+  "date": "2026-05-20T19:25:39Z",
+  "kind": "author",
+  "peers": [
+   "yasamans"
+  ],
+  "additions": 409,
+  "deletions": 5,
+  "files": 4
+ },
+ {
+  "date": "2026-05-21T13:29:05Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "ginnyhuang"
+  ],
+  "additions": 197,
+  "deletions": 1,
+  "files": 12
+ },
+ {
+  "date": "2026-05-22T18:25:21Z",
+  "kind": "author",
+  "peers": [
+   "kanouche"
+  ],
+  "additions": 29,
+  "deletions": 0,
+  "files": 7
+ },
+ {
+  "date": "2026-05-22T13:22:27Z",
+  "kind": "author",
+  "peers": [
+   "yasamans"
+  ],
+  "additions": 65,
+  "deletions": 151,
+  "files": 24
+ },
+ {
+  "date": "2026-05-25T14:20:37Z",
+  "kind": "author",
+  "peers": [
+   "yasamans"
+  ],
+  "additions": 37,
+  "deletions": 41,
+  "files": 3
+ },
+ {
+  "date": "2026-05-27T19:52:46Z",
+  "kind": "author",
+  "peers": [
+   "ginnyhuang",
+   "nicolasmacbeth",
+   "rohitrao"
+  ],
+  "additions": 297,
+  "deletions": 266,
+  "files": 30
+ },
+ {
+  "date": "2026-05-27T14:49:43Z",
+  "kind": "author",
+  "peers": [
+   "olivierrobin"
+  ],
+  "additions": 154,
+  "deletions": 62,
+  "files": 3
+ },
+ {
+  "date": "2026-05-28T15:03:05Z",
+  "kind": "author",
+  "peers": [
+   "marq",
+   "yasamans"
+  ],
+  "additions": 471,
+  "deletions": 61,
+  "files": 31
+ },
+ {
+  "date": "2026-06-01T15:07:53Z",
+  "kind": "author",
+  "peers": [
+   "yasamans"
+  ],
+  "additions": 23,
+  "deletions": 44,
+  "files": 1
+ },
+ {
+  "date": "2026-06-03T21:07:14Z",
+  "kind": "author",
+  "peers": [
+   "adamta"
+  ],
+  "additions": 0,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-03T20:39:23Z",
+  "kind": "author",
+  "peers": [
+   "yasamans"
+  ],
+  "additions": 38,
+  "deletions": 36,
+  "files": 3
+ },
+ {
+  "date": "2026-06-03T19:15:23Z",
+  "kind": "author",
+  "peers": [
+   "yasamans"
+  ],
+  "additions": 44,
+  "deletions": 31,
+  "files": 14
+ },
+ {
+  "date": "2026-06-10T14:51:45Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "gambard",
+   "sebsg"
+  ],
+  "additions": 288,
+  "deletions": 281,
+  "files": 35
+ },
+ {
+  "date": "2026-06-10T14:06:29Z",
+  "kind": "author",
+  "peers": [
+   "adamta"
+  ],
+  "additions": 0,
+  "deletions": 129,
+  "files": 3
+ }
+]

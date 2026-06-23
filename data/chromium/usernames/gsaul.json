@@ -1,0 +1,156 @@
+[
+ {
+  "date": "2026-05-04T17:57:34Z",
+  "kind": "author",
+  "peers": [
+   "nicolasmacbeth",
+   "tarekmakkouk"
+  ],
+  "additions": 133,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-05-05T15:01:22Z",
+  "kind": "author",
+  "peers": [
+   "kanouche",
+   "nicolasmacbeth"
+  ],
+  "additions": 4,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-05-07T17:18:09Z",
+  "kind": "author",
+  "peers": [
+   "kaklilu",
+   "nicolasmacbeth"
+  ],
+  "additions": 228,
+  "deletions": 0,
+  "files": 30
+ },
+ {
+  "date": "2026-05-08T22:22:18Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 186,
+  "deletions": 17,
+  "files": 5
+ },
+ {
+  "date": "2026-05-12T14:46:36Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 417,
+  "deletions": 1,
+  "files": 4
+ },
+ {
+  "date": "2026-05-15T16:30:27Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 530,
+  "deletions": 8,
+  "files": 8
+ },
+ {
+  "date": "2026-05-20T20:43:46Z",
+  "kind": "author",
+  "peers": [
+   "kaklilu",
+   "nicolasmacbeth"
+  ],
+  "additions": 157,
+  "deletions": 140,
+  "files": 42
+ },
+ {
+  "date": "2026-05-20T13:33:35Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 30,
+  "deletions": 20,
+  "files": 7
+ },
+ {
+  "date": "2026-05-21T16:36:10Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 14,
+  "deletions": 4,
+  "files": 1
+ },
+ {
+  "date": "2026-05-21T16:30:18Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 71,
+  "deletions": 8,
+  "files": 6
+ },
+ {
+  "date": "2026-05-25T19:13:29Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "nicolasmacbeth"
+  ],
+  "additions": 166,
+  "deletions": 84,
+  "files": 6
+ },
+ {
+  "date": "2026-05-27T21:31:48Z",
+  "kind": "author",
+  "peers": [
+   "kanouche",
+   "nicolasmacbeth"
+  ],
+  "additions": 833,
+  "deletions": 76,
+  "files": 11
+ },
+ {
+  "date": "2026-06-09T18:23:14Z",
+  "kind": "author",
+  "peers": [
+   "nicolasmacbeth",
+   "rohitrao"
+  ],
+  "additions": 379,
+  "deletions": 0,
+  "files": 10
+ },
+ {
+  "date": "2026-06-11T14:00:09Z",
+  "kind": "author",
+  "peers": [
+   "marq",
+   "nicolasmacbeth"
+  ],
+  "additions": 550,
+  "deletions": 0,
+  "files": 17
+ }
+]

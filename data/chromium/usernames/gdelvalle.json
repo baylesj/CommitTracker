@@ -1,0 +1,49 @@
+[
+ {
+  "date": "2025-10-21T22:11:29Z",
+  "kind": "author",
+  "peers": [
+   "arichiv",
+   "brandm"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-04-22T17:51:37Z",
+  "kind": "author",
+  "peers": [
+   "brandm",
+   "cbiesinger",
+   "ricea"
+  ],
+  "additions": 9,
+  "deletions": 5,
+  "files": 3
+ },
+ {
+  "date": "2026-05-21T03:43:31Z",
+  "kind": "author",
+  "peers": [
+   "brandm",
+   "nhiroki"
+  ],
+  "additions": 59,
+  "deletions": 2,
+  "files": 5
+ },
+ {
+  "date": "2026-06-15T18:31:50Z",
+  "kind": "author",
+  "peers": [
+   "arthursonzogni",
+   "bashi",
+   "brandm",
+   "mkwst"
+  ],
+  "additions": 65,
+  "deletions": 35,
+  "files": 10
+ }
+]

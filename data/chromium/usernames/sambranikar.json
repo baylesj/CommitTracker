@@ -1,0 +1,25 @@
+[
+ {
+  "date": "2026-06-11T05:41:10Z",
+  "kind": "author",
+  "peers": [
+   "birnie",
+   "kenalba",
+   "seobrien"
+  ],
+  "additions": 0,
+  "deletions": 95,
+  "files": 3
+ },
+ {
+  "date": "2026-06-15T06:35:30Z",
+  "kind": "author",
+  "peers": [
+   "kenalba",
+   "seobrien"
+  ],
+  "additions": 0,
+  "deletions": 43,
+  "files": 8
+ }
+]

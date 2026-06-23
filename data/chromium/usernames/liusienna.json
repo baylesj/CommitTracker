@@ -1,0 +1,24 @@
+[
+ {
+  "date": "2026-04-30T01:17:39Z",
+  "kind": "author",
+  "peers": [
+   "alexmitra",
+   "ntfschr"
+  ],
+  "additions": 355,
+  "deletions": 8,
+  "files": 6
+ },
+ {
+  "date": "2026-06-10T01:49:59Z",
+  "kind": "author",
+  "peers": [
+   "alexmitra",
+   "ntfschr"
+  ],
+  "additions": 104,
+  "deletions": 102,
+  "files": 17
+ }
+]

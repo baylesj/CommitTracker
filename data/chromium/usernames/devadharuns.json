@@ -1,0 +1,24 @@
+[
+ {
+  "date": "2026-04-02T16:03:57Z",
+  "kind": "author",
+  "peers": [
+   "bmgordon",
+   "pawliczek"
+  ],
+  "additions": 7,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2026-04-03T15:09:29Z",
+  "kind": "author",
+  "peers": [
+   "bmgordon",
+   "pawliczek"
+  ],
+  "additions": 88,
+  "deletions": 37,
+  "files": 11
+ }
+]

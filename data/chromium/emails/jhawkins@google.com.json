@@ -1,0 +1,163 @@
+[
+ {
+  "date": "2010-12-17T22:21:03Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 282,
+  "deletions": 372,
+  "files": 14
+ },
+ {
+  "date": "2010-12-17T01:49:53Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 48,
+  "deletions": 18,
+  "files": 5
+ },
+ {
+  "date": "2010-12-16T19:56:51Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 0,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2010-12-14T18:34:02Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 22,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2010-12-13T23:25:50Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 83,
+  "deletions": 82,
+  "files": 11
+ },
+ {
+  "date": "2010-03-11T18:25:45Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 65,
+  "deletions": 48,
+  "files": 58
+ },
+ {
+  "date": "2026-05-22T00:30:32Z",
+  "kind": "author",
+  "peers": [
+   "dpapad@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-05-25T00:36:22Z",
+  "kind": "author",
+  "peers": [
+   "jopalmer@chromium.org"
+  ],
+  "additions": 91,
+  "deletions": 91,
+  "files": 11
+ },
+ {
+  "date": "2026-05-22T20:51:16Z",
+  "kind": "author",
+  "peers": [
+   "dclasson@google.com"
+  ],
+  "additions": 29,
+  "deletions": 29,
+  "files": 10
+ },
+ {
+  "date": "2026-05-22T20:03:41Z",
+  "kind": "author",
+  "peers": [
+   "newcomer@chromium.org"
+  ],
+  "additions": 6,
+  "deletions": 6,
+  "files": 2
+ },
+ {
+  "date": "2026-05-26T17:20:50Z",
+  "kind": "author",
+  "peers": [
+   "thakis@chromium.org"
+  ],
+  "additions": 4,
+  "deletions": 186,
+  "files": 6
+ },
+ {
+  "date": "2026-05-26T17:20:24Z",
+  "kind": "author",
+  "peers": [
+   "khorimoto@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-06T19:42:48Z",
+  "kind": "author",
+  "peers": [
+   "achuith@chromium.org",
+   "gavinwill@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2026-06-11T23:51:01Z",
+  "kind": "author",
+  "peers": [
+   "dpapad@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 2840,
+  "files": 30
+ },
+ {
+  "date": "2026-06-17T23:11:43Z",
+  "kind": "author",
+  "peers": [
+   "jimmyxgong@chromium.org",
+   "dpapad@chromium.org"
+  ],
+  "additions": 253,
+  "deletions": 225,
+  "files": 3
+ },
+ {
+  "date": "2026-06-18T21:28:54Z",
+  "kind": "author",
+  "peers": [
+   "abigailbklein@google.com"
+  ],
+  "additions": 3,
+  "deletions": 1,
+  "files": 2
+ },
+ {
+  "date": "2026-06-18T02:25:11Z",
+  "kind": "author",
+  "peers": [
+   "jimmyxgong@chromium.org",
+   "dpapad@chromium.org"
+  ],
+  "additions": 3,
+  "deletions": 8,
+  "files": 3
+ }
+]

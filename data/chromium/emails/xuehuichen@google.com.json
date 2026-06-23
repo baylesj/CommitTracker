@@ -1,0 +1,145 @@
+[
+ {
+  "date": "2026-04-13T20:10:11Z",
+  "kind": "author",
+  "peers": [
+   "darwinyang@chromium.org",
+   "slobodan@chromium.org"
+  ],
+  "additions": 21,
+  "deletions": 3,
+  "files": 3
+ },
+ {
+  "date": "2026-04-27T18:20:10Z",
+  "kind": "author",
+  "peers": [
+   "darwinyang@chromium.org",
+   "smcgruer@chromium.org"
+  ],
+  "additions": 322,
+  "deletions": 61,
+  "files": 16
+ },
+ {
+  "date": "2026-05-04T22:36:16Z",
+  "kind": "author",
+  "peers": [
+   "smcgruer@chromium.org",
+   "slobodan@chromium.org"
+  ],
+  "additions": 19,
+  "deletions": 4,
+  "files": 2
+ },
+ {
+  "date": "2026-05-04T13:30:48Z",
+  "kind": "author",
+  "peers": [
+   "slobodan@chromium.org",
+   "smcgruer@chromium.org"
+  ],
+  "additions": 180,
+  "deletions": 12,
+  "files": 6
+ },
+ {
+  "date": "2026-05-25T16:59:33Z",
+  "kind": "author",
+  "peers": [
+   "agrieve@chromium.org",
+   "slobodan@chromium.org"
+  ],
+  "additions": 270,
+  "deletions": 77,
+  "files": 15
+ },
+ {
+  "date": "2026-05-27T17:47:00Z",
+  "kind": "author",
+  "peers": [
+   "agrieve@chromium.org",
+   "darwinyang@chromium.org"
+  ],
+  "additions": 19,
+  "deletions": 19,
+  "files": 19
+ },
+ {
+  "date": "2026-05-27T16:11:57Z",
+  "kind": "author",
+  "peers": [
+   "agrieve@chromium.org",
+   "slobodan@chromium.org"
+  ],
+  "additions": 286,
+  "deletions": 86,
+  "files": 15
+ },
+ {
+  "date": "2026-06-01T16:03:31Z",
+  "kind": "author",
+  "peers": [
+   "agrieve@chromium.org",
+   "slobodan@chromium.org"
+  ],
+  "additions": 11,
+  "deletions": 157,
+  "files": 3
+ },
+ {
+  "date": "2026-06-15T19:45:58Z",
+  "kind": "author",
+  "peers": [
+   "slobodan@chromium.org",
+   "darwinyang@chromium.org"
+  ],
+  "additions": 84,
+  "deletions": 0,
+  "files": 6
+ },
+ {
+  "date": "2026-06-18T19:26:07Z",
+  "kind": "author",
+  "peers": [
+   "slobodan@chromium.org",
+   "darwinyang@chromium.org"
+  ],
+  "additions": 289,
+  "deletions": 6,
+  "files": 12
+ },
+ {
+  "date": "2026-06-18T17:24:37Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org",
+   "siashah@google.com"
+  ],
+  "additions": 12,
+  "deletions": 5,
+  "files": 3
+ },
+ {
+  "date": "2026-06-19T22:24:44Z",
+  "kind": "author",
+  "peers": [
+   "slobodan@chromium.org",
+   "darwinyang@chromium.org"
+  ],
+  "additions": 24,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-06-19T20:32:10Z",
+  "kind": "author",
+  "peers": [
+   "darwinyang@chromium.org",
+   "slobodan@chromium.org"
+  ],
+  "additions": 55,
+  "deletions": 3,
+  "files": 3
+ }
+]

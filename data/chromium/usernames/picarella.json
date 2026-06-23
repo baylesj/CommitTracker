@@ -1,0 +1,355 @@
+[
+ {
+  "date": "2026-02-18T16:04:44Z",
+  "kind": "author",
+  "peers": [
+   "jsobiech",
+   "schwering"
+  ],
+  "additions": 439,
+  "deletions": 32,
+  "files": 1
+ },
+ {
+  "date": "2026-03-03T08:56:23Z",
+  "kind": "author",
+  "peers": [
+   "fleimgruber",
+   "jihadghanna",
+   "schwering"
+  ],
+  "additions": 8,
+  "deletions": 61,
+  "files": 5
+ },
+ {
+  "date": "2026-03-10T08:34:34Z",
+  "kind": "author",
+  "peers": [
+   "jihadghanna",
+   "osaul"
+  ],
+  "additions": 530,
+  "deletions": 479,
+  "files": 5
+ },
+ {
+  "date": "2026-03-12T10:05:02Z",
+  "kind": "author",
+  "peers": [
+   "jihadghanna",
+   "jsobiech"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-03-12T10:02:11Z",
+  "kind": "author",
+  "peers": [
+   "jihadghanna",
+   "osaul"
+  ],
+  "additions": 9,
+  "deletions": 5,
+  "files": 3
+ },
+ {
+  "date": "2026-03-12T10:00:51Z",
+  "kind": "author",
+  "peers": [
+   "jihadghanna",
+   "jsobiech"
+  ],
+  "additions": 5,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-03-17T14:29:02Z",
+  "kind": "author",
+  "peers": [
+   "brunobraga",
+   "jihadghanna"
+  ],
+  "additions": 13,
+  "deletions": 6,
+  "files": 3
+ },
+ {
+  "date": "2026-03-17T09:26:12Z",
+  "kind": "author",
+  "peers": [
+   "friedrichh",
+   "jihadghanna",
+   "jsobiech"
+  ],
+  "additions": 62,
+  "deletions": 6,
+  "files": 7
+ },
+ {
+  "date": "2026-03-23T10:07:52Z",
+  "kind": "author",
+  "peers": [
+   "fleimgruber",
+   "jihadghanna",
+   "mmaryia"
+  ],
+  "additions": 13,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-03-26T09:20:29Z",
+  "kind": "author",
+  "peers": [
+   "fleimgruber",
+   "vizcay"
+  ],
+  "additions": 121,
+  "deletions": 1,
+  "files": 6
+ },
+ {
+  "date": "2026-03-27T13:32:41Z",
+  "kind": "author",
+  "peers": [
+   "sygiet",
+   "vizcay"
+  ],
+  "additions": 4,
+  "deletions": 110,
+  "files": 5
+ },
+ {
+  "date": "2026-03-27T11:15:09Z",
+  "kind": "author",
+  "peers": [
+   "piotrkotynia",
+   "schwering",
+   "sygiet"
+  ],
+  "additions": 92,
+  "deletions": 326,
+  "files": 7
+ },
+ {
+  "date": "2026-03-27T11:14:56Z",
+  "kind": "author",
+  "peers": [
+   "mastiz",
+   "vizcay"
+  ],
+  "additions": 20,
+  "deletions": 103,
+  "files": 7
+ },
+ {
+  "date": "2026-03-27T10:43:25Z",
+  "kind": "author",
+  "peers": [
+   "piotrkotynia",
+   "schwering",
+   "sygiet"
+  ],
+  "additions": 1,
+  "deletions": 26,
+  "files": 4
+ },
+ {
+  "date": "2026-03-30T13:00:03Z",
+  "kind": "author",
+  "peers": [
+   "battre",
+   "vizcay"
+  ],
+  "additions": 0,
+  "deletions": 16,
+  "files": 1
+ },
+ {
+  "date": "2026-04-13T09:05:20Z",
+  "kind": "author",
+  "peers": [
+   "battre",
+   "vizcay"
+  ],
+  "additions": 11,
+  "deletions": 21,
+  "files": 8
+ },
+ {
+  "date": "2026-04-14T14:57:24Z",
+  "kind": "author",
+  "peers": [
+   "jihadghanna",
+   "schwering"
+  ],
+  "additions": 25,
+  "deletions": 19,
+  "files": 3
+ },
+ {
+  "date": "2026-04-17T10:05:35Z",
+  "kind": "author",
+  "peers": [
+   "fleimgruber",
+   "jihadghanna",
+   "sygiet"
+  ],
+  "additions": 93,
+  "deletions": 67,
+  "files": 4
+ },
+ {
+  "date": "2026-04-20T10:36:35Z",
+  "kind": "author",
+  "peers": [
+   "jihadghanna",
+   "sygiet"
+  ],
+  "additions": 31,
+  "deletions": 24,
+  "files": 2
+ },
+ {
+  "date": "2026-04-21T08:37:49Z",
+  "kind": "author",
+  "peers": [
+   "fleimgruber",
+   "jihadghanna",
+   "sygiet"
+  ],
+  "additions": 140,
+  "deletions": 135,
+  "files": 5
+ },
+ {
+  "date": "2026-04-21T06:12:14Z",
+  "kind": "author",
+  "peers": [
+   "fleimgruber",
+   "jihadghanna",
+   "sygiet"
+  ],
+  "additions": 160,
+  "deletions": 104,
+  "files": 6
+ },
+ {
+  "date": "2026-04-29T14:38:41Z",
+  "kind": "author",
+  "peers": [
+   "jihadghanna",
+   "sygiet"
+  ],
+  "additions": 296,
+  "deletions": 247,
+  "files": 8
+ },
+ {
+  "date": "2026-05-05T13:08:09Z",
+  "kind": "author",
+  "peers": [
+   "fleimgruber",
+   "jihadghanna",
+   "sygiet"
+  ],
+  "additions": 31,
+  "deletions": 1,
+  "files": 4
+ },
+ {
+  "date": "2026-05-07T08:08:28Z",
+  "kind": "author",
+  "peers": [
+   "jihadghanna",
+   "mmoskvitin",
+   "rbpotter",
+   "vizcay"
+  ],
+  "additions": 20,
+  "deletions": 95,
+  "files": 20
+ },
+ {
+  "date": "2026-05-13T13:39:20Z",
+  "kind": "author",
+  "peers": [
+   "dfried",
+   "mikhe",
+   "vizcay"
+  ],
+  "additions": 58,
+  "deletions": 336,
+  "files": 15
+ },
+ {
+  "date": "2026-05-27T09:28:19Z",
+  "kind": "author",
+  "peers": [
+   "jihadghanna",
+   "schwering"
+  ],
+  "additions": 358,
+  "deletions": 567,
+  "files": 4
+ },
+ {
+  "date": "2026-05-29T12:27:45Z",
+  "kind": "author",
+  "peers": [
+   "jihadghanna",
+   "vizcay"
+  ],
+  "additions": 102,
+  "deletions": 342,
+  "files": 3
+ },
+ {
+  "date": "2026-05-29T10:30:37Z",
+  "kind": "author",
+  "peers": [
+   "kinuko",
+   "schwering"
+  ],
+  "additions": 208,
+  "deletions": 153,
+  "files": 16
+ },
+ {
+  "date": "2026-06-08T11:35:30Z",
+  "kind": "author",
+  "peers": [
+   "jihadghanna",
+   "kuchyn"
+  ],
+  "additions": 1061,
+  "deletions": 913,
+  "files": 2
+ },
+ {
+  "date": "2026-06-11T14:17:58Z",
+  "kind": "author",
+  "peers": [
+   "jihadghanna",
+   "piotrkotynia"
+  ],
+  "additions": 197,
+  "deletions": 126,
+  "files": 21
+ },
+ {
+  "date": "2026-06-16T13:57:07Z",
+  "kind": "author",
+  "peers": [
+   "jkeitel",
+   "sygiet"
+  ],
+  "additions": 87,
+  "deletions": 11,
+  "files": 6
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "date": "2026-05-02T10:21:43Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 45,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-05-09T10:24:29Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 50,
+  "deletions": 83,
+  "files": 2
+ },
+ {
+  "date": "2026-06-16T18:57:34Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 10,
+  "deletions": 0,
+  "files": 1
+ }
+]

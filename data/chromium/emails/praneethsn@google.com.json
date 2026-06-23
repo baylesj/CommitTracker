@@ -1,0 +1,13 @@
+[
+ {
+  "date": "2026-06-12T10:44:00Z",
+  "kind": "author",
+  "peers": [
+   "qinmin@chromium.org",
+   "dcheng@chromium.org"
+  ],
+  "additions": 97,
+  "deletions": 16,
+  "files": 4
+ }
+]

@@ -1,0 +1,49 @@
+<svg width="4000" height="2000" viewBox="-0.025 -0.025 2.05 1.05" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    path {
+      fill: none;
+      stroke-linecap: round;
+      stroke-opacity: 0.4;
+    }
+
+    text {
+      text-anchor: middle;
+      alignment-baseline: hanging;
+    }
+  </style>
+  <g opacity="0.4">
+<path d="M1.182 0.625 Q1.424 0.731 1.685 0.637" stroke="hsl(0.0,100%,35%)" stroke-width="0.01371"></path>
+<path d="M1.182 0.625 Q1.102 0.762 1.352 0.831" stroke="hsl(0.0,100%,35%)" stroke-width="0.00033"></path>
+<path d="M1.182 0.625 Q1.327 0.779 1.659 0.742" stroke="hsl(0.0,100%,35%)" stroke-width="0.00033"></path>
+<path d="M1.685 0.637 Q1.363 0.668 1.352 0.831" stroke="hsl(0.0,100%,35%)" stroke-width="0.12075"></path>
+<path d="M1.685 0.637 Q1.610 0.773 1.859 0.840" stroke="hsl(0.0,100%,35%)" stroke-width="0.00196"></path>
+<path d="M1.685 0.637 Q1.220 0.616 1.076 0.838" stroke="hsl(0.0,100%,35%)" stroke-width="0.00783"></path>
+<path d="M1.685 0.637 Q1.588 0.684 1.659 0.742" stroke="hsl(0.0,100%,35%)" stroke-width="0.03786"></path>
+<path d="M1.685 0.637 Q1.439 0.435 0.992 0.511" stroke="hsl(0.0,100%,35%)" stroke-width="0.00490"></path>
+<path d="M1.352 0.831 Q1.674 0.801 1.685 0.637" stroke="hsl(0.0,100%,35%)" stroke-width="0.10051"></path>
+<path d="M1.352 0.831 Q1.909 0.742 1.858 0.451" stroke="hsl(0.0,100%,35%)" stroke-width="0.00033"></path>
+<path d="M1.352 0.831 Q1.577 0.848 1.659 0.742" stroke="hsl(0.0,100%,35%)" stroke-width="0.00065"></path>
+<path d="M1.352 0.831 Q1.428 0.599 0.992 0.511" stroke="hsl(0.0,100%,35%)" stroke-width="0.00033"></path>
+<path d="M1.369 0.474 Q1.396 0.618 1.685 0.637" stroke="hsl(0.0,100%,35%)" stroke-width="0.01305"></path>
+<path d="M1.369 0.474 Q1.074 0.649 1.352 0.831" stroke="hsl(0.0,100%,35%)" stroke-width="0.00033"></path>
+<path d="M1.369 0.474 Q1.299 0.666 1.659 0.742" stroke="hsl(0.0,100%,35%)" stroke-width="0.00033"></path>
+<path d="M1.348 0.958 Q1.774 0.865 1.685 0.637" stroke="hsl(0.0,100%,35%)" stroke-width="0.00065"></path>
+<path d="M1.348 0.958 Q1.528 0.663 0.992 0.511" stroke="hsl(0.0,100%,35%)" stroke-width="0.00065"></path>
+<path d="M1.348 0.958 Q1.677 0.913 1.659 0.742" stroke="hsl(0.0,100%,35%)" stroke-width="0.00065"></path>
+<path d="M0.992 0.511 Q1.237 0.712 1.685 0.637" stroke="hsl(0.0,100%,35%)" stroke-width="0.00490"></path>
+<path d="M0.992 0.511 Q0.916 0.743 1.352 0.831" stroke="hsl(0.0,100%,35%)" stroke-width="0.00065"></path>
+<path d="M0.992 0.511 Q1.140 0.760 1.659 0.742" stroke="hsl(0.0,100%,35%)" stroke-width="0.00490"></path>
+<path d="M1.859 0.840 Q1.934 0.703 1.685 0.637" stroke="hsl(0.0,100%,35%)" stroke-width="0.00033"></path>
+<path d="M1.859 0.840 Q1.837 0.751 1.659 0.742" stroke="hsl(0.0,100%,35%)" stroke-width="0.00033"></path>
+</g>
+<text x="1.182" y="0.610" font-size="0.030136" fill="hsl(0.0,100%,20%)">andyphan</text>
+<text x="1.685" y="0.567" font-size="0.139215" fill="hsl(0.0,100%,20%)">thestig</text>
+<text x="1.352" y="0.772" font-size="0.118991" fill="hsl(0.0,100%,20%)">tsepez</text>
+<text x="1.659" y="0.716" font-size="0.053369" fill="hsl(0.0,100%,20%)">nigi</text>
+<text x="1.369" y="0.459" font-size="0.029443" fill="hsl(0.0,100%,20%)">awscreen</text>
+<text x="1.348" y="0.953" font-size="0.011128" fill="hsl(0.0,100%,20%)">brianosman</text>
+<text x="0.992" y="0.495" font-size="0.032125" fill="hsl(0.0,100%,20%)">kmoon</text>
+<text x="1.859" y="0.833" font-size="0.012850" fill="hsl(0.0,100%,20%)">bungeman</text>
+<text x="1.076" y="0.827" font-size="0.022257" fill="hsl(0.0,100%,20%)">drott</text>
+<text x="1.858" y="0.449" font-size="0.004543" fill="hsl(0.0,100%,20%)">thakis</text>
+</svg>

@@ -1,0 +1,79 @@
+[
+ {
+  "date": "2025-12-30T09:53:30Z",
+  "kind": "author",
+  "peers": [
+   "schwering",
+   "sygiet"
+  ],
+  "additions": 24,
+  "deletions": 6,
+  "files": 2
+ },
+ {
+  "date": "2026-02-18T17:17:42Z",
+  "kind": "author",
+  "peers": [
+   "evanluo",
+   "polardz"
+  ],
+  "additions": 0,
+  "deletions": 5,
+  "files": 1
+ },
+ {
+  "date": "2026-05-19T12:00:15Z",
+  "kind": "author",
+  "peers": [
+   "battre",
+   "fleimgruber"
+  ],
+  "additions": 303,
+  "deletions": 55,
+  "files": 6
+ },
+ {
+  "date": "2026-05-20T10:21:42Z",
+  "kind": "author",
+  "peers": [
+   "fleimgruber",
+   "sygiet"
+  ],
+  "additions": 213,
+  "deletions": 162,
+  "files": 1
+ },
+ {
+  "date": "2026-05-22T09:17:49Z",
+  "kind": "author",
+  "peers": [
+   "battre",
+   "fleimgruber"
+  ],
+  "additions": 142,
+  "deletions": 32,
+  "files": 7
+ },
+ {
+  "date": "2026-06-03T10:57:04Z",
+  "kind": "author",
+  "peers": [
+   "arthursonzogni",
+   "fleimgruber"
+  ],
+  "additions": 43,
+  "deletions": 7,
+  "files": 8
+ },
+ {
+  "date": "2026-06-10T14:09:27Z",
+  "kind": "author",
+  "peers": [
+   "fleimgruber",
+   "rahimis"
+  ],
+  "additions": 147,
+  "deletions": 146,
+  "files": 3
+ }
+]

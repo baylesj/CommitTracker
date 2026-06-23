@@ -1,0 +1,38 @@
+[
+ {
+  "date": "2026-06-03T23:10:00Z",
+  "kind": "author",
+  "peers": [
+   "vinnypersky@google.com",
+   "ferny@google.com"
+  ],
+  "additions": 32,
+  "deletions": 0,
+  "files": 6
+ },
+ {
+  "date": "2026-06-09T21:57:05Z",
+  "kind": "author",
+  "peers": [
+   "vinnypersky@google.com",
+   "ferny@google.com",
+   "smcgruer@chromium.org"
+  ],
+  "additions": 82,
+  "deletions": 0,
+  "files": 5
+ },
+ {
+  "date": "2026-06-22T22:04:25Z",
+  "kind": "author",
+  "peers": [
+   "jihadghanna@google.com",
+   "vinnypersky@google.com",
+   "sugoi@chromium.org",
+   "mamir@chromium.org"
+  ],
+  "additions": 79,
+  "deletions": 3,
+  "files": 15
+ }
+]

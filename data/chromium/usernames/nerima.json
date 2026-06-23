@@ -1,0 +1,125 @@
+[
+ {
+  "date": "2026-01-19T04:54:04Z",
+  "kind": "author",
+  "peers": [
+   "thestig",
+   "tikuta"
+  ],
+  "additions": 29,
+  "deletions": 34,
+  "files": 1
+ },
+ {
+  "date": "2026-01-22T05:16:07Z",
+  "kind": "author",
+  "peers": [
+   "thestig",
+   "tikuta"
+  ],
+  "additions": 223,
+  "deletions": 27,
+  "files": 6
+ },
+ {
+  "date": "2026-01-22T03:17:23Z",
+  "kind": "author",
+  "peers": [
+   "agrieve",
+   "thestig",
+   "tikuta"
+  ],
+  "additions": 137,
+  "deletions": 33,
+  "files": 6
+ },
+ {
+  "date": "2026-01-27T07:38:14Z",
+  "kind": "author",
+  "peers": [
+   "tikuta",
+   "ukai"
+  ],
+  "additions": 3,
+  "deletions": 5,
+  "files": 1
+ },
+ {
+  "date": "2026-01-27T05:13:39Z",
+  "kind": "author",
+  "peers": [
+   "thestig",
+   "tikuta"
+  ],
+  "additions": 6,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-02-03T04:58:21Z",
+  "kind": "author",
+  "peers": [
+   "thestig",
+   "tikuta"
+  ],
+  "additions": 164,
+  "deletions": 8,
+  "files": 5
+ },
+ {
+  "date": "2026-01-28T04:09:48Z",
+  "kind": "author",
+  "peers": [
+   "jwata",
+   "tikuta"
+  ],
+  "additions": 1,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-02-26T23:33:30Z",
+  "kind": "author",
+  "peers": [
+   "sdefresne",
+   "tikuta"
+  ],
+  "additions": 162,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2026-04-24T09:30:39Z",
+  "kind": "author",
+  "peers": [
+   "jwata",
+   "philwo"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-04-24T03:18:53Z",
+  "kind": "author",
+  "peers": [
+   "kouhei",
+   "philwo"
+  ],
+  "additions": 93,
+  "deletions": 44,
+  "files": 1
+ },
+ {
+  "date": "2026-06-22T08:34:20Z",
+  "kind": "author",
+  "peers": [
+   "liaoyuke",
+   "philwo",
+   "ukai"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ }
+]

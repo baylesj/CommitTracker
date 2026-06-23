@@ -1,0 +1,35 @@
+<svg width="4000" height="2000" viewBox="-0.025 -0.025 2.05 1.05" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    path {
+      fill: none;
+      stroke-linecap: round;
+      stroke-opacity: 0.4;
+    }
+
+    text {
+      text-anchor: middle;
+      alignment-baseline: hanging;
+    }
+  </style>
+  <g opacity="0.4">
+<path d="M1.494 0.353 Q1.156 0.302 0.984 0.456" stroke="hsl(0.0,100%,35%)" stroke-width="0.02259"></path>
+<path d="M1.494 0.353 Q1.077 0.443 1.162 0.666" stroke="hsl(0.0,100%,35%)" stroke-width="0.06776"></path>
+<path d="M1.494 0.353 Q1.320 0.482 1.533 0.595" stroke="hsl(0.0,100%,35%)" stroke-width="0.04518"></path>
+<path d="M0.984 0.456 Q0.865 0.359 0.649 0.396" stroke="hsl(180.0,100%,35%)" stroke-width="0.02259"></path>
+<path d="M0.984 0.456 Q1.124 0.448 1.140 0.378" stroke="hsl(180.0,100%,35%)" stroke-width="0.06776"></path>
+<path d="M0.984 0.456 Q0.829 0.493 0.868 0.576" stroke="hsl(180.0,100%,35%)" stroke-width="0.02259"></path>
+<path d="M1.162 0.666 Q0.972 0.715 1.026 0.818" stroke="hsl(0.0,100%,35%)" stroke-width="0.02259"></path>
+<path d="M1.162 0.666 Q0.769 0.793 0.931 1.013" stroke="hsl(0.0,100%,35%)" stroke-width="0.02259"></path>
+<path d="M1.162 0.666 Q1.230 0.788 1.482 0.781" stroke="hsl(0.0,100%,35%)" stroke-width="0.02259"></path>
+</g>
+<text x="1.494" y="0.307" font-size="0.092582" fill="hsl(0.0,100%,20%)">arthursonzogni</text>
+<text x="0.984" y="0.410" font-size="0.092582" fill="hsl(180.0,100%,20%)">kjlubick</text>
+<text x="1.162" y="0.620" font-size="0.092582" fill="hsl(0.0,100%,20%)">michaelludwig</text>
+<text x="1.533" y="0.568" font-size="0.053452" fill="hsl(0.0,100%,20%)">egdaniel</text>
+<text x="0.649" y="0.377" font-size="0.037796" fill="hsl(180.0,100%,20%)">alexisdavidc</text>
+<text x="1.140" y="0.345" font-size="0.065465" fill="hsl(180.0,100%,20%)">borenet</text>
+<text x="0.868" y="0.558" font-size="0.037796" fill="hsl(180.0,100%,20%)">fmalita</text>
+<text x="1.026" y="0.799" font-size="0.037796" fill="hsl(0.0,100%,20%)">thomsmit</text>
+<text x="0.931" y="0.994" font-size="0.037796" fill="hsl(0.0,100%,20%)">robertphillips</text>
+<text x="1.482" y="0.762" font-size="0.037796" fill="hsl(0.0,100%,20%)">nicolettep</text>
+</svg>

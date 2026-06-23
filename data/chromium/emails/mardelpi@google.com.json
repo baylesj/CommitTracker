@@ -1,0 +1,214 @@
+[
+ {
+  "date": "2025-12-05T16:29:52Z",
+  "kind": "author",
+  "peers": [
+   "lwinston@google.com",
+   "kristislee@google.com",
+   "jatapiaro@google.com"
+  ],
+  "additions": 8,
+  "deletions": 12,
+  "files": 2
+ },
+ {
+  "date": "2026-01-09T17:59:03Z",
+  "kind": "author",
+  "peers": [
+   "jatapiaro@google.com",
+   "avi@chromium.org"
+  ],
+  "additions": 5,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-01-21T22:25:21Z",
+  "kind": "author",
+  "peers": [
+   "agrieve@chromium.org",
+   "wnwen@chromium.org"
+  ],
+  "additions": 14,
+  "deletions": 3,
+  "files": 1
+ },
+ {
+  "date": "2026-01-29T13:00:13Z",
+  "kind": "author",
+  "peers": [
+   "memmott@chromium.org",
+   "danft@google.com",
+   "sophiechang@chromium.org"
+  ],
+  "additions": 26,
+  "deletions": 14,
+  "files": 7
+ },
+ {
+  "date": "2026-02-10T20:02:25Z",
+  "kind": "author",
+  "peers": [
+   "jatapiaro@google.com",
+   "kristislee@google.com"
+  ],
+  "additions": 12,
+  "deletions": 13,
+  "files": 1
+ },
+ {
+  "date": "2026-02-19T17:14:51Z",
+  "kind": "author",
+  "peers": [
+   "corising@chromium.org",
+   "vasilii@chromium.org"
+  ],
+  "additions": 10,
+  "deletions": 5,
+  "files": 1
+ },
+ {
+  "date": "2026-03-04T17:53:09Z",
+  "kind": "author",
+  "peers": [
+   "dpapad@chromium.org",
+   "jatapiaro@google.com"
+  ],
+  "additions": 33,
+  "deletions": 20,
+  "files": 1
+ },
+ {
+  "date": "2026-04-16T17:46:30Z",
+  "kind": "author",
+  "peers": [
+   "danft@google.com",
+   "iwells@chromium.org",
+   "perrier@chromium.org"
+  ],
+  "additions": 28,
+  "deletions": 13,
+  "files": 5
+ },
+ {
+  "date": "2026-04-22T13:32:03Z",
+  "kind": "author",
+  "peers": [
+   "perrier@chromium.org",
+   "treib@chromium.org"
+  ],
+  "additions": 65,
+  "deletions": 0,
+  "files": 6
+ },
+ {
+  "date": "2026-04-29T20:02:59Z",
+  "kind": "author",
+  "peers": [
+   "perrier@chromium.org",
+   "cuianthony@chromium.org"
+  ],
+  "additions": 5,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-04-29T16:04:55Z",
+  "kind": "author",
+  "peers": [
+   "perrier@chromium.org",
+   "danft@google.com"
+  ],
+  "additions": 51,
+  "deletions": 0,
+  "files": 8
+ },
+ {
+  "date": "2026-05-11T16:30:57Z",
+  "kind": "author",
+  "peers": [
+   "iwells@chromium.org",
+   "perrier@chromium.org"
+  ],
+  "additions": 92,
+  "deletions": 13,
+  "files": 6
+ },
+ {
+  "date": "2026-05-14T23:13:44Z",
+  "kind": "author",
+  "peers": [
+   "danft@google.com",
+   "iwells@chromium.org"
+  ],
+  "additions": 122,
+  "deletions": 6,
+  "files": 5
+ },
+ {
+  "date": "2026-05-19T18:27:57Z",
+  "kind": "author",
+  "peers": [
+   "danft@google.com",
+   "iwells@chromium.org"
+  ],
+  "additions": 426,
+  "deletions": 25,
+  "files": 10
+ },
+ {
+  "date": "2026-06-04T18:23:57Z",
+  "kind": "author",
+  "peers": [
+   "iwells@chromium.org",
+   "cuianthony@chromium.org"
+  ],
+  "additions": 131,
+  "deletions": 34,
+  "files": 3
+ },
+ {
+  "date": "2026-06-05T15:28:06Z",
+  "kind": "author",
+  "peers": [
+   "rkaplow@chromium.org",
+   "lucnguyen@google.com"
+  ],
+  "additions": 15,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-17T17:30:21Z",
+  "kind": "author",
+  "peers": [
+   "rkaplow@chromium.org",
+   "danft@google.com"
+  ],
+  "additions": 14,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-06-18T18:02:15Z",
+  "kind": "author",
+  "peers": [
+   "danft@google.com",
+   "iwells@chromium.org"
+  ],
+  "additions": 47,
+  "deletions": 3,
+  "files": 6
+ },
+ {
+  "date": "2026-06-18T17:58:49Z",
+  "kind": "author",
+  "peers": [
+   "danft@google.com",
+   "iwells@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 0,
+  "files": 1
+ }
+]

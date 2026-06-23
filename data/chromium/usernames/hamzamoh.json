@@ -1,0 +1,103 @@
+[
+ {
+  "date": "2026-06-11T22:01:10Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "joepeplowski"
+  ],
+  "additions": 40,
+  "deletions": 139,
+  "files": 11
+ },
+ {
+  "date": "2026-06-11T22:00:38Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "joepeplowski"
+  ],
+  "additions": 0,
+  "deletions": 27,
+  "files": 5
+ },
+ {
+  "date": "2026-06-11T14:22:09Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "joepeplowski"
+  ],
+  "additions": 5,
+  "deletions": 53,
+  "files": 10
+ },
+ {
+  "date": "2026-06-14T03:40:54Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "joepeplowski"
+  ],
+  "additions": 20,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-06-12T13:06:40Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "joepeplowski"
+  ],
+  "additions": 0,
+  "deletions": 16,
+  "files": 2
+ },
+ {
+  "date": "2026-06-18T15:50:51Z",
+  "kind": "author",
+  "peers": [
+   "joemerramos",
+   "joepeplowski",
+   "rohitrao"
+  ],
+  "additions": 191,
+  "deletions": 527,
+  "files": 33
+ },
+ {
+  "date": "2026-06-18T00:54:09Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "joepeplowski",
+   "rohitrao"
+  ],
+  "additions": 60,
+  "deletions": 206,
+  "files": 24
+ },
+ {
+  "date": "2026-06-19T16:48:42Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "joepeplowski"
+  ],
+  "additions": 34,
+  "deletions": 22,
+  "files": 5
+ },
+ {
+  "date": "2026-06-22T17:34:13Z",
+  "kind": "author",
+  "peers": [
+   "adamta",
+   "yasamans"
+  ],
+  "additions": 84,
+  "deletions": 10,
+  "files": 9
+ }
+]

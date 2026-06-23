@@ -1,0 +1,24 @@
+[
+ {
+  "date": "2026-05-15T13:26:23Z",
+  "kind": "author",
+  "peers": [
+   "rcanoaparicio",
+   "schwering"
+  ],
+  "additions": 49,
+  "deletions": 49,
+  "files": 4
+ },
+ {
+  "date": "2026-06-16T14:25:27Z",
+  "kind": "author",
+  "peers": [
+   "asvitkine",
+   "rcanoaparicio"
+  ],
+  "additions": 57,
+  "deletions": 1,
+  "files": 4
+ }
+]

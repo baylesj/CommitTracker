@@ -1,0 +1,46 @@
+[
+ {
+  "date": "2026-06-01T17:51:03Z",
+  "kind": "author",
+  "peers": [
+   "noahrose",
+   "thomasanderson"
+  ],
+  "additions": 2,
+  "deletions": 1,
+  "files": 2
+ },
+ {
+  "date": "2026-06-03T18:41:50Z",
+  "kind": "author",
+  "peers": [
+   "jessemckenna",
+   "thakis"
+  ],
+  "additions": 2,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2026-06-08T23:23:26Z",
+  "kind": "author",
+  "peers": [
+   "dcheng",
+   "thestig"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-09T09:50:50Z",
+  "kind": "author",
+  "peers": [
+   "dcheng",
+   "grt"
+  ],
+  "additions": 6,
+  "deletions": 4,
+  "files": 1
+ }
+]

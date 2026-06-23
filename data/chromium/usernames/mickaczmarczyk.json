@@ -1,0 +1,496 @@
+[
+ {
+  "date": "2025-09-08T18:50:53Z",
+  "kind": "author",
+  "peers": [
+   "domfc",
+   "drubery",
+   "nancylanxiao"
+  ],
+  "additions": 372,
+  "deletions": 53,
+  "files": 10
+ },
+ {
+  "date": "2025-09-03T16:44:45Z",
+  "kind": "author",
+  "peers": [
+   "domfc",
+   "nancylanxiao"
+  ],
+  "additions": 47,
+  "deletions": 27,
+  "files": 5
+ },
+ {
+  "date": "2025-09-30T00:10:40Z",
+  "kind": "author",
+  "peers": [
+   "dfried",
+   "domfc",
+   "zmin"
+  ],
+  "additions": 148,
+  "deletions": 10,
+  "files": 10
+ },
+ {
+  "date": "2025-10-21T14:45:04Z",
+  "kind": "author",
+  "peers": [
+   "dfried",
+   "sdefresne"
+  ],
+  "additions": 312,
+  "deletions": 28,
+  "files": 13
+ },
+ {
+  "date": "2025-10-31T17:12:20Z",
+  "kind": "author",
+  "peers": [
+   "dsv",
+   "emiliapaz",
+   "igorcov",
+   "msw",
+   "rsult"
+  ],
+  "additions": 461,
+  "deletions": 51,
+  "files": 14
+ },
+ {
+  "date": "2025-11-06T12:05:46Z",
+  "kind": "author",
+  "peers": [
+   "domfc",
+   "pastarmovj",
+   "tluk"
+  ],
+  "additions": 165,
+  "deletions": 29,
+  "files": 10
+ },
+ {
+  "date": "2025-11-13T08:48:16Z",
+  "kind": "author",
+  "peers": [
+   "domfc",
+   "nancylanxiao"
+  ],
+  "additions": 11,
+  "deletions": 4,
+  "files": 1
+ },
+ {
+  "date": "2025-11-25T16:11:30Z",
+  "kind": "author",
+  "peers": [
+   "domfc",
+   "droger"
+  ],
+  "additions": 11,
+  "deletions": 7,
+  "files": 2
+ },
+ {
+  "date": "2025-11-27T14:37:02Z",
+  "kind": "author",
+  "peers": [
+   "domfc",
+   "haihan"
+  ],
+  "additions": 19,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-12-03T14:00:18Z",
+  "kind": "author",
+  "peers": [
+   "domfc",
+   "dsv"
+  ],
+  "additions": 313,
+  "deletions": 16,
+  "files": 6
+ },
+ {
+  "date": "2025-12-05T16:02:46Z",
+  "kind": "author",
+  "peers": [
+   "avi",
+   "domfc"
+  ],
+  "additions": 88,
+  "deletions": 4,
+  "files": 3
+ },
+ {
+  "date": "2025-12-09T10:11:31Z",
+  "kind": "author",
+  "peers": [
+   "anaercegovac",
+   "domfc"
+  ],
+  "additions": 60,
+  "deletions": 14,
+  "files": 12
+ },
+ {
+  "date": "2026-01-05T19:40:50Z",
+  "kind": "author",
+  "peers": [
+   "domfc",
+   "ydago"
+  ],
+  "additions": 97,
+  "deletions": 12,
+  "files": 6
+ },
+ {
+  "date": "2026-01-05T11:43:43Z",
+  "kind": "author",
+  "peers": [
+   "thelex",
+   "yangguo"
+  ],
+  "additions": 18,
+  "deletions": 5,
+  "files": 1
+ },
+ {
+  "date": "2026-01-08T14:15:46Z",
+  "kind": "author",
+  "peers": [
+   "alexrudenko",
+   "thelex"
+  ],
+  "additions": 4,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-01-12T14:32:23Z",
+  "kind": "author",
+  "peers": [
+   "anaercegovac",
+   "dsv"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-01-21T20:35:51Z",
+  "kind": "author",
+  "peers": [
+   "avi",
+   "dsv"
+  ],
+  "additions": 240,
+  "deletions": 27,
+  "files": 8
+ },
+ {
+  "date": "2026-01-26T09:48:44Z",
+  "kind": "review",
+  "peers": [
+   "rslan"
+  ],
+  "additions": 3,
+  "deletions": 1,
+  "files": 3
+ },
+ {
+  "date": "2026-02-02T14:40:18Z",
+  "kind": "review",
+  "peers": [
+   "rslan"
+  ],
+  "additions": 14,
+  "deletions": 1,
+  "files": 4
+ },
+ {
+  "date": "2026-01-30T14:57:36Z",
+  "kind": "author",
+  "peers": [
+   "nancylanxiao"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-02-11T10:01:24Z",
+  "kind": "author",
+  "peers": [
+   "domfc"
+  ],
+  "additions": 53,
+  "deletions": 13,
+  "files": 4
+ },
+ {
+  "date": "2026-02-12T15:27:49Z",
+  "kind": "review",
+  "peers": [
+   "alxchn"
+  ],
+  "additions": 6,
+  "deletions": 16,
+  "files": 1
+ },
+ {
+  "date": "2026-02-24T16:35:30Z",
+  "kind": "review",
+  "peers": [
+   "antoli"
+  ],
+  "additions": 128,
+  "deletions": 0,
+  "files": 7
+ },
+ {
+  "date": "2026-02-24T11:27:44Z",
+  "kind": "author",
+  "peers": [
+   "alexrudenko",
+   "asumaneev",
+   "dsv",
+   "jamescook"
+  ],
+  "additions": 292,
+  "deletions": 39,
+  "files": 10
+ },
+ {
+  "date": "2026-02-24T10:59:58Z",
+  "kind": "review",
+  "peers": [
+   "antoli"
+  ],
+  "additions": 712,
+  "deletions": 10,
+  "files": 13
+ },
+ {
+  "date": "2026-02-18T18:14:00Z",
+  "kind": "author",
+  "peers": [
+   "asumaneev"
+  ],
+  "additions": 2,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-02-17T22:02:49Z",
+  "kind": "author",
+  "peers": [
+   "vsavu"
+  ],
+  "additions": 204,
+  "deletions": 6,
+  "files": 4
+ },
+ {
+  "date": "2026-02-26T15:55:05Z",
+  "kind": "review",
+  "peers": [
+   "antoli"
+  ],
+  "additions": 19,
+  "deletions": 6,
+  "files": 2
+ },
+ {
+  "date": "2026-02-27T14:52:09Z",
+  "kind": "author",
+  "peers": [
+   "nancylanxiao",
+   "nicolaso"
+  ],
+  "additions": 1,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-03-05T10:51:25Z",
+  "kind": "author",
+  "peers": [
+   "alexrudenko",
+   "domfc",
+   "seblalancette",
+   "vsavu"
+  ],
+  "additions": 7,
+  "deletions": 7,
+  "files": 3
+ },
+ {
+  "date": "2026-04-07T16:43:46Z",
+  "kind": "review",
+  "peers": [
+   "szymonkurek"
+  ],
+  "additions": 134,
+  "deletions": 101,
+  "files": 5
+ },
+ {
+  "date": "2026-04-08T08:34:32Z",
+  "kind": "author",
+  "peers": [
+   "ydago"
+  ],
+  "additions": 1,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-04-13T22:25:01Z",
+  "kind": "author",
+  "peers": [
+   "thestig"
+  ],
+  "additions": 2,
+  "deletions": 4,
+  "files": 1
+ },
+ {
+  "date": "2026-04-15T11:32:53Z",
+  "kind": "review",
+  "peers": [
+   "dsv"
+  ],
+  "additions": 225,
+  "deletions": 5,
+  "files": 3
+ },
+ {
+  "date": "2026-04-15T10:17:47Z",
+  "kind": "review",
+  "peers": [
+   "dsv"
+  ],
+  "additions": 113,
+  "deletions": 87,
+  "files": 7
+ },
+ {
+  "date": "2026-05-15T11:36:10Z",
+  "kind": "review",
+  "peers": [
+   "anaercegovac"
+  ],
+  "additions": 2,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-05-15T09:41:12Z",
+  "kind": "review",
+  "peers": [
+   "anaercegovac"
+  ],
+  "additions": 19,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-05-25T14:50:56Z",
+  "kind": "author",
+  "peers": [
+   "smcgruer"
+  ],
+  "additions": 16,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-05-25T09:48:20Z",
+  "kind": "author",
+  "peers": [
+   "mwalachowski"
+  ],
+  "additions": 2,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-05-25T08:35:38Z",
+  "kind": "author",
+  "peers": [
+   "anaercegovac"
+  ],
+  "additions": 1,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-05-26T09:15:00Z",
+  "kind": "review",
+  "peers": [
+   "mwalachowski"
+  ],
+  "additions": 2,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-05-27T20:17:16Z",
+  "kind": "author",
+  "peers": [
+   "anqing",
+   "olivierrobin",
+   "seblalancette"
+  ],
+  "additions": 26,
+  "deletions": 0,
+  "files": 5
+ },
+ {
+  "date": "2026-05-27T14:09:44Z",
+  "kind": "author",
+  "peers": [
+   "fedegermi",
+   "seblalancette",
+   "zmin"
+  ],
+  "additions": 27,
+  "deletions": 0,
+  "files": 5
+ },
+ {
+  "date": "2026-05-27T14:08:33Z",
+  "kind": "author",
+  "peers": [
+   "seblalancette"
+  ],
+  "additions": 10,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-06-05T16:48:34Z",
+  "kind": "review",
+  "peers": [
+   "zmin"
+  ],
+  "additions": 151,
+  "deletions": 2,
+  "files": 8
+ },
+ {
+  "date": "2026-06-12T15:47:20Z",
+  "kind": "review",
+  "peers": [
+   "mwalachowski"
+  ],
+  "additions": 229,
+  "deletions": 48,
+  "files": 6
+ }
+]

@@ -1,0 +1,119 @@
+{
+ "Individuals": {
+  "forever": 2726008
+ },
+ "Unknown": {
+  "forever": 9295183
+ },
+ "Apple": {
+  "forever": 191016
+ },
+ "Google": {
+  "forever": 10660386
+ },
+ "Igalia": {
+  "forever": 546523
+ },
+ "Microsoft": {
+  "forever": 666149
+ },
+ "Mozilla": {
+  "forever": 220923
+ },
+ "Adobe": {
+  "forever": 275754
+ },
+ "Meta": {
+  "forever": 9211
+ },
+ "Ericsson": {
+  "forever": 432
+ },
+ "Nvidia": {
+  "forever": 75
+ },
+ "Intel": {
+  "forever": 648966
+ },
+ "Opera": {
+  "forever": 253474
+ },
+ "Ladybird": {
+  "forever": 157
+ },
+ "Nokia": {
+  "forever": 24820
+ },
+ "Samsung": {
+  "forever": 19222
+ },
+ "Sony": {
+  "forever": 110
+ },
+ "Tencent": {
+  "forever": 273
+ },
+ "ByteDance": {
+  "forever": 5076
+ },
+ "Akamai": {
+  "forever": 5971
+ },
+ "Hyperconnect": {
+  "forever": 25
+ },
+ "WebKit": {
+  "forever": 12750
+ },
+ "Naver": {
+  "forever": 212
+ },
+ "LGE": {
+  "forever": 685
+ },
+ "UC Santa Barbara": {
+  "forever": 12
+ },
+ "Huawei": {
+  "forever": 667
+ },
+ "Motorola": {
+  "forever": 278
+ },
+ "Jetbrains": {
+  "forever": 54
+ },
+ "Cloudflare": {
+  "forever": 689
+ },
+ "Netflix": {
+  "forever": 15665
+ },
+ "Bloomberg": {
+  "forever": 98
+ },
+ "Xiaomi": {
+  "forever": 71
+ },
+ "Szeged": {
+  "forever": 43
+ },
+ "Salesforce": {
+  "forever": 549
+ },
+ "FreeBSD": {
+  "forever": 15
+ },
+ "ARM": {
+  "forever": 266
+ },
+ "Vewd": {
+  "forever": 64
+ },
+ "IBM": {
+  "forever": 3595
+ },
+ "Shopify": {
+  "forever": 9003
+ }
+}

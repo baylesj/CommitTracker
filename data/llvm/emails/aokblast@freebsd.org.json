@@ -1,0 +1,146 @@
+[
+ {
+  "date": "2023-10-04T12:12:27Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2023-10-03T18:16:32Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 1014,
+  "deletions": 7,
+  "files": 6
+ },
+ {
+  "date": "2025-10-14T17:03:29Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 1,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2025-10-10T13:51:20Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 28,
+  "deletions": 13,
+  "files": 1
+ },
+ {
+  "date": "2025-10-19T03:57:56Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 118,
+  "deletions": 43,
+  "files": 2
+ },
+ {
+  "date": "2025-10-15T08:55:00Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 20,
+  "deletions": 24,
+  "files": 1
+ },
+ {
+  "date": "2025-10-31T09:18:28Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 89,
+  "deletions": 19,
+  "files": 2
+ },
+ {
+  "date": "2025-12-20T11:13:26Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 0,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2025-12-27T12:16:53Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-01-12T05:13:13Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 5,
+  "deletions": 4,
+  "files": 1
+ },
+ {
+  "date": "2026-03-11T06:30:04Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 48,
+  "deletions": 12,
+  "files": 2
+ },
+ {
+  "date": "2026-04-10T13:41:35Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 3,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-04-14T05:10:08Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 9,
+  "deletions": 5,
+  "files": 4
+ },
+ {
+  "date": "2026-04-19T04:17:26Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 2,
+  "deletions": 3,
+  "files": 1
+ },
+ {
+  "date": "2026-04-17T00:58:06Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 1,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-05-06T10:49:33Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 27,
+  "deletions": 13,
+  "files": 8
+ },
+ {
+  "date": "2026-06-19T15:50:23Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 28,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-06-19T14:13:57Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 1,
+  "deletions": 3,
+  "files": 1
+ }
+]

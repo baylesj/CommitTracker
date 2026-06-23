@@ -1,0 +1,36 @@
+[
+ {
+  "date": "2025-12-08T18:05:31Z",
+  "kind": "author",
+  "peers": [
+   "sshrimp@google.com",
+   "bpastene@chromium.org"
+  ],
+  "additions": 4,
+  "deletions": 4,
+  "files": 4
+ },
+ {
+  "date": "2026-02-20T21:31:28Z",
+  "kind": "author",
+  "peers": [
+   "sshrimp@google.com",
+   "bpastene@chromium.org",
+   "pasthana@google.com"
+  ],
+  "additions": 15,
+  "deletions": 0,
+  "files": 5
+ },
+ {
+  "date": "2026-02-14T00:27:36Z",
+  "kind": "author",
+  "peers": [
+   "bpastene@chromium.org",
+   "jonathanjlee@google.com"
+  ],
+  "additions": 18,
+  "deletions": 7,
+  "files": 6
+ }
+]

@@ -1,0 +1,48 @@
+[
+ {
+  "date": "2025-10-04T18:46:29Z",
+  "kind": "author",
+  "peers": [
+   "austinzzr",
+   "gab",
+   "rdevlin.cronin",
+   "zmin"
+  ],
+  "additions": 106,
+  "deletions": 0,
+  "files": 11
+ },
+ {
+  "date": "2025-10-14T18:56:56Z",
+  "kind": "author",
+  "peers": [
+   "austinzzr",
+   "zmin"
+  ],
+  "additions": 19,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-03-11T14:42:36Z",
+  "kind": "author",
+  "peers": [
+   "igorruvinov",
+   "ydago"
+  ],
+  "additions": 197,
+  "deletions": 47,
+  "files": 11
+ },
+ {
+  "date": "2026-03-16T10:19:34Z",
+  "kind": "author",
+  "peers": [
+   "igorruvinov",
+   "ssolarewicz"
+  ],
+  "additions": 85,
+  "deletions": 8,
+  "files": 2
+ }
+]

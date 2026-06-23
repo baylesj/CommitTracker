@@ -1,0 +1,18 @@
+[
+ {
+  "date": "2026-03-05T15:09:03Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 17,
+  "deletions": 3,
+  "files": 2
+ },
+ {
+  "date": "2026-04-17T08:04:57Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 315,
+  "deletions": 79,
+  "files": 8
+ }
+]

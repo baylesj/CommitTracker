@@ -1,0 +1,217 @@
+[
+ {
+  "date": "2026-04-22T00:09:51Z",
+  "kind": "author",
+  "peers": [
+   "qinmin@chromium.org",
+   "shomizoe@google.com"
+  ],
+  "additions": 10,
+  "deletions": 8,
+  "files": 2
+ },
+ {
+  "date": "2026-04-21T21:51:28Z",
+  "kind": "author",
+  "peers": [
+   "rtatum@google.com",
+   "shomizoe@google.com",
+   "dhruvkathpalia@google.com"
+  ],
+  "additions": 26,
+  "deletions": 1,
+  "files": 4
+ },
+ {
+  "date": "2026-04-21T21:49:18Z",
+  "kind": "author",
+  "peers": [
+   "niharm@google.com",
+   "shomizoe@google.com"
+  ],
+  "additions": 57,
+  "deletions": 13,
+  "files": 3
+ },
+ {
+  "date": "2026-04-22T23:43:22Z",
+  "kind": "author",
+  "peers": [
+   "jdonnelly@chromium.org",
+   "ellyjones@chromium.org"
+  ],
+  "additions": 3,
+  "deletions": 5,
+  "files": 1
+ },
+ {
+  "date": "2026-04-24T21:25:36Z",
+  "kind": "author",
+  "peers": [
+   "shomizoe@google.com",
+   "qinmin@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-04-28T22:48:22Z",
+  "kind": "author",
+  "peers": [
+   "shomizoe@google.com",
+   "jennserrano@google.com",
+   "jdonnelly@chromium.org"
+  ],
+  "additions": 49,
+  "deletions": 0,
+  "files": 7
+ },
+ {
+  "date": "2026-04-28T22:11:35Z",
+  "kind": "author",
+  "peers": [
+   "ananyaseelam@google.com",
+   "shomizoe@google.com",
+   "qinmin@chromium.org"
+  ],
+  "additions": 36,
+  "deletions": 2,
+  "files": 4
+ },
+ {
+  "date": "2026-04-28T01:52:22Z",
+  "kind": "author",
+  "peers": [
+   "mercerd@google.com",
+   "shomizoe@google.com"
+  ],
+  "additions": 47,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2026-04-30T21:05:06Z",
+  "kind": "author",
+  "peers": [
+   "mercerd@google.com",
+   "omarflores@google.com",
+   "shomizoe@google.com"
+  ],
+  "additions": 26,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-05-04T22:25:23Z",
+  "kind": "author",
+  "peers": [
+   "shomizoe@google.com",
+   "rtatum@google.com"
+  ],
+  "additions": 106,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-05-06T17:28:47Z",
+  "kind": "author",
+  "peers": [
+   "rtatum@google.com",
+   "omarflores@google.com"
+  ],
+  "additions": 8,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2026-05-06T00:47:54Z",
+  "kind": "author",
+  "peers": [
+   "shomizoe@google.com",
+   "jennserrano@google.com"
+  ],
+  "additions": 15,
+  "deletions": 4,
+  "files": 1
+ },
+ {
+  "date": "2026-05-08T02:27:27Z",
+  "kind": "author",
+  "peers": [
+   "jennserrano@google.com",
+   "tluk@chromium.org",
+   "shomizoe@google.com"
+  ],
+  "additions": 22,
+  "deletions": 7,
+  "files": 4
+ },
+ {
+  "date": "2026-05-20T00:44:43Z",
+  "kind": "author",
+  "peers": [
+   "tiborg@chromium.org",
+   "rtatum@google.com"
+  ],
+  "additions": 32,
+  "deletions": 4,
+  "files": 2
+ },
+ {
+  "date": "2026-05-29T20:43:55Z",
+  "kind": "author",
+  "peers": [
+   "giannich@chromium.org",
+   "rtatum@google.com"
+  ],
+  "additions": 16,
+  "deletions": 16,
+  "files": 1
+ },
+ {
+  "date": "2026-06-10T22:59:44Z",
+  "kind": "author",
+  "peers": [
+   "tiborg@chromium.org",
+   "shomizoe@google.com"
+  ],
+  "additions": 113,
+  "deletions": 24,
+  "files": 8
+ },
+ {
+  "date": "2026-06-11T22:52:31Z",
+  "kind": "author",
+  "peers": [
+   "dhruvkathpalia@google.com",
+   "ananyaseelam@google.com",
+   "mfacey@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-16T23:43:50Z",
+  "kind": "author",
+  "peers": [
+   "jennserrano@google.com",
+   "shomizoe@google.com"
+  ],
+  "additions": 9,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2026-06-18T00:58:36Z",
+  "kind": "author",
+  "peers": [
+   "shomizoe@google.com",
+   "tiborg@chromium.org"
+  ],
+  "additions": 28,
+  "deletions": 9,
+  "files": 2
+ }
+]

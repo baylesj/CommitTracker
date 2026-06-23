@@ -1,0 +1,452 @@
+[
+ {
+  "date": "2025-08-12T23:38:34Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa",
+   "gurmeetk"
+  ],
+  "additions": 19,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2025-08-08T19:02:43Z",
+  "kind": "author",
+  "peers": [
+   "agrieve",
+   "gurmeetk"
+  ],
+  "additions": 1,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-08-07T18:23:12Z",
+  "kind": "author",
+  "peers": [
+   "gurmeetk",
+   "twellington"
+  ],
+  "additions": 4,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-08-06T20:27:44Z",
+  "kind": "author",
+  "peers": [
+   "agrieve",
+   "gurmeetk"
+  ],
+  "additions": 2,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2025-08-27T16:59:38Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa",
+   "gurmeetk"
+  ],
+  "additions": 64,
+  "deletions": 8,
+  "files": 5
+ },
+ {
+  "date": "2025-09-05T21:31:25Z",
+  "kind": "author",
+  "peers": [
+   "gurmeetk",
+   "pnoland"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2025-09-10T20:35:22Z",
+  "kind": "author",
+  "peers": [
+   "gurmeetk",
+   "twellington",
+   "wenyufu"
+  ],
+  "additions": 41,
+  "deletions": 39,
+  "files": 28
+ },
+ {
+  "date": "2025-09-10T16:58:28Z",
+  "kind": "author",
+  "peers": [
+   "gurmeetk",
+   "twellington"
+  ],
+  "additions": 6,
+  "deletions": 5,
+  "files": 2
+ },
+ {
+  "date": "2025-09-19T19:46:05Z",
+  "kind": "author",
+  "peers": [
+   "gurmeetk",
+   "skym"
+  ],
+  "additions": 99,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-09-18T22:43:19Z",
+  "kind": "author",
+  "peers": [
+   "evanluo",
+   "skym",
+   "wylieb",
+   "xinyiji"
+  ],
+  "additions": 88,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2025-09-29T20:48:51Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa",
+   "gurmeetk"
+  ],
+  "additions": 165,
+  "deletions": 0,
+  "files": 4
+ },
+ {
+  "date": "2025-09-26T17:18:44Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa",
+   "gurmeetk"
+  ],
+  "additions": 139,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-12-13T01:09:25Z",
+  "kind": "author",
+  "peers": [
+   "dtapuska",
+   "gurmeetk"
+  ],
+  "additions": 8,
+  "deletions": 4,
+  "files": 1
+ },
+ {
+  "date": "2026-01-08T17:55:47Z",
+  "kind": "author",
+  "peers": [
+   "rbyers",
+   "thakis"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-01-14T20:03:44Z",
+  "kind": "author",
+  "peers": [
+   "agrieve",
+   "gurmeetk"
+  ],
+  "additions": 194,
+  "deletions": 12,
+  "files": 17
+ },
+ {
+  "date": "2026-01-14T01:40:31Z",
+  "kind": "author",
+  "peers": [
+   "agrieve",
+   "gurmeetk"
+  ],
+  "additions": 194,
+  "deletions": 12,
+  "files": 17
+ },
+ {
+  "date": "2026-01-15T20:19:41Z",
+  "kind": "author",
+  "peers": [
+   "agrieve",
+   "gurmeetk"
+  ],
+  "additions": 194,
+  "deletions": 12,
+  "files": 17
+ },
+ {
+  "date": "2026-01-21T19:06:02Z",
+  "kind": "author",
+  "peers": [
+   "agrieve",
+   "gurmeetk"
+  ],
+  "additions": 14,
+  "deletions": 4,
+  "files": 2
+ },
+ {
+  "date": "2026-01-23T16:55:54Z",
+  "kind": "author",
+  "peers": [
+   "mschillaci",
+   "skavuluru"
+  ],
+  "additions": 194,
+  "deletions": 28,
+  "files": 7
+ },
+ {
+  "date": "2026-02-05T21:42:13Z",
+  "kind": "author",
+  "peers": [
+   "gurmeetk",
+   "smaier"
+  ],
+  "additions": 3,
+  "deletions": 3,
+  "files": 1
+ },
+ {
+  "date": "2026-01-30T18:23:08Z",
+  "kind": "author",
+  "peers": [
+   "agrieve",
+   "gurmeetk",
+   "wnwen"
+  ],
+  "additions": 1621,
+  "deletions": 231,
+  "files": 155
+ },
+ {
+  "date": "2026-02-11T16:45:25Z",
+  "kind": "author",
+  "peers": [
+   "gurmeetk",
+   "smaier"
+  ],
+  "additions": 15,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-02-18T21:01:55Z",
+  "kind": "author",
+  "peers": [
+   "agrieve",
+   "gurmeetk"
+  ],
+  "additions": 29,
+  "deletions": 5,
+  "files": 2
+ },
+ {
+  "date": "2026-02-18T01:25:51Z",
+  "kind": "author",
+  "peers": [
+   "agrieve",
+   "gurmeetk"
+  ],
+  "additions": 2,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-03-18T00:53:22Z",
+  "kind": "author",
+  "peers": [
+   "gurmeetk"
+  ],
+  "additions": 5,
+  "deletions": 3,
+  "files": 3
+ },
+ {
+  "date": "2026-03-18T00:10:17Z",
+  "kind": "author",
+  "peers": [
+   "agrieve",
+   "gurmeetk"
+  ],
+  "additions": 5,
+  "deletions": 5,
+  "files": 2
+ },
+ {
+  "date": "2026-03-17T22:34:42Z",
+  "kind": "author",
+  "peers": [
+   "agrieve"
+  ],
+  "additions": 2,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-03-17T22:30:15Z",
+  "kind": "author",
+  "peers": [
+   "agrieve"
+  ],
+  "additions": 7,
+  "deletions": 4,
+  "files": 1
+ },
+ {
+  "date": "2026-03-24T20:55:19Z",
+  "kind": "review",
+  "peers": [
+   "desiatyrikov"
+  ],
+  "additions": 1471,
+  "deletions": 1,
+  "files": 24
+ },
+ {
+  "date": "2026-05-02T17:25:39Z",
+  "kind": "author",
+  "peers": [
+   "gurmeetk"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-05-02T06:00:46Z",
+  "kind": "author",
+  "peers": [
+   "gurmeetk"
+  ],
+  "additions": 4,
+  "deletions": 1,
+  "files": 2
+ },
+ {
+  "date": "2026-05-01T23:00:10Z",
+  "kind": "review",
+  "peers": [
+   "desiatyrikov"
+  ],
+  "additions": 1116,
+  "deletions": 59,
+  "files": 16
+ },
+ {
+  "date": "2026-05-01T17:37:36Z",
+  "kind": "author",
+  "peers": [
+   "agrieve",
+   "gurmeetk"
+  ],
+  "additions": 4,
+  "deletions": 3,
+  "files": 2
+ },
+ {
+  "date": "2026-05-06T17:29:01Z",
+  "kind": "author",
+  "peers": [
+   "agrieve"
+  ],
+  "additions": 2,
+  "deletions": 13,
+  "files": 4
+ },
+ {
+  "date": "2026-05-22T23:46:58Z",
+  "kind": "review",
+  "peers": [
+   "desiatyrikov"
+  ],
+  "additions": 3485,
+  "deletions": 1007,
+  "files": 44
+ },
+ {
+  "date": "2026-05-22T16:04:33Z",
+  "kind": "review",
+  "peers": [
+   "desiatyrikov"
+  ],
+  "additions": 948,
+  "deletions": 285,
+  "files": 28
+ },
+ {
+  "date": "2026-05-28T18:55:28Z",
+  "kind": "author",
+  "peers": [
+   "agrieve"
+  ],
+  "additions": 4,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-05-28T16:07:24Z",
+  "kind": "author",
+  "peers": [
+   "agrieve"
+  ],
+  "additions": 111,
+  "deletions": 11,
+  "files": 3
+ },
+ {
+  "date": "2026-05-29T01:12:31Z",
+  "kind": "review",
+  "peers": [
+   "desiatyrikov"
+  ],
+  "additions": 54,
+  "deletions": 15,
+  "files": 9
+ },
+ {
+  "date": "2026-06-02T22:22:32Z",
+  "kind": "review",
+  "peers": [
+   "desiatyrikov"
+  ],
+  "additions": 592,
+  "deletions": 2,
+  "files": 10
+ },
+ {
+  "date": "2026-06-02T13:49:29Z",
+  "kind": "review",
+  "peers": [
+   "agrieve"
+  ],
+  "additions": 9,
+  "deletions": 1,
+  "files": 2
+ },
+ {
+  "date": "2026-06-17T21:01:46Z",
+  "kind": "review",
+  "peers": [
+   "desiatyrikov"
+  ],
+  "additions": 52,
+  "deletions": 1,
+  "files": 2
+ }
+]

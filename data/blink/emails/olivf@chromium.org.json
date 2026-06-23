@@ -1,0 +1,95 @@
+[
+ {
+  "date": "2025-08-05T15:46:59Z",
+  "kind": "author",
+  "peers": [
+   "rezvan@chromium.org",
+   "leszeks@chromium.org"
+  ],
+  "additions": 21,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2025-08-18T08:35:44Z",
+  "kind": "author",
+  "peers": [
+   "cbruni@chromium.org",
+   "foolip@chromium.org"
+  ],
+  "additions": 3,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2025-08-18T08:30:14Z",
+  "kind": "author",
+  "peers": [
+   "foolip@chromium.org",
+   "cbruni@chromium.org"
+  ],
+  "additions": 27,
+  "deletions": 0,
+  "files": 4
+ },
+ {
+  "date": "2026-04-01T09:39:16Z",
+  "kind": "author",
+  "peers": [
+   "cbruni@chromium.org",
+   "leszeks@chromium.org"
+  ],
+  "additions": 5,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2026-06-02T16:32:47Z",
+  "kind": "author",
+  "peers": [
+   "mlippautz@chromium.org",
+   "caseq@chromium.org"
+  ],
+  "additions": 39,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2026-06-09T14:02:32Z",
+  "kind": "author",
+  "peers": [
+   "foolip@chromium.org",
+   "nikolaos@chromium.org"
+  ],
+  "additions": 6,
+  "deletions": 0,
+  "files": 5
+ },
+ {
+  "date": "2026-06-10T09:01:41Z",
+  "kind": "author",
+  "peers": [
+   "wanderview@meta.com",
+   "lizeb@chromium.org",
+   "kelvinjiang@chromium.org",
+   "acondor@chromium.org",
+   "arthursonzogni@chromium.org",
+   "japhet@chromium.org",
+   "ricea@chromium.org"
+  ],
+  "additions": 63,
+  "deletions": 25,
+  "files": 21
+ },
+ {
+  "date": "2026-06-16T15:07:47Z",
+  "kind": "author",
+  "peers": [
+   "nikolaos@chromium.org",
+   "kouhei@chromium.org"
+  ],
+  "additions": 14,
+  "deletions": 34,
+  "files": 2
+ }
+]

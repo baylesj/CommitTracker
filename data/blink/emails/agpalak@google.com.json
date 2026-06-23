@@ -1,0 +1,63 @@
+[
+ {
+  "date": "2025-04-25T07:56:11Z",
+  "kind": "author",
+  "peers": [
+   "tkent@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2025-06-24T17:29:30Z",
+  "kind": "author",
+  "peers": [
+   "guidou@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 21,
+  "files": 2
+ },
+ {
+  "date": "2025-06-23T07:20:47Z",
+  "kind": "author",
+  "peers": [
+   "tkent@chromium.org"
+  ],
+  "additions": 26,
+  "deletions": 8,
+  "files": 10
+ },
+ {
+  "date": "2026-05-13T06:32:45Z",
+  "kind": "author",
+  "peers": [
+   "guidou@chromium.org",
+   "tkent@chromium.org"
+  ],
+  "additions": 733,
+  "deletions": 29,
+  "files": 13
+ },
+ {
+  "date": "2026-05-20T13:43:10Z",
+  "kind": "author",
+  "peers": [
+   "guidou@chromium.org"
+  ],
+  "additions": 222,
+  "deletions": 11,
+  "files": 3
+ },
+ {
+  "date": "2026-05-26T12:05:47Z",
+  "kind": "author",
+  "peers": [
+   "guidou@chromium.org"
+  ],
+  "additions": 134,
+  "deletions": 13,
+  "files": 6
+ }
+]

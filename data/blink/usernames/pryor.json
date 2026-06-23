@@ -1,0 +1,22 @@
+[
+ {
+  "date": "2026-06-16T14:52:19Z",
+  "kind": "author",
+  "peers": [
+   "nrosenthal"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-16T01:57:28Z",
+  "kind": "author",
+  "peers": [
+   "nrosenthal"
+  ],
+  "additions": 32,
+  "deletions": 6,
+  "files": 3
+ }
+]

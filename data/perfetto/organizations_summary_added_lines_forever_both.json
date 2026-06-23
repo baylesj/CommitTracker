@@ -1,0 +1,68 @@
+{
+ "Individuals": {
+  "forever": 73634
+ },
+ "Samsung": {
+  "forever": 242
+ },
+ "Meta": {
+  "forever": 19146
+ },
+ "Google": {
+  "forever": 1871238
+ },
+ "ARM": {
+  "forever": 2429
+ },
+ "Unknown": {
+  "forever": 27024
+ },
+ "Collabora": {
+  "forever": 48
+ },
+ "Opera": {
+  "forever": 2
+ },
+ "Linux Kernel": {
+  "forever": 122
+ },
+ "LGE": {
+  "forever": 64
+ },
+ "MediaTek": {
+  "forever": 0
+ },
+ "Intel": {
+  "forever": 59
+ },
+ "Broadcom": {
+  "forever": 0
+ },
+ "Igalia": {
+  "forever": 14
+ },
+ "NYU": {
+  "forever": 0
+ },
+ "Mobica": {
+  "forever": 5523
+ },
+ "Microsoft": {
+  "forever": 2
+ },
+ "Vewd": {
+  "forever": 8
+ },
+ "Szeged": {
+  "forever": 0
+ },
+ "ByteDance": {
+  "forever": 10
+ },
+ "SiFive": {
+  "forever": 9
+ },
+ "Xiaomi": {
+  "forever": 0
+ }
+}

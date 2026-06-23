@@ -1,0 +1,47 @@
+[
+ {
+  "date": "2026-04-16T13:01:09Z",
+  "kind": "author",
+  "peers": [
+   "guidou",
+   "olka"
+  ],
+  "additions": 89,
+  "deletions": 31,
+  "files": 3
+ },
+ {
+  "date": "2026-06-09T09:21:27Z",
+  "kind": "author",
+  "peers": [
+   "antoniosartori",
+   "dalecurtis",
+   "olka"
+  ],
+  "additions": 242,
+  "deletions": 152,
+  "files": 8
+ },
+ {
+  "date": "2026-06-10T15:36:40Z",
+  "kind": "author",
+  "peers": [
+   "fhernqvist",
+   "olka"
+  ],
+  "additions": 113,
+  "deletions": 65,
+  "files": 5
+ },
+ {
+  "date": "2026-06-15T15:35:12Z",
+  "kind": "author",
+  "peers": [
+   "saza",
+   "sophiechang"
+  ],
+  "additions": 268,
+  "deletions": 100,
+  "files": 8
+ }
+]

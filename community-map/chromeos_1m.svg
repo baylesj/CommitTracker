@@ -1,0 +1,48 @@
+<svg width="4000" height="2000" viewBox="-0.025 -0.025 2.05 1.05" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    path {
+      fill: none;
+      stroke-linecap: round;
+      stroke-opacity: 0.4;
+    }
+
+    text {
+      text-anchor: middle;
+      alignment-baseline: hanging;
+    }
+  </style>
+  <g opacity="0.4">
+<path d="M1.498 0.387 Q1.681 0.323 1.596 0.219" stroke="hsl(0.0,100%,35%)" stroke-width="0.04581"></path>
+<path d="M1.498 0.387 Q1.717 0.406 1.802 0.303" stroke="hsl(0.0,100%,35%)" stroke-width="0.02291"></path>
+<path d="M1.498 0.387 Q1.395 0.585 1.758 0.678" stroke="hsl(0.0,100%,35%)" stroke-width="0.02291"></path>
+<path d="M1.498 0.387 Q1.612 0.471 1.801 0.433" stroke="hsl(0.0,100%,35%)" stroke-width="0.02291"></path>
+<path d="M1.498 0.387 Q1.245 0.405 1.224 0.532" stroke="hsl(0.0,100%,35%)" stroke-width="0.02291"></path>
+<path d="M1.498 0.387 Q0.953 0.360 0.781 0.620" stroke="hsl(0.0,100%,35%)" stroke-width="0.02291"></path>
+<path d="M1.498 0.387 Q1.449 0.521 1.699 0.574" stroke="hsl(0.0,100%,35%)" stroke-width="0.02291"></path>
+<path d="M1.498 0.387 Q1.329 0.451 1.417 0.547" stroke="hsl(0.0,100%,35%)" stroke-width="0.02291"></path>
+<path d="M0.852 0.095 Q0.662 0.202 0.829 0.319" stroke="hsl(120.0,100%,35%)" stroke-width="0.02291"></path>
+<path d="M0.852 0.095 Q0.737 0.292 1.096 0.392" stroke="hsl(120.0,100%,35%)" stroke-width="0.02291"></path>
+<path d="M0.852 0.095 Q0.905 0.179 1.081 0.172" stroke="hsl(120.0,100%,35%)" stroke-width="0.02291"></path>
+<path d="M0.852 0.095 Q0.639 0.098 0.600 0.203" stroke="hsl(120.0,100%,35%)" stroke-width="0.02291"></path>
+<path d="M0.332 0.584 Q1.256 0.654 1.596 0.219" stroke="hsl(240.0,100%,35%)" stroke-width="0.04581"></path>
+<path d="M0.332 0.584 Q0.426 0.664 0.603 0.636" stroke="hsl(240.0,100%,35%)" stroke-width="0.02291"></path>
+<path d="M0.332 0.584 Q0.529 0.539 0.486 0.433" stroke="hsl(240.0,100%,35%)" stroke-width="0.04581"></path>
+</g>
+<text x="1.498" y="0.337" font-size="0.100000" fill="hsl(0.0,100%,20%)">bbrotherton</text>
+<text x="1.596" y="0.186" font-size="0.066667" fill="hsl(0.0,100%,20%)">apronin</text>
+<text x="1.802" y="0.287" font-size="0.033333" fill="hsl(0.0,100%,20%)">aashay</text>
+<text x="1.758" y="0.662" font-size="0.033333" fill="hsl(0.0,100%,20%)">kimjae</text>
+<text x="1.801" y="0.417" font-size="0.033333" fill="hsl(0.0,100%,20%)">sammc</text>
+<text x="1.224" y="0.515" font-size="0.033333" fill="hsl(0.0,100%,20%)">drmasquatch</text>
+<text x="0.781" y="0.604" font-size="0.033333" fill="hsl(0.0,100%,20%)">benreich</text>
+<text x="1.699" y="0.557" font-size="0.033333" fill="hsl(0.0,100%,20%)">cassycc</text>
+<text x="1.417" y="0.531" font-size="0.033333" fill="hsl(0.0,100%,20%)">lucmult</text>
+<text x="0.852" y="0.062" font-size="0.066667" fill="hsl(120.0,100%,20%)">diwux</text>
+<text x="0.829" y="0.302" font-size="0.033333" fill="hsl(120.0,100%,20%)">byronlee</text>
+<text x="1.096" y="0.375" font-size="0.033333" fill="hsl(120.0,100%,20%)">hcyang</text>
+<text x="1.081" y="0.156" font-size="0.033333" fill="hsl(120.0,100%,20%)">khmel</text>
+<text x="0.600" y="0.186" font-size="0.033333" fill="hsl(120.0,100%,20%)">zihanchen</text>
+<text x="0.332" y="0.547" font-size="0.074536" fill="hsl(240.0,100%,20%)">yoshiki</text>
+<text x="0.603" y="0.619" font-size="0.033333" fill="hsl(240.0,100%,20%)">yich</text>
+<text x="0.486" y="0.410" font-size="0.047140" fill="hsl(240.0,100%,20%)">rborzello</text>
+</svg>

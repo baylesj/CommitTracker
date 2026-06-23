@@ -1,0 +1,58 @@
+[
+ {
+  "date": "2026-05-27T20:20:19Z",
+  "kind": "author",
+  "peers": [
+   "agale",
+   "atharvmaan",
+   "koretadaniel",
+   "musalmaan"
+  ],
+  "additions": 1,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-05-28T17:10:05Z",
+  "kind": "author",
+  "peers": [
+   "agale"
+  ],
+  "additions": 1,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-05-29T17:01:45Z",
+  "kind": "author",
+  "peers": [
+   "atharvmaan",
+   "tluk"
+  ],
+  "additions": 2,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-06-09T20:06:16Z",
+  "kind": "author",
+  "peers": [
+   "agale",
+   "emshack"
+  ],
+  "additions": 6,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-06-09T15:39:07Z",
+  "kind": "author",
+  "peers": [
+   "dfried",
+   "dominicaustria"
+  ],
+  "additions": 93,
+  "deletions": 14,
+  "files": 5
+ }
+]

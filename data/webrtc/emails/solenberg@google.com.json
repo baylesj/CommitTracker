@@ -1,0 +1,75 @@
+[
+ {
+  "date": "2016-03-04T20:29:08Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 91,
+  "deletions": 120,
+  "files": 4
+ },
+ {
+  "date": "2026-01-20T10:48:46Z",
+  "kind": "author",
+  "peers": [
+   "danilchap@webrtc.org",
+   "peah@webrtc.org"
+  ],
+  "additions": 37,
+  "deletions": 38,
+  "files": 4
+ },
+ {
+  "date": "2026-02-06T19:31:32Z",
+  "kind": "author",
+  "peers": [
+   "mflodman@webrtc.org",
+   "tommi@webrtc.org",
+   "henrika@webrtc.org"
+  ],
+  "additions": 2,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-03-10T15:17:21Z",
+  "kind": "author",
+  "peers": [
+   "hbos@webrtc.org"
+  ],
+  "additions": 210,
+  "deletions": 223,
+  "files": 6
+ },
+ {
+  "date": "2026-03-10T12:00:09Z",
+  "kind": "author",
+  "peers": [
+   "danilchap@webrtc.org",
+   "hbos@webrtc.org"
+  ],
+  "additions": 0,
+  "deletions": 6,
+  "files": 1
+ },
+ {
+  "date": "2026-03-16T12:34:40Z",
+  "kind": "author",
+  "peers": [
+   "philipel@webrtc.org",
+   "tommi@webrtc.org"
+  ],
+  "additions": 13,
+  "deletions": 42,
+  "files": 4
+ },
+ {
+  "date": "2026-03-16T09:40:13Z",
+  "kind": "author",
+  "peers": [
+   "peah@webrtc.org"
+  ],
+  "additions": 8,
+  "deletions": 0,
+  "files": 2
+ }
+]

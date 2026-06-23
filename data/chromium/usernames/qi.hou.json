@@ -1,0 +1,24 @@
+[
+ {
+  "date": "2026-06-18T21:40:33Z",
+  "kind": "author",
+  "peers": [
+   "frkoenig",
+   "nhebert"
+  ],
+  "additions": 16,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-06-22T17:52:42Z",
+  "kind": "author",
+  "peers": [
+   "frkoenig",
+   "nhebert"
+  ],
+  "additions": 2,
+  "deletions": 0,
+  "files": 1
+ }
+]

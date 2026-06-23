@@ -1,0 +1,26 @@
+[
+ {
+  "date": "2025-10-21T22:11:29Z",
+  "kind": "author",
+  "peers": [
+   "brandm@microsoft.com",
+   "arichiv@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-15T18:31:50Z",
+  "kind": "author",
+  "peers": [
+   "bashi@chromium.org",
+   "arthursonzogni@chromium.org",
+   "brandm@microsoft.com",
+   "mkwst@chromium.org"
+  ],
+  "additions": 65,
+  "deletions": 35,
+  "files": 10
+ }
+]

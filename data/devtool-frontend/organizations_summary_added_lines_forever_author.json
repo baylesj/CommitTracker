@@ -1,0 +1,38 @@
+{
+ "Individuals": {
+  "forever": 32586
+ },
+ "Google": {
+  "forever": 12546283
+ },
+ "Microsoft": {
+  "forever": 220906
+ },
+ "Meta": {
+  "forever": 73
+ },
+ "Unknown": {
+  "forever": 7298
+ },
+ "Intel": {
+  "forever": 922
+ },
+ "Igalia": {
+  "forever": 289
+ },
+ "Bloomberg": {
+  "forever": 49
+ },
+ "Samsung": {
+  "forever": 0
+ },
+ "Cloudflare": {
+  "forever": 29
+ },
+ "Qt": {
+  "forever": 0
+ },
+ "ByteDance": {
+  "forever": 24
+ }
+}

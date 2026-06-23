@@ -1,0 +1,23 @@
+[
+ {
+  "date": "2025-08-11T20:36:15Z",
+  "kind": "author",
+  "peers": [
+   "radunitescu@google.com"
+  ],
+  "additions": 15,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-01-28T12:08:44Z",
+  "kind": "author",
+  "peers": [
+   "ameurhosni@google.com",
+   "stkhapugin@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 45,
+  "files": 7
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "date": "2026-03-30T12:28:44Z",
+  "kind": "author",
+  "peers": [
+   "mlippautz@chromium.org",
+   "dinfuehr@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-10T12:46:10Z",
+  "kind": "author",
+  "peers": [
+   "mlippautz@chromium.org",
+   "mliedtke@chromium.org",
+   "marja@chromium.org",
+   "emaxx@google.com"
+  ],
+  "additions": 3,
+  "deletions": 0,
+  "files": 1
+ }
+]

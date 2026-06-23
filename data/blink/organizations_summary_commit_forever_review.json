@@ -1,0 +1,77 @@
+{
+ "Individuals": {
+  "forever": 242
+ },
+ "Yandex": {
+  "forever": 1
+ },
+ "Samsung": {
+  "forever": 32
+ },
+ "Google": {
+  "forever": 158570
+ },
+ "Igalia": {
+  "forever": 1056
+ },
+ "Microsoft": {
+  "forever": 4600
+ },
+ "Meta": {
+  "forever": 9
+ },
+ "ARM": {
+  "forever": 15
+ },
+ "Amazon": {},
+ "Nvidia": {},
+ "Brave": {},
+ "Unknown": {
+  "forever": 26
+ },
+ "Intel": {
+  "forever": 907
+ },
+ "Vewd": {
+  "forever": 3
+ },
+ "Qt": {},
+ "LGE": {
+  "forever": 6
+ },
+ "Akamai": {},
+ "Sony": {},
+ "Opera": {
+  "forever": 1389
+ },
+ "ByteDance": {
+  "forever": 9
+ },
+ "Naver": {},
+ "Loongson": {},
+ "Slack": {},
+ "Hyperconnect": {},
+ "AMD": {},
+ "UC Santa Barbara": {
+  "forever": 1
+ },
+ "Island": {},
+ "Huawei": {
+  "forever": 20
+ },
+ "Mobica": {},
+ "Netflix": {},
+ "Gentoo": {},
+ "Xiaomi": {},
+ "Tencent": {
+  "forever": 3
+ },
+ "Mozilla": {},
+ "Dolby": {},
+ "Szeged": {},
+ "Alibaba": {},
+ "Accenture": {},
+ "Shopify": {
+  "forever": 132
+ }
+}

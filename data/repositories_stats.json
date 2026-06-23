@@ -1,0 +1,232 @@
+{
+  "chromium": {
+    "last_commit": "2026-06-23T00:37:57Z",
+    "total_commits": 1444595,
+    "total_contributors": 9037,
+    "top_organizations": [
+      "Google",
+      "Microsoft",
+      "Igalia"
+    ]
+  },
+  "blink": {
+    "last_commit": "2026-06-23T00:36:33Z",
+    "total_commits": 116031,
+    "total_contributors": 2721,
+    "top_organizations": [
+      "Google",
+      "Microsoft",
+      "Igalia"
+    ]
+  },
+  "partition_alloc": {
+    "last_commit": "2026-06-18T07:55:24Z",
+    "total_commits": 2861,
+    "total_contributors": 448,
+    "top_organizations": [
+      "Google",
+      "Individuals",
+      "ARM"
+    ]
+  },
+  "chromeos": {
+    "last_commit": "2026-06-19T18:05:48Z",
+    "total_commits": 61399,
+    "total_contributors": 1876,
+    "top_organizations": [
+      "Google",
+      "Intel",
+      "Collabora"
+    ]
+  },
+  "v8": {
+    "last_commit": "2026-06-22T20:26:43Z",
+    "total_commits": 98398,
+    "total_contributors": 1011,
+    "top_organizations": [
+      "Google",
+      "Redhat",
+      "Chinese Academy of Sciences"
+    ]
+  },
+  "skia": {
+    "last_commit": "2026-06-22T22:14:37Z",
+    "total_commits": 63490,
+    "total_contributors": 613,
+    "top_organizations": [
+      "Google",
+      "Individuals",
+      "Microsoft"
+    ]
+  },
+  "dawn": {
+    "last_commit": "2026-06-22T22:16:19Z",
+    "total_commits": 19469,
+    "total_contributors": 315,
+    "top_organizations": [
+      "Google",
+      "Intel",
+      "Individuals"
+    ]
+  },
+  "gn": {
+    "last_commit": "2026-06-22T05:36:59Z",
+    "total_commits": 2424,
+    "total_contributors": 347,
+    "top_organizations": [
+      "Google",
+      "Individuals",
+      "Redhat"
+    ]
+  },
+  "angle": {
+    "last_commit": "2026-06-22T23:55:52Z",
+    "total_commits": 23706,
+    "total_contributors": 559,
+    "top_organizations": [
+      "Google",
+      "Samsung",
+      "Individuals"
+    ]
+  },
+  "swiftshader": {
+    "last_commit": "2024-06-21T15:23:51Z",
+    "total_commits": 6291,
+    "total_contributors": 204,
+    "top_organizations": [
+      "Google",
+      "Individuals",
+      "Igalia"
+    ]
+  },
+  "webrtc": {
+    "last_commit": "2026-06-22T17:05:25Z",
+    "total_commits": 40032,
+    "total_contributors": 727,
+    "top_organizations": [
+      "Google",
+      "Individuals",
+      "Meta"
+    ]
+  },
+  "pdfium": {
+    "last_commit": "2025-11-19T14:17:39Z",
+    "total_commits": 17458,
+    "total_contributors": 213,
+    "top_organizations": [
+      "Google",
+      "Individuals",
+      "Collabora"
+    ]
+  },
+  "devtool-frontend": {
+    "last_commit": "2026-06-22T19:59:36Z",
+    "total_commits": 25592,
+    "total_contributors": 636,
+    "top_organizations": [
+      "Google",
+      "Microsoft",
+      "Individuals"
+    ]
+  },
+  "perfetto": {
+    "last_commit": "2026-06-22T21:51:10Z",
+    "total_commits": 18190,
+    "total_contributors": 618,
+    "top_organizations": [
+      "Google",
+      "Individuals",
+      "Meta"
+    ]
+  },
+  "clusterfuzz": {
+    "last_commit": "2026-06-19T13:35:54Z",
+    "total_commits": 3919,
+    "total_contributors": 130,
+    "top_organizations": [
+      "Individuals",
+      "Google",
+      "Redhat"
+    ]
+  },
+  "llvm": {
+    "last_commit": "2026-06-23T00:41:44Z",
+    "total_commits": 573105,
+    "total_contributors": 7791,
+    "top_organizations": [
+      "Individuals",
+      "Google",
+      "AMD"
+    ]
+  },
+  "wpt": {
+    "last_commit": "2026-06-22T19:23:16Z",
+    "total_commits": 57136,
+    "total_contributors": 2914,
+    "top_organizations": [
+      "Google",
+      "Individuals",
+      "Microsoft"
+    ]
+  },
+  "firefox": {
+    "last_commit": "2026-06-22T16:50:38Z",
+    "total_commits": 651772,
+    "total_contributors": 8293,
+    "top_organizations": [
+      "Mozilla",
+      "Individuals",
+      "Redhat"
+    ]
+  },
+  "webkit": {
+    "last_commit": "2026-06-23T00:40:46Z",
+    "total_commits": 307609,
+    "total_contributors": 2335,
+    "top_organizations": [
+      "Apple",
+      "Igalia",
+      "WebKit"
+    ]
+  },
+  "ladybird": {
+    "last_commit": "2026-06-22T17:51:25Z",
+    "total_commits": 36801,
+    "total_contributors": 1399,
+    "top_organizations": [
+      "Ladybird",
+      "Individuals",
+      "Google"
+    ]
+  },
+  "servo": {
+    "last_commit": "2026-06-22T22:30:51Z",
+    "total_commits": 33717,
+    "total_contributors": 1655,
+    "top_organizations": [
+      "Individuals",
+      "Igalia",
+      "Huawei"
+    ]
+  },
+  "spidermonkey": {
+    "last_commit": "2026-06-22T16:29:29Z",
+    "total_commits": 57122,
+    "total_contributors": 1019,
+    "top_organizations": [
+      "Mozilla",
+      "Individuals",
+      "ACM"
+    ]
+  },
+  "jsc": {
+    "last_commit": "2026-06-22T23:29:26Z",
+    "total_commits": 25729,
+    "total_contributors": 682,
+    "top_organizations": [
+      "Apple",
+      "Igalia",
+      "Individuals"
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+[
+ {
+  "date": "2026-04-15T15:16:22Z",
+  "kind": "author",
+  "peers": [
+   "darwinyang",
+   "slobodan"
+  ],
+  "additions": 21,
+  "deletions": 1,
+  "files": 2
+ },
+ {
+  "date": "2026-05-12T21:08:51Z",
+  "kind": "author",
+  "peers": [
+   "mdjones",
+   "nsatragno",
+   "slobodan"
+  ],
+  "additions": 24,
+  "deletions": 0,
+  "files": 6
+ },
+ {
+  "date": "2026-05-21T00:29:30Z",
+  "kind": "author",
+  "peers": [
+   "darwinyang",
+   "dljames",
+   "mdjones",
+   "vinnypersky"
+  ],
+  "additions": 81,
+  "deletions": 1,
+  "files": 8
+ },
+ {
+  "date": "2026-06-02T15:35:05Z",
+  "kind": "author",
+  "peers": [
+   "darwinyang",
+   "slobodan"
+  ],
+  "additions": 140,
+  "deletions": 12,
+  "files": 3
+ },
+ {
+  "date": "2026-06-02T15:34:29Z",
+  "kind": "author",
+  "peers": [
+   "creis",
+   "kenrb"
+  ],
+  "additions": 281,
+  "deletions": 209,
+  "files": 17
+ },
+ {
+  "date": "2026-06-08T14:27:30Z",
+  "kind": "author",
+  "peers": [
+   "smcgruer",
+   "vinnypersky"
+  ],
+  "additions": 66,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-06-09T19:03:54Z",
+  "kind": "author",
+  "peers": [
+   "slobodan",
+   "smcgruer"
+  ],
+  "additions": 9,
+  "deletions": 4,
+  "files": 2
+ },
+ {
+  "date": "2026-06-11T14:03:35Z",
+  "kind": "author",
+  "peers": [
+   "smcgruer"
+  ],
+  "additions": 0,
+  "deletions": 66,
+  "files": 2
+ },
+ {
+  "date": "2026-06-17T21:36:31Z",
+  "kind": "author",
+  "peers": [
+   "darwinyang",
+   "slobodan"
+  ],
+  "additions": 62,
+  "deletions": 70,
+  "files": 1
+ },
+ {
+  "date": "2026-06-19T20:23:44Z",
+  "kind": "author",
+  "peers": [
+   "darwinyang",
+   "slobodan"
+  ],
+  "additions": 8,
+  "deletions": 8,
+  "files": 4
+ },
+ {
+  "date": "2026-06-19T15:57:50Z",
+  "kind": "author",
+  "peers": [
+   "darwinyang",
+   "kenrb"
+  ],
+  "additions": 273,
+  "deletions": 17,
+  "files": 2
+ }
+]

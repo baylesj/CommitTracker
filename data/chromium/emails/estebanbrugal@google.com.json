@@ -1,0 +1,80 @@
+[
+ {
+  "date": "2026-04-23T17:20:58Z",
+  "kind": "author",
+  "peers": [
+   "erahmaoui@google.com",
+   "qpubert@google.com"
+  ],
+  "additions": 846,
+  "deletions": 0,
+  "files": 11
+ },
+ {
+  "date": "2026-04-23T16:39:41Z",
+  "kind": "author",
+  "peers": [
+   "qpubert@google.com",
+   "erahmaoui@google.com"
+  ],
+  "additions": 27,
+  "deletions": 1,
+  "files": 6
+ },
+ {
+  "date": "2026-04-29T21:20:12Z",
+  "kind": "author",
+  "peers": [
+   "rohitrao@chromium.org"
+  ],
+  "additions": 49,
+  "deletions": 245,
+  "files": 24
+ },
+ {
+  "date": "2026-04-29T18:39:19Z",
+  "kind": "author",
+  "peers": [
+   "erahmaoui@google.com",
+   "qpubert@google.com"
+  ],
+  "additions": 245,
+  "deletions": 49,
+  "files": 24
+ },
+ {
+  "date": "2026-04-30T21:33:06Z",
+  "kind": "author",
+  "peers": [
+   "rohitrao@chromium.org",
+   "qpubert@google.com",
+   "erahmaoui@google.com"
+  ],
+  "additions": 192,
+  "deletions": 12,
+  "files": 10
+ },
+ {
+  "date": "2026-04-30T21:13:33Z",
+  "kind": "author",
+  "peers": [
+   "erahmaoui@google.com",
+   "rohitrao@chromium.org",
+   "qpubert@google.com"
+  ],
+  "additions": 247,
+  "deletions": 52,
+  "files": 25
+ },
+ {
+  "date": "2026-05-01T00:54:20Z",
+  "kind": "author",
+  "peers": [
+   "qpubert@google.com",
+   "erahmaoui@google.com"
+  ],
+  "additions": 118,
+  "deletions": 0,
+  "files": 8
+ }
+]

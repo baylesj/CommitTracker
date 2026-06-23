@@ -1,0 +1,47 @@
+[
+ {
+  "date": "2026-04-27T18:29:17Z",
+  "kind": "author",
+  "peers": [
+   "tmathmeyer@chromium.org",
+   "meacer@chromium.org"
+  ],
+  "additions": 1879,
+  "deletions": 480,
+  "files": 24
+ },
+ {
+  "date": "2026-04-28T22:53:55Z",
+  "kind": "author",
+  "peers": [
+   "meacer@chromium.org",
+   "dalecurtis@chromium.org",
+   "sanfin@chromium.org"
+  ],
+  "additions": 1897,
+  "deletions": 497,
+  "files": 26
+ },
+ {
+  "date": "2026-05-15T01:12:17Z",
+  "kind": "author",
+  "peers": [
+   "dalecurtis@chromium.org",
+   "jophba@chromium.org"
+  ],
+  "additions": 24,
+  "deletions": 4,
+  "files": 2
+ },
+ {
+  "date": "2026-05-23T01:27:39Z",
+  "kind": "author",
+  "peers": [
+   "alcooper@chromium.org",
+   "mfoltz@chromium.org"
+  ],
+  "additions": 26,
+  "deletions": 25,
+  "files": 1
+ }
+]

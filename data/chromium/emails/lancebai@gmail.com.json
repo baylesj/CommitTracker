@@ -1,0 +1,25 @@
+[
+ {
+  "date": "2026-06-11T22:02:26Z",
+  "kind": "author",
+  "peers": [
+   "iahouma@google.com",
+   "msw@chromium.org"
+  ],
+  "additions": 55,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-06-11T19:55:20Z",
+  "kind": "author",
+  "peers": [
+   "noahrose@google.com",
+   "kaleigh@google.com",
+   "zmin@chromium.org"
+  ],
+  "additions": 654,
+  "deletions": 756,
+  "files": 20
+ }
+]

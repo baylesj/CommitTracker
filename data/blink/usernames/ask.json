@@ -1,0 +1,36 @@
+[
+ {
+  "date": "2026-03-26T20:35:43Z",
+  "kind": "author",
+  "peers": [
+   "ikilpatrick",
+   "pdr"
+  ],
+  "additions": 346,
+  "deletions": 42,
+  "files": 5
+ },
+ {
+  "date": "2026-05-28T20:44:33Z",
+  "kind": "author",
+  "peers": [
+   "drott",
+   "pdr"
+  ],
+  "additions": 58,
+  "deletions": 12,
+  "files": 3
+ },
+ {
+  "date": "2026-06-16T23:34:23Z",
+  "kind": "author",
+  "peers": [
+   "drott",
+   "pdr",
+   "thestig"
+  ],
+  "additions": 5,
+  "deletions": 0,
+  "files": 3
+ }
+]

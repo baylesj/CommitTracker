@@ -1,0 +1,32 @@
+[
+ {
+  "date": "2026-02-20T08:40:48Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 71,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-06-10T21:55:15Z",
+  "kind": "author",
+  "peers": [
+   "drott",
+   "kschmi"
+  ],
+  "additions": 10,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-06-11T04:34:10Z",
+  "kind": "author",
+  "peers": [
+   "almaher",
+   "kojii"
+  ],
+  "additions": 2,
+  "deletions": 0,
+  "files": 2
+ }
+]

@@ -1,0 +1,148 @@
+[
+ {
+  "date": "2026-04-13T15:12:03Z",
+  "kind": "author",
+  "peers": [
+   "musalmaan@chromium.org",
+   "dfried@chromium.org"
+  ],
+  "additions": 64,
+  "deletions": 4,
+  "files": 2
+ },
+ {
+  "date": "2026-04-23T18:37:11Z",
+  "kind": "author",
+  "peers": [
+   "musalmaan@chromium.org",
+   "dljames@chromium.org"
+  ],
+  "additions": 180,
+  "deletions": 3,
+  "files": 4
+ },
+ {
+  "date": "2026-04-24T20:10:34Z",
+  "kind": "author",
+  "peers": [
+   "dljames@chromium.org",
+   "musalmaan@chromium.org"
+  ],
+  "additions": 22,
+  "deletions": 15,
+  "files": 1
+ },
+ {
+  "date": "2026-05-04T19:09:39Z",
+  "kind": "author",
+  "peers": [
+   "musalmaan@chromium.org",
+   "koretadaniel@chromium.org"
+  ],
+  "additions": 118,
+  "deletions": 2,
+  "files": 5
+ },
+ {
+  "date": "2026-05-06T20:35:17Z",
+  "kind": "author",
+  "peers": [
+   "koretadaniel@chromium.org",
+   "kerenzhu@chromium.org"
+  ],
+  "additions": 43,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-05-08T13:59:32Z",
+  "kind": "author",
+  "peers": [
+   "atharvmaan@chromium.org",
+   "musalmaan@chromium.org"
+  ],
+  "additions": 7,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-05-14T23:14:27Z",
+  "kind": "author",
+  "peers": [
+   "koretadaniel@chromium.org",
+   "alsan@chromium.org"
+  ],
+  "additions": 79,
+  "deletions": 5,
+  "files": 3
+ },
+ {
+  "date": "2026-05-20T21:45:02Z",
+  "kind": "author",
+  "peers": [
+   "emshack@chromium.org",
+   "dpapad@chromium.org"
+  ],
+  "additions": 183,
+  "deletions": 22,
+  "files": 13
+ },
+ {
+  "date": "2026-05-20T21:41:37Z",
+  "kind": "author",
+  "peers": [
+   "koretadaniel@chromium.org",
+   "musalmaan@chromium.org",
+   "dljames@chromium.org"
+  ],
+  "additions": 627,
+  "deletions": 68,
+  "files": 21
+ },
+ {
+  "date": "2026-05-26T22:28:20Z",
+  "kind": "author",
+  "peers": [
+   "agale@chromium.org",
+   "alsan@chromium.org"
+  ],
+  "additions": 38,
+  "deletions": 3,
+  "files": 2
+ },
+ {
+  "date": "2026-05-26T18:37:29Z",
+  "kind": "author",
+  "peers": [
+   "dpapad@chromium.org",
+   "dljames@chromium.org"
+  ],
+  "additions": 11,
+  "deletions": 24,
+  "files": 2
+ },
+ {
+  "date": "2026-06-01T19:59:15Z",
+  "kind": "author",
+  "peers": [
+   "musalmaan@chromium.org",
+   "koretadaniel@chromium.org",
+   "joenotcharles@google.com"
+  ],
+  "additions": 206,
+  "deletions": 2,
+  "files": 9
+ },
+ {
+  "date": "2026-06-01T14:48:06Z",
+  "kind": "author",
+  "peers": [
+   "jood@google.com",
+   "corising@chromium.org",
+   "koretadaniel@chromium.org"
+  ],
+  "additions": 48,
+  "deletions": 0,
+  "files": 4
+ }
+]

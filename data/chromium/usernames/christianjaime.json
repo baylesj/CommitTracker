@@ -1,0 +1,91 @@
+[
+ {
+  "date": "2026-03-03T16:28:58Z",
+  "kind": "author",
+  "peers": [
+   "jatapiaro",
+   "lwinston"
+  ],
+  "additions": 6,
+  "deletions": 1,
+  "files": 3
+ },
+ {
+  "date": "2026-04-20T20:33:26Z",
+  "kind": "author",
+  "peers": [
+   "eitang",
+   "kristislee"
+  ],
+  "additions": 9,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-04-27T21:28:30Z",
+  "kind": "author",
+  "peers": [
+   "avi",
+   "koretadaniel"
+  ],
+  "additions": 66,
+  "deletions": 1,
+  "files": 8
+ },
+ {
+  "date": "2026-05-07T21:57:05Z",
+  "kind": "author",
+  "peers": [
+   "eitang",
+   "lwinston"
+  ],
+  "additions": 115,
+  "deletions": 44,
+  "files": 10
+ },
+ {
+  "date": "2026-05-15T19:28:37Z",
+  "kind": "author",
+  "peers": [
+   "eitang",
+   "lwinston",
+   "tov"
+  ],
+  "additions": 431,
+  "deletions": 0,
+  "files": 11
+ },
+ {
+  "date": "2026-05-29T19:27:46Z",
+  "kind": "author",
+  "peers": [
+   "eitang",
+   "lwinston"
+  ],
+  "additions": 22,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-06-03T21:45:24Z",
+  "kind": "author",
+  "peers": [
+   "jatapiaro",
+   "kristislee"
+  ],
+  "additions": 10,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-06-15T18:36:41Z",
+  "kind": "author",
+  "peers": [
+   "iwells",
+   "mschillaci"
+  ],
+  "additions": 24,
+  "deletions": 0,
+  "files": 4
+ }
+]

@@ -1,0 +1,25 @@
+[
+ {
+  "date": "2026-05-29T18:19:01Z",
+  "kind": "author",
+  "peers": [
+   "lucasradaelli@google.com",
+   "kyraseevers@chromium.org",
+   "aaronmoss@google.com"
+  ],
+  "additions": 67,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-05T19:37:46Z",
+  "kind": "author",
+  "peers": [
+   "kyraseevers@chromium.org",
+   "lucasradaelli@google.com"
+  ],
+  "additions": 72,
+  "deletions": 0,
+  "files": 1
+ }
+]

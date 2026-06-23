@@ -1,0 +1,332 @@
+[
+ {
+  "date": "2026-02-03T15:51:45Z",
+  "kind": "author",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 2,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-02-13T17:43:54Z",
+  "kind": "review",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 14,
+  "deletions": 14,
+  "files": 13
+ },
+ {
+  "date": "2026-03-09T20:23:12Z",
+  "kind": "review",
+  "peers": [
+   "chengyangyang-hf"
+  ],
+  "additions": 12,
+  "deletions": 8,
+  "files": 4
+ },
+ {
+  "date": "2026-03-09T20:09:05Z",
+  "kind": "author",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 155,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-03-09T17:57:51Z",
+  "kind": "review",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 78,
+  "deletions": 17,
+  "files": 3
+ },
+ {
+  "date": "2026-03-10T14:01:57Z",
+  "kind": "review",
+  "peers": [
+   "chengyangyang-hf"
+  ],
+  "additions": 8,
+  "deletions": 3,
+  "files": 1
+ },
+ {
+  "date": "2026-03-10T14:00:35Z",
+  "kind": "review",
+  "peers": [
+   "chengyangyang-hf"
+  ],
+  "additions": 2,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-03-11T18:43:13Z",
+  "kind": "author",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 6,
+  "deletions": 6,
+  "files": 1
+ },
+ {
+  "date": "2026-03-13T18:07:48Z",
+  "kind": "review",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 201,
+  "deletions": 0,
+  "files": 10
+ },
+ {
+  "date": "2026-03-16T18:58:28Z",
+  "kind": "review",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 2511,
+  "deletions": 2719,
+  "files": 2508
+ },
+ {
+  "date": "2026-03-17T17:11:10Z",
+  "kind": "review",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 4,
+  "deletions": 1,
+  "files": 2
+ },
+ {
+  "date": "2026-03-19T14:55:03Z",
+  "kind": "review",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 6,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-03-26T18:31:11Z",
+  "kind": "review",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 132,
+  "deletions": 43,
+  "files": 2
+ },
+ {
+  "date": "2026-04-09T21:36:44Z",
+  "kind": "author",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 69,
+  "deletions": 68,
+  "files": 1
+ },
+ {
+  "date": "2026-04-09T16:23:29Z",
+  "kind": "author",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 62,
+  "deletions": 9,
+  "files": 1
+ },
+ {
+  "date": "2026-04-09T14:45:51Z",
+  "kind": "review",
+  "peers": [
+   "sergiog"
+  ],
+  "additions": 2,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2026-04-14T19:25:16Z",
+  "kind": "author",
+  "peers": [
+   "thomsmit"
+  ],
+  "additions": 2,
+  "deletions": 3,
+  "files": 1
+ },
+ {
+  "date": "2026-04-14T14:29:44Z",
+  "kind": "author",
+  "peers": [
+   "thomsmit"
+  ],
+  "additions": 29,
+  "deletions": 36,
+  "files": 1
+ },
+ {
+  "date": "2026-04-22T20:09:24Z",
+  "kind": "author",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 199,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-04-27T23:17:48Z",
+  "kind": "author",
+  "peers": [
+   "jmbetancourt"
+  ],
+  "additions": 135,
+  "deletions": 33,
+  "files": 5
+ },
+ {
+  "date": "2026-05-07T14:35:56Z",
+  "kind": "review",
+  "peers": [
+   "jmbetancourt"
+  ],
+  "additions": 2,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-05-15T20:06:19Z",
+  "kind": "author",
+  "peers": [
+   "thomsmit"
+  ],
+  "additions": 59,
+  "deletions": 2,
+  "files": 7
+ },
+ {
+  "date": "2026-05-27T13:37:14Z",
+  "kind": "review",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 22,
+  "deletions": 32,
+  "files": 2
+ },
+ {
+  "date": "2026-05-28T16:41:19Z",
+  "kind": "review",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 6,
+  "deletions": 6,
+  "files": 1
+ },
+ {
+  "date": "2026-05-29T19:14:01Z",
+  "kind": "review",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 44,
+  "deletions": 3,
+  "files": 4
+ },
+ {
+  "date": "2026-06-01T22:12:59Z",
+  "kind": "review",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 2,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-06-03T19:05:19Z",
+  "kind": "author",
+  "peers": [
+   "robertphillips"
+  ],
+  "additions": 7,
+  "deletions": 39,
+  "files": 3
+ },
+ {
+  "date": "2026-06-03T15:06:05Z",
+  "kind": "author",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 39,
+  "deletions": 7,
+  "files": 3
+ },
+ {
+  "date": "2026-06-08T22:36:29Z",
+  "kind": "author",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 242,
+  "deletions": 18,
+  "files": 5
+ },
+ {
+  "date": "2026-06-09T18:18:27Z",
+  "kind": "review",
+  "peers": [
+   "jmbetancourt"
+  ],
+  "additions": 137,
+  "deletions": 192,
+  "files": 33
+ },
+ {
+  "date": "2026-06-12T18:30:57Z",
+  "kind": "review",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 2,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2026-06-12T18:24:36Z",
+  "kind": "author",
+  "peers": [
+   "kjlubick"
+  ],
+  "additions": 6,
+  "deletions": 5,
+  "files": 2
+ },
+ {
+  "date": "2026-06-17T14:05:31Z",
+  "kind": "author",
+  "peers": [
+   "egdaniel"
+  ],
+  "additions": 7,
+  "deletions": 8,
+  "files": 1
+ }
+]

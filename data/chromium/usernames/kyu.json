@@ -1,0 +1,24 @@
+[
+ {
+  "date": "2026-05-06T02:59:00Z",
+  "kind": "author",
+  "peers": [
+   "agrieve",
+   "wnwen"
+  ],
+  "additions": 2,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-05-21T05:54:16Z",
+  "kind": "author",
+  "peers": [
+   "boliu",
+   "sinansahin"
+  ],
+  "additions": 3,
+  "deletions": 3,
+  "files": 1
+ }
+]

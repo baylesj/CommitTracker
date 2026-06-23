@@ -1,0 +1,74 @@
+{
+ "Individuals": {
+  "forever": 773
+ },
+ "Unknown": {
+  "forever": 180
+ },
+ "Google": {
+  "forever": 66786
+ },
+ "Nvidia": {
+  "forever": 74
+ },
+ "Microsoft": {
+  "forever": 326
+ },
+ "LGE": {
+  "forever": 2
+ },
+ "Mozilla": {
+  "forever": 67
+ },
+ "Meta": {
+  "forever": 538
+ },
+ "Intel": {
+  "forever": 131
+ },
+ "Hyperconnect": {
+  "forever": 160
+ },
+ "Canonical": {
+  "forever": 1
+ },
+ "UC Santa Barbara": {
+  "forever": 1
+ },
+ "Imagination": {
+  "forever": 4
+ },
+ "Igalia": {
+  "forever": 3
+ },
+ "Opera": {
+  "forever": 4
+ },
+ "Amazon": {
+  "forever": 4
+ },
+ "Cisco": {
+  "forever": 10
+ },
+ "MIPS": {
+  "forever": 1
+ },
+ "Vewd": {
+  "forever": 1
+ },
+ "Collabora": {
+  "forever": 2
+ },
+ "ARM": {
+  "forever": 6
+ },
+ "Samsung": {
+  "forever": 2
+ },
+ "Loongson": {
+  "forever": 1
+ },
+ "Island": {
+  "forever": 1
+ }
+}

@@ -1,0 +1,36 @@
+[
+ {
+  "date": "2026-06-09T16:38:35Z",
+  "kind": "author",
+  "peers": [
+   "chrdavis",
+   "thiabaud"
+  ],
+  "additions": 5,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-06-11T20:26:59Z",
+  "kind": "author",
+  "peers": [
+   "chrdavis",
+   "mfacey",
+   "romanarora"
+  ],
+  "additions": 25,
+  "deletions": 25,
+  "files": 5
+ },
+ {
+  "date": "2026-06-11T19:03:17Z",
+  "kind": "author",
+  "peers": [
+   "chrdavis",
+   "ricea"
+  ],
+  "additions": 56,
+  "deletions": 28,
+  "files": 2
+ }
+]

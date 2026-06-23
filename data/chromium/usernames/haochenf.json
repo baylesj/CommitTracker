@@ -1,0 +1,38 @@
+[
+ {
+  "date": "2026-06-03T23:10:00Z",
+  "kind": "author",
+  "peers": [
+   "ferny",
+   "vinnypersky"
+  ],
+  "additions": 32,
+  "deletions": 0,
+  "files": 6
+ },
+ {
+  "date": "2026-06-09T21:57:05Z",
+  "kind": "author",
+  "peers": [
+   "ferny",
+   "smcgruer",
+   "vinnypersky"
+  ],
+  "additions": 82,
+  "deletions": 0,
+  "files": 5
+ },
+ {
+  "date": "2026-06-22T22:04:25Z",
+  "kind": "author",
+  "peers": [
+   "jihadghanna",
+   "mamir",
+   "sugoi",
+   "vinnypersky"
+  ],
+  "additions": 79,
+  "deletions": 3,
+  "files": 15
+ }
+]

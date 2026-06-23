@@ -1,0 +1,11 @@
+[
+  "allow_unsafe_buffers",
+  "dawn_unsafe_buffers",
+  "dawn_unsafe_todo",
+  "file",
+  "line",
+  "lines_unsafe_buffer_usage",
+  "raw_ptr",
+  "raw_ref",
+  "todo"
+]

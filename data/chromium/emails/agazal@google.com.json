@@ -1,0 +1,4755 @@
+[
+ {
+  "date": "2025-04-17T22:03:46Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "jtanaristy@google.com"
+  ],
+  "additions": 34,
+  "deletions": 0,
+  "files": 8
+ },
+ {
+  "date": "2025-04-29T23:36:21Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 8,
+  "deletions": 3,
+  "files": 2
+ },
+ {
+  "date": "2025-04-29T22:25:56Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 16,
+  "deletions": 1,
+  "files": 2
+ },
+ {
+  "date": "2025-04-25T21:45:41Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 15,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2025-04-25T16:27:38Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "shaktisahu@chromium.org"
+  ],
+  "additions": 10,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2025-04-25T16:25:20Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "wylieb@google.com"
+  ],
+  "additions": 2,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-04-25T16:24:47Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "wylieb@google.com"
+  ],
+  "additions": 9,
+  "deletions": 6,
+  "files": 1
+ },
+ {
+  "date": "2025-05-13T21:13:43Z",
+  "kind": "author",
+  "peers": [
+   "peilinwang@google.com",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 115,
+  "deletions": 10,
+  "files": 4
+ },
+ {
+  "date": "2025-05-06T18:39:32Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "peilinwang@google.com"
+  ],
+  "additions": 36,
+  "deletions": 0,
+  "files": 8
+ },
+ {
+  "date": "2025-05-01T23:11:27Z",
+  "kind": "author",
+  "peers": [
+   "aishwaryarj@google.com",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2025-05-01T00:33:55Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2025-04-30T21:40:07Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "qinmin@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2025-05-20T17:00:45Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "peilinwang@google.com"
+  ],
+  "additions": 145,
+  "deletions": 14,
+  "files": 3
+ },
+ {
+  "date": "2025-05-23T20:33:11Z",
+  "kind": "author",
+  "peers": [
+   "peilinwang@google.com",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 60,
+  "deletions": 11,
+  "files": 8
+ },
+ {
+  "date": "2025-05-23T16:35:06Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "peilinwang@google.com"
+  ],
+  "additions": 31,
+  "deletions": 18,
+  "files": 2
+ },
+ {
+  "date": "2025-05-21T21:14:38Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "peilinwang@google.com"
+  ],
+  "additions": 10,
+  "deletions": 12,
+  "files": 4
+ },
+ {
+  "date": "2025-05-30T17:15:54Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "peilinwang@google.com"
+  ],
+  "additions": 57,
+  "deletions": 4,
+  "files": 7
+ },
+ {
+  "date": "2025-05-29T17:46:56Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "peilinwang@google.com"
+  ],
+  "additions": 26,
+  "deletions": 8,
+  "files": 7
+ },
+ {
+  "date": "2025-05-29T03:34:51Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "twellington@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2025-06-10T18:06:28Z",
+  "kind": "author",
+  "peers": [
+   "peilinwang@google.com",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 24,
+  "deletions": 4,
+  "files": 3
+ },
+ {
+  "date": "2025-06-10T18:03:05Z",
+  "kind": "author",
+  "peers": [
+   "peilinwang@google.com",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 19,
+  "deletions": 1,
+  "files": 2
+ },
+ {
+  "date": "2025-06-09T17:49:43Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "peilinwang@google.com"
+  ],
+  "additions": 68,
+  "deletions": 23,
+  "files": 2
+ },
+ {
+  "date": "2025-06-13T15:57:02Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "peilinwang@google.com"
+  ],
+  "additions": 83,
+  "deletions": 27,
+  "files": 7
+ },
+ {
+  "date": "2025-06-12T04:07:09Z",
+  "kind": "author",
+  "peers": [
+   "shaktisahu@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 60,
+  "deletions": 18,
+  "files": 14
+ },
+ {
+  "date": "2025-06-17T18:33:45Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 15,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-06-17T17:35:21Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "wylieb@google.com"
+  ],
+  "additions": 18,
+  "deletions": 48,
+  "files": 1
+ },
+ {
+  "date": "2025-06-23T21:24:22Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "twellington@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 17,
+  "files": 3
+ },
+ {
+  "date": "2025-06-23T20:05:02Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "peilinwang@google.com"
+  ],
+  "additions": 5,
+  "deletions": 9,
+  "files": 2
+ },
+ {
+  "date": "2025-06-20T17:15:44Z",
+  "kind": "author",
+  "peers": [
+   "mschillaci@google.com",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 19,
+  "deletions": 1,
+  "files": 2
+ },
+ {
+  "date": "2025-06-18T17:17:44Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "peilinwang@google.com"
+  ],
+  "additions": 7,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2025-06-27T15:36:37Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 19,
+  "deletions": 8,
+  "files": 1
+ },
+ {
+  "date": "2025-06-27T03:10:12Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 4,
+  "files": 3
+ },
+ {
+  "date": "2025-06-25T22:51:09Z",
+  "kind": "review",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 29,
+  "deletions": 12,
+  "files": 3
+ },
+ {
+  "date": "2025-07-08T19:19:29Z",
+  "kind": "author",
+  "peers": [
+   "jinsukkim@chromium.org",
+   "jhimawan@google.com",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 225,
+  "deletions": 57,
+  "files": 14
+ },
+ {
+  "date": "2025-07-08T18:46:36Z",
+  "kind": "review",
+  "peers": [
+   "zheliooo@google.com"
+  ],
+  "additions": 2,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2025-07-11T16:13:45Z",
+  "kind": "author",
+  "peers": [
+   "jhimawan@google.com",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 6,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2025-07-11T15:56:47Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "jhimawan@google.com"
+  ],
+  "additions": 139,
+  "deletions": 1,
+  "files": 10
+ },
+ {
+  "date": "2025-07-10T21:25:57Z",
+  "kind": "author",
+  "peers": [
+   "lazzzis@google.com"
+  ],
+  "additions": 11,
+  "deletions": 8,
+  "files": 2
+ },
+ {
+  "date": "2025-07-29T17:19:07Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 28,
+  "deletions": 1,
+  "files": 8
+ },
+ {
+  "date": "2025-07-28T21:48:36Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 7,
+  "deletions": 73,
+  "files": 7
+ },
+ {
+  "date": "2025-08-12T23:52:15Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 3,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2025-08-12T20:06:59Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "jinsukkim@chromium.org",
+   "twellington@chromium.org"
+  ],
+  "additions": 506,
+  "deletions": 2,
+  "files": 12
+ },
+ {
+  "date": "2025-08-19T23:18:22Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 56,
+  "deletions": 0,
+  "files": 6
+ },
+ {
+  "date": "2025-08-19T03:56:34Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 67,
+  "deletions": 9,
+  "files": 8
+ },
+ {
+  "date": "2025-08-18T20:30:09Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 72,
+  "deletions": 7,
+  "files": 4
+ },
+ {
+  "date": "2025-08-18T20:00:31Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "twellington@chromium.org"
+  ],
+  "additions": 8,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2025-08-18T18:42:12Z",
+  "kind": "review",
+  "peers": [
+   "zheliooo@google.com"
+  ],
+  "additions": 2,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-08-18T18:31:24Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 19,
+  "deletions": 12,
+  "files": 3
+ },
+ {
+  "date": "2025-08-15T22:16:51Z",
+  "kind": "author",
+  "peers": [
+   "jtanaristy@google.com",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 27,
+  "deletions": 2,
+  "files": 5
+ },
+ {
+  "date": "2025-08-15T20:58:25Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 23,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2025-08-14T02:04:13Z",
+  "kind": "author",
+  "peers": [
+   "estaab@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 68,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-08-13T21:57:48Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 37,
+  "deletions": 4,
+  "files": 2
+ },
+ {
+  "date": "2025-08-13T21:30:33Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "twellington@chromium.org"
+  ],
+  "additions": 11,
+  "deletions": 11,
+  "files": 5
+ },
+ {
+  "date": "2025-08-13T21:04:35Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-08-22T22:37:45Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 236,
+  "deletions": 105,
+  "files": 11
+ },
+ {
+  "date": "2025-08-22T17:09:02Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 194,
+  "deletions": 59,
+  "files": 6
+ },
+ {
+  "date": "2025-08-21T21:22:21Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 30,
+  "deletions": 1,
+  "files": 3
+ },
+ {
+  "date": "2025-08-21T21:04:02Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 266,
+  "deletions": 89,
+  "files": 10
+ },
+ {
+  "date": "2025-08-21T00:54:07Z",
+  "kind": "review",
+  "peers": [
+   "jtanaristy@google.com"
+  ],
+  "additions": 1,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-08-20T23:36:25Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 21,
+  "deletions": 4,
+  "files": 3
+ },
+ {
+  "date": "2025-08-20T20:56:14Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 35,
+  "deletions": 17,
+  "files": 5
+ },
+ {
+  "date": "2025-08-20T07:49:43Z",
+  "kind": "review",
+  "peers": [
+   "fsenra@google.com"
+  ],
+  "additions": 0,
+  "deletions": 5,
+  "files": 1
+ },
+ {
+  "date": "2025-09-09T21:27:58Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 3,
+  "deletions": 51,
+  "files": 4
+ },
+ {
+  "date": "2025-09-08T18:11:54Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 213,
+  "deletions": 336,
+  "files": 2
+ },
+ {
+  "date": "2025-09-05T20:14:16Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 157,
+  "deletions": 1,
+  "files": 6
+ },
+ {
+  "date": "2025-09-04T01:10:42Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 67,
+  "deletions": 20,
+  "files": 9
+ },
+ {
+  "date": "2025-09-16T21:32:55Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 91,
+  "deletions": 84,
+  "files": 14
+ },
+ {
+  "date": "2025-09-12T20:36:17Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 116,
+  "deletions": 18,
+  "files": 4
+ },
+ {
+  "date": "2025-09-12T01:40:37Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 552,
+  "deletions": 460,
+  "files": 13
+ },
+ {
+  "date": "2025-09-11T17:32:12Z",
+  "kind": "author",
+  "peers": [
+   "jinsukkim@chromium.org",
+   "twellington@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 160,
+  "deletions": 117,
+  "files": 9
+ },
+ {
+  "date": "2025-09-10T23:36:44Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 13,
+  "deletions": 100,
+  "files": 11
+ },
+ {
+  "date": "2025-09-23T20:45:46Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 103,
+  "deletions": 71,
+  "files": 11
+ },
+ {
+  "date": "2025-09-22T22:22:19Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 55,
+  "deletions": 26,
+  "files": 11
+ },
+ {
+  "date": "2025-09-22T21:37:14Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 316,
+  "deletions": 84,
+  "files": 8
+ },
+ {
+  "date": "2025-09-19T23:01:43Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 290,
+  "deletions": 67,
+  "files": 17
+ },
+ {
+  "date": "2025-09-18T22:22:23Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 411,
+  "deletions": 125,
+  "files": 19
+ },
+ {
+  "date": "2025-09-18T02:51:01Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 8,
+  "deletions": 3,
+  "files": 4
+ },
+ {
+  "date": "2025-09-18T00:31:45Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 182,
+  "deletions": 143,
+  "files": 9
+ },
+ {
+  "date": "2025-09-30T21:10:19Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 17,
+  "deletions": 4,
+  "files": 2
+ },
+ {
+  "date": "2025-09-30T20:02:27Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 175,
+  "deletions": 176,
+  "files": 26
+ },
+ {
+  "date": "2025-09-29T17:33:36Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 18,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2025-09-26T19:11:53Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org"
+  ],
+  "additions": 27,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2025-09-26T16:21:51Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2025-09-26T16:03:52Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org"
+  ],
+  "additions": 36,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2025-09-25T21:08:47Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org"
+  ],
+  "additions": 52,
+  "deletions": 16,
+  "files": 3
+ },
+ {
+  "date": "2025-09-24T22:29:57Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 4,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2025-09-24T16:48:25Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 4,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2025-10-03T19:00:04Z",
+  "kind": "author",
+  "peers": [
+   "hidehiko@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 115,
+  "deletions": 13,
+  "files": 2
+ },
+ {
+  "date": "2025-10-02T19:36:43Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "battre@chromium.org"
+  ],
+  "additions": 225,
+  "deletions": 45,
+  "files": 5
+ },
+ {
+  "date": "2025-10-01T18:40:28Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 18,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2025-10-01T18:17:51Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2025-10-23T06:31:07Z",
+  "kind": "review",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2025-10-16T17:09:02Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 30,
+  "deletions": 25,
+  "files": 2
+ },
+ {
+  "date": "2025-10-24T18:22:49Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 33,
+  "deletions": 59,
+  "files": 4
+ },
+ {
+  "date": "2025-10-24T18:22:37Z",
+  "kind": "author",
+  "peers": [
+   "jinsukkim@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-10-24T08:45:24Z",
+  "kind": "author",
+  "peers": [
+   "tchudakov@google.com",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 307,
+  "deletions": 133,
+  "files": 4
+ },
+ {
+  "date": "2025-10-27T22:09:28Z",
+  "kind": "author",
+  "peers": [
+   "jinsukkim@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 35,
+  "deletions": 19,
+  "files": 3
+ },
+ {
+  "date": "2025-10-27T20:42:58Z",
+  "kind": "review",
+  "peers": [
+   "hidehiko@chromium.org"
+  ],
+  "additions": 6,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-10-27T18:01:16Z",
+  "kind": "author",
+  "peers": [
+   "jinsukkim@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-10-28T20:38:37Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 6,
+  "deletions": 3,
+  "files": 2
+ },
+ {
+  "date": "2025-10-28T17:05:44Z",
+  "kind": "author",
+  "peers": [
+   "tchudakov@google.com",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 48,
+  "deletions": 13,
+  "files": 4
+ },
+ {
+  "date": "2025-10-28T13:40:05Z",
+  "kind": "review",
+  "peers": [
+   "hidehiko@chromium.org"
+  ],
+  "additions": 7,
+  "deletions": 7,
+  "files": 2
+ },
+ {
+  "date": "2025-10-28T10:33:44Z",
+  "kind": "review",
+  "peers": [
+   "hidehiko@chromium.org"
+  ],
+  "additions": 17,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-10-29T00:19:40Z",
+  "kind": "review",
+  "peers": [
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 321,
+  "deletions": 18,
+  "files": 5
+ },
+ {
+  "date": "2025-10-30T22:24:19Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 15,
+  "deletions": 3,
+  "files": 1
+ },
+ {
+  "date": "2025-10-30T15:10:26Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 36,
+  "deletions": 12,
+  "files": 3
+ },
+ {
+  "date": "2025-10-30T07:17:02Z",
+  "kind": "review",
+  "peers": [
+   "hidehiko@chromium.org"
+  ],
+  "additions": 132,
+  "deletions": 3,
+  "files": 2
+ },
+ {
+  "date": "2025-11-03T23:25:26Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "twellington@chromium.org"
+  ],
+  "additions": 10,
+  "deletions": 10,
+  "files": 5
+ },
+ {
+  "date": "2025-11-03T23:20:54Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2025-11-03T19:24:47Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "hidehiko@chromium.org"
+  ],
+  "additions": 33,
+  "deletions": 21,
+  "files": 2
+ },
+ {
+  "date": "2025-11-04T23:53:08Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 33,
+  "deletions": 21,
+  "files": 2
+ },
+ {
+  "date": "2025-11-04T02:15:05Z",
+  "kind": "review",
+  "peers": [
+   "hidehiko@chromium.org"
+  ],
+  "additions": 164,
+  "deletions": 65,
+  "files": 5
+ },
+ {
+  "date": "2025-11-05T10:41:17Z",
+  "kind": "review",
+  "peers": [
+   "hidehiko@chromium.org"
+  ],
+  "additions": 11,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2025-11-07T00:09:55Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "twellington@chromium.org"
+  ],
+  "additions": 22,
+  "deletions": 2,
+  "files": 3
+ },
+ {
+  "date": "2025-11-06T21:20:38Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 34,
+  "deletions": 21,
+  "files": 2
+ },
+ {
+  "date": "2025-11-06T18:21:14Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 66,
+  "deletions": 45,
+  "files": 4
+ },
+ {
+  "date": "2025-11-06T16:05:42Z",
+  "kind": "author",
+  "peers": [
+   "tchudakov@google.com"
+  ],
+  "additions": 309,
+  "deletions": 133,
+  "files": 4
+ },
+ {
+  "date": "2025-11-06T04:02:50Z",
+  "kind": "review",
+  "peers": [
+   "hidehiko@chromium.org"
+  ],
+  "additions": 15,
+  "deletions": 3,
+  "files": 1
+ },
+ {
+  "date": "2025-11-11T00:02:58Z",
+  "kind": "review",
+  "peers": [
+   "hidehiko@chromium.org"
+  ],
+  "additions": 117,
+  "deletions": 73,
+  "files": 9
+ },
+ {
+  "date": "2025-11-10T22:32:06Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-11-10T18:53:42Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 95,
+  "deletions": 9,
+  "files": 7
+ },
+ {
+  "date": "2025-11-10T02:46:56Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 34,
+  "deletions": 22,
+  "files": 1
+ },
+ {
+  "date": "2025-11-11T17:14:28Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 9,
+  "deletions": 13,
+  "files": 1
+ },
+ {
+  "date": "2025-11-11T16:35:37Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 42,
+  "deletions": 14,
+  "files": 4
+ },
+ {
+  "date": "2025-11-12T18:05:36Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 26,
+  "deletions": 22,
+  "files": 1
+ },
+ {
+  "date": "2025-11-12T09:08:25Z",
+  "kind": "review",
+  "peers": [
+   "hidehiko@chromium.org"
+  ],
+  "additions": 5,
+  "deletions": 15,
+  "files": 4
+ },
+ {
+  "date": "2025-11-13T21:01:13Z",
+  "kind": "review",
+  "peers": [
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 119,
+  "deletions": 38,
+  "files": 5
+ },
+ {
+  "date": "2025-11-13T19:50:01Z",
+  "kind": "review",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 3,
+  "deletions": 17,
+  "files": 1
+ },
+ {
+  "date": "2025-11-13T00:27:28Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 66,
+  "deletions": 23,
+  "files": 3
+ },
+ {
+  "date": "2025-11-15T01:36:00Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 13,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-11-14T20:00:50Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 120,
+  "deletions": 4,
+  "files": 4
+ },
+ {
+  "date": "2025-11-18T17:56:44Z",
+  "kind": "review",
+  "peers": [
+   "hidehiko@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2025-11-18T17:55:20Z",
+  "kind": "review",
+  "peers": [
+   "hidehiko@chromium.org"
+  ],
+  "additions": 6,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-11-19T18:23:21Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 19,
+  "deletions": 3,
+  "files": 3
+ },
+ {
+  "date": "2025-11-20T01:25:18Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org"
+  ],
+  "additions": 60,
+  "deletions": 23,
+  "files": 18
+ },
+ {
+  "date": "2025-11-20T11:36:18Z",
+  "kind": "review",
+  "peers": [
+   "beainsa@google.com"
+  ],
+  "additions": 0,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2025-11-24T21:14:10Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 9,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2025-11-25T23:55:49Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 4,
+  "files": 1
+ },
+ {
+  "date": "2025-11-25T22:37:16Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 19,
+  "files": 3
+ },
+ {
+  "date": "2025-11-26T17:17:48Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 6,
+  "deletions": 122,
+  "files": 6
+ },
+ {
+  "date": "2025-11-26T06:20:32Z",
+  "kind": "review",
+  "peers": [
+   "hidehiko@chromium.org"
+  ],
+  "additions": 17,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-11-26T01:18:20Z",
+  "kind": "review",
+  "peers": [
+   "hidehiko@chromium.org"
+  ],
+  "additions": 64,
+  "deletions": 6,
+  "files": 23
+ },
+ {
+  "date": "2025-12-03T18:48:39Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-12-04T21:57:46Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 3,
+  "deletions": 6,
+  "files": 3
+ },
+ {
+  "date": "2025-12-04T16:29:39Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "twellington@chromium.org"
+  ],
+  "additions": 16,
+  "deletions": 8,
+  "files": 7
+ },
+ {
+  "date": "2025-12-06T01:09:11Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 11,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2025-12-05T20:37:13Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 33,
+  "deletions": 9,
+  "files": 7
+ },
+ {
+  "date": "2025-12-05T17:43:18Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 17,
+  "deletions": 18,
+  "files": 4
+ },
+ {
+  "date": "2025-12-09T06:06:23Z",
+  "kind": "review",
+  "peers": [
+   "hidehiko@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2025-12-10T01:24:46Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org"
+  ],
+  "additions": 171,
+  "deletions": 251,
+  "files": 8
+ },
+ {
+  "date": "2025-12-10T00:39:29Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 10,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-12-11T23:10:22Z",
+  "kind": "review",
+  "peers": [
+   "hidehiko@chromium.org"
+  ],
+  "additions": 11,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2025-12-11T21:30:41Z",
+  "kind": "author",
+  "peers": [
+   "jinsukkim@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 53,
+  "deletions": 8,
+  "files": 1
+ },
+ {
+  "date": "2025-12-11T20:58:59Z",
+  "kind": "author",
+  "peers": [
+   "hidehiko@chromium.org",
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 141,
+  "deletions": 133,
+  "files": 7
+ },
+ {
+  "date": "2025-12-17T15:28:19Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org"
+  ],
+  "additions": 19,
+  "deletions": 0,
+  "files": 7
+ },
+ {
+  "date": "2025-12-18T22:57:07Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-12-18T22:55:55Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2025-12-18T17:09:23Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "salg@google.com"
+  ],
+  "additions": 1,
+  "deletions": 3,
+  "files": 1
+ },
+ {
+  "date": "2025-12-19T22:49:29Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org"
+  ],
+  "additions": 140,
+  "deletions": 10,
+  "files": 20
+ },
+ {
+  "date": "2025-12-19T19:43:02Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org",
+   "twellington@chromium.org"
+  ],
+  "additions": 433,
+  "deletions": 15,
+  "files": 22
+ },
+ {
+  "date": "2026-01-05T20:47:49Z",
+  "kind": "review",
+  "peers": [
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 12,
+  "deletions": 23,
+  "files": 2
+ },
+ {
+  "date": "2026-01-07T21:46:25Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org",
+   "hanxi@chromium.org"
+  ],
+  "additions": 336,
+  "deletions": 84,
+  "files": 14
+ },
+ {
+  "date": "2026-01-08T18:31:32Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org"
+  ],
+  "additions": 125,
+  "deletions": 15,
+  "files": 7
+ },
+ {
+  "date": "2026-01-09T17:48:29Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org"
+  ],
+  "additions": 52,
+  "deletions": 16,
+  "files": 3
+ },
+ {
+  "date": "2026-01-13T23:06:28Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org",
+   "jtanaristy@google.com"
+  ],
+  "additions": 1046,
+  "deletions": 10,
+  "files": 21
+ },
+ {
+  "date": "2026-01-14T01:08:02Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 10,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-01-15T00:57:30Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org"
+  ],
+  "additions": 236,
+  "deletions": 17,
+  "files": 8
+ },
+ {
+  "date": "2026-01-15T00:26:15Z",
+  "kind": "review",
+  "peers": [
+   "tluk@chromium.org"
+  ],
+  "additions": 14,
+  "deletions": 14,
+  "files": 2
+ },
+ {
+  "date": "2026-01-15T00:09:16Z",
+  "kind": "review",
+  "peers": [
+   "wenyufu@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-01-16T20:08:07Z",
+  "kind": "review",
+  "peers": [
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 209,
+  "deletions": 32,
+  "files": 6
+ },
+ {
+  "date": "2026-01-19T19:55:27Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org"
+  ],
+  "additions": 284,
+  "deletions": 102,
+  "files": 9
+ },
+ {
+  "date": "2026-01-20T00:11:10Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org"
+  ],
+  "additions": 58,
+  "deletions": 33,
+  "files": 7
+ },
+ {
+  "date": "2026-01-22T17:31:05Z",
+  "kind": "review",
+  "peers": [
+   "adelm@google.com"
+  ],
+  "additions": 0,
+  "deletions": 98,
+  "files": 1
+ },
+ {
+  "date": "2026-01-22T03:08:03Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "xinyiji@chromium.org",
+   "hanxi@chromium.org"
+  ],
+  "additions": 565,
+  "deletions": 14,
+  "files": 20
+ },
+ {
+  "date": "2026-01-23T13:05:14Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org"
+  ],
+  "additions": 23,
+  "deletions": 23,
+  "files": 5
+ },
+ {
+  "date": "2026-01-23T05:10:46Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org"
+  ],
+  "additions": 674,
+  "deletions": 20,
+  "files": 33
+ },
+ {
+  "date": "2026-02-06T19:09:28Z",
+  "kind": "author",
+  "peers": [
+   "jtanaristy@google.com",
+   "hanxi@chromium.org"
+  ],
+  "additions": 3,
+  "deletions": 5,
+  "files": 2
+ },
+ {
+  "date": "2026-02-06T12:43:49Z",
+  "kind": "author",
+  "peers": [
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 3,
+  "deletions": 4,
+  "files": 1
+ },
+ {
+  "date": "2026-02-05T23:40:03Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org"
+  ],
+  "additions": 490,
+  "deletions": 8,
+  "files": 17
+ },
+ {
+  "date": "2026-02-05T21:00:36Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org",
+   "twellington@chromium.org"
+  ],
+  "additions": 33,
+  "deletions": 1,
+  "files": 3
+ },
+ {
+  "date": "2026-02-04T18:45:50Z",
+  "kind": "review",
+  "peers": [
+   "jtanaristy@google.com"
+  ],
+  "additions": 32,
+  "deletions": 0,
+  "files": 5
+ },
+ {
+  "date": "2026-02-03T17:45:17Z",
+  "kind": "author",
+  "peers": [
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 54,
+  "deletions": 3,
+  "files": 4
+ },
+ {
+  "date": "2026-02-02T23:50:09Z",
+  "kind": "review",
+  "peers": [
+   "jtanaristy@google.com"
+  ],
+  "additions": 116,
+  "deletions": 0,
+  "files": 5
+ },
+ {
+  "date": "2026-01-30T21:27:02Z",
+  "kind": "review",
+  "peers": [
+   "jtanaristy@google.com"
+  ],
+  "additions": 93,
+  "deletions": 0,
+  "files": 6
+ },
+ {
+  "date": "2026-01-30T00:41:51Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "hanxi@chromium.org"
+  ],
+  "additions": 302,
+  "deletions": 175,
+  "files": 17
+ },
+ {
+  "date": "2026-02-10T00:08:44Z",
+  "kind": "review",
+  "peers": [
+   "jtanaristy@google.com"
+  ],
+  "additions": 215,
+  "deletions": 15,
+  "files": 8
+ },
+ {
+  "date": "2026-02-10T19:53:07Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org",
+   "agonch@google.com",
+   "hanxi@chromium.org"
+  ],
+  "additions": 198,
+  "deletions": 7,
+  "files": 10
+ },
+ {
+  "date": "2026-02-11T16:59:41Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org"
+  ],
+  "additions": 567,
+  "deletions": 241,
+  "files": 20
+ },
+ {
+  "date": "2026-02-12T22:21:57Z",
+  "kind": "author",
+  "peers": [
+   "jtanaristy@google.com",
+   "xinyiji@chromium.org",
+   "hanxi@chromium.org"
+  ],
+  "additions": 482,
+  "deletions": 101,
+  "files": 20
+ },
+ {
+  "date": "2026-02-24T23:28:07Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org",
+   "xinyiji@chromium.org"
+  ],
+  "additions": 558,
+  "deletions": 181,
+  "files": 22
+ },
+ {
+  "date": "2026-02-23T21:20:11Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org",
+   "twellington@chromium.org"
+  ],
+  "additions": 111,
+  "deletions": 14,
+  "files": 6
+ },
+ {
+  "date": "2026-02-23T19:12:27Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 22,
+  "deletions": 31,
+  "files": 5
+ },
+ {
+  "date": "2026-02-21T00:49:00Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org"
+  ],
+  "additions": 33,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-02-20T21:41:49Z",
+  "kind": "review",
+  "peers": [
+   "jtanaristy@google.com"
+  ],
+  "additions": 186,
+  "deletions": 82,
+  "files": 10
+ },
+ {
+  "date": "2026-02-20T17:59:09Z",
+  "kind": "review",
+  "peers": [
+   "jtanaristy@google.com"
+  ],
+  "additions": 307,
+  "deletions": 34,
+  "files": 10
+ },
+ {
+  "date": "2026-02-19T22:34:35Z",
+  "kind": "author",
+  "peers": [
+   "mlbipin@google.com",
+   "xinyiji@chromium.org"
+  ],
+  "additions": 278,
+  "deletions": 11,
+  "files": 10
+ },
+ {
+  "date": "2026-02-18T21:03:06Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org",
+   "hanxi@chromium.org",
+   "twellington@chromium.org"
+  ],
+  "additions": 333,
+  "deletions": 6,
+  "files": 23
+ },
+ {
+  "date": "2026-02-18T18:53:41Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 89,
+  "deletions": 16,
+  "files": 7
+ },
+ {
+  "date": "2026-02-18T00:53:41Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 34,
+  "deletions": 21,
+  "files": 2
+ },
+ {
+  "date": "2026-02-17T22:01:40Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 268,
+  "deletions": 32,
+  "files": 14
+ },
+ {
+  "date": "2026-02-17T13:49:43Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org"
+  ],
+  "additions": 77,
+  "deletions": 10,
+  "files": 8
+ },
+ {
+  "date": "2026-02-13T23:09:56Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 198,
+  "deletions": 5,
+  "files": 9
+ },
+ {
+  "date": "2026-02-13T22:09:04Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org",
+   "jtanaristy@google.com"
+  ],
+  "additions": 95,
+  "deletions": 4,
+  "files": 2
+ },
+ {
+  "date": "2026-02-26T22:46:27Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org"
+  ],
+  "additions": 149,
+  "deletions": 14,
+  "files": 6
+ },
+ {
+  "date": "2026-02-26T20:19:09Z",
+  "kind": "review",
+  "peers": [
+   "jtanaristy@google.com"
+  ],
+  "additions": 61,
+  "deletions": 4,
+  "files": 5
+ },
+ {
+  "date": "2026-02-26T16:21:11Z",
+  "kind": "author",
+  "peers": [
+   "eleanorlee@google.com",
+   "twellington@chromium.org"
+  ],
+  "additions": 217,
+  "deletions": 54,
+  "files": 10
+ },
+ {
+  "date": "2026-02-26T04:56:57Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 66,
+  "deletions": 4,
+  "files": 2
+ },
+ {
+  "date": "2026-02-27T19:50:37Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org",
+   "xinyiji@chromium.org"
+  ],
+  "additions": 69,
+  "deletions": 1,
+  "files": 4
+ },
+ {
+  "date": "2026-02-27T19:10:55Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 198,
+  "deletions": 171,
+  "files": 12
+ },
+ {
+  "date": "2026-02-27T16:18:10Z",
+  "kind": "author",
+  "peers": [
+   "mlbipin@google.com",
+   "xinyiji@chromium.org"
+  ],
+  "additions": 14,
+  "deletions": 6,
+  "files": 2
+ },
+ {
+  "date": "2026-03-02T21:22:43Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 26,
+  "deletions": 5,
+  "files": 3
+ },
+ {
+  "date": "2026-03-04T14:58:07Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org"
+  ],
+  "additions": 68,
+  "deletions": 12,
+  "files": 4
+ },
+ {
+  "date": "2026-03-04T02:15:24Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "xinyiji@chromium.org"
+  ],
+  "additions": 41,
+  "deletions": 3,
+  "files": 5
+ },
+ {
+  "date": "2026-03-04T01:07:23Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 19,
+  "deletions": 47,
+  "files": 3
+ },
+ {
+  "date": "2026-03-05T15:57:37Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 120,
+  "deletions": 9,
+  "files": 3
+ },
+ {
+  "date": "2026-03-05T01:28:51Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "xinyiji@chromium.org"
+  ],
+  "additions": 17,
+  "deletions": 4,
+  "files": 3
+ },
+ {
+  "date": "2026-03-06T18:06:33Z",
+  "kind": "review",
+  "peers": [
+   "jthiesen@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 348,
+  "files": 4
+ },
+ {
+  "date": "2026-03-06T16:00:30Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 5,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-03-10T22:47:58Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-03-10T22:18:23Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 5,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2026-03-10T17:36:35Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 38,
+  "deletions": 2,
+  "files": 7
+ },
+ {
+  "date": "2026-03-12T02:37:22Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 105,
+  "deletions": 7,
+  "files": 2
+ },
+ {
+  "date": "2026-03-11T15:47:25Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-03-11T15:42:08Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 4,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2026-03-11T15:39:33Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 3,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-03-14T02:33:03Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-03-13T22:21:23Z",
+  "kind": "author",
+  "peers": [
+   "lazzzis@google.com",
+   "xinyiji@chromium.org"
+  ],
+  "additions": 95,
+  "deletions": 7,
+  "files": 4
+ },
+ {
+  "date": "2026-03-13T19:48:03Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2026-03-13T14:38:37Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 3,
+  "deletions": 4,
+  "files": 1
+ },
+ {
+  "date": "2026-03-13T13:08:37Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org"
+  ],
+  "additions": 5,
+  "deletions": 108,
+  "files": 6
+ },
+ {
+  "date": "2026-03-12T21:46:54Z",
+  "kind": "review",
+  "peers": [
+   "mschillaci@google.com"
+  ],
+  "additions": 26,
+  "deletions": 12,
+  "files": 5
+ },
+ {
+  "date": "2026-03-12T19:14:38Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org",
+   "xinyiji@chromium.org"
+  ],
+  "additions": 14,
+  "deletions": 0,
+  "files": 4
+ },
+ {
+  "date": "2026-03-12T18:38:20Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 41,
+  "deletions": 13,
+  "files": 2
+ },
+ {
+  "date": "2026-03-17T16:12:55Z",
+  "kind": "review",
+  "peers": [
+   "mschillaci@google.com"
+  ],
+  "additions": 102,
+  "deletions": 124,
+  "files": 13
+ },
+ {
+  "date": "2026-03-18T19:20:29Z",
+  "kind": "review",
+  "peers": [
+   "xinyiji@google.com"
+  ],
+  "additions": 1,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2026-03-18T01:21:19Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 14,
+  "deletions": 1,
+  "files": 2
+ },
+ {
+  "date": "2026-03-18T00:47:27Z",
+  "kind": "review",
+  "peers": [
+   "jtanaristy@google.com"
+  ],
+  "additions": 32,
+  "deletions": 0,
+  "files": 7
+ },
+ {
+  "date": "2026-03-19T18:32:37Z",
+  "kind": "author",
+  "peers": [
+   "jhimawan@google.com"
+  ],
+  "additions": 27,
+  "deletions": 0,
+  "files": 7
+ },
+ {
+  "date": "2026-03-20T22:16:46Z",
+  "kind": "author",
+  "peers": [
+   "rushans@google.com",
+   "jhimawan@google.com",
+   "erikchen@chromium.org"
+  ],
+  "additions": 12,
+  "deletions": 0,
+  "files": 4
+ },
+ {
+  "date": "2026-03-20T20:39:04Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org",
+   "xinyiji@chromium.org"
+  ],
+  "additions": 21,
+  "deletions": 28,
+  "files": 5
+ },
+ {
+  "date": "2026-03-19T21:08:34Z",
+  "kind": "review",
+  "peers": [
+   "adelm@google.com"
+  ],
+  "additions": 5,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-03-23T22:09:57Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 11,
+  "deletions": 10,
+  "files": 3
+ },
+ {
+  "date": "2026-03-24T15:44:34Z",
+  "kind": "author",
+  "peers": [
+   "jhimawan@google.com",
+   "wnwen@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-03-25T21:07:36Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org",
+   "jhimawan@google.com",
+   "nyquist@chromium.org"
+  ],
+  "additions": 263,
+  "deletions": 0,
+  "files": 6
+ },
+ {
+  "date": "2026-03-26T21:49:02Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 17,
+  "files": 3
+ },
+ {
+  "date": "2026-03-26T11:59:22Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org"
+  ],
+  "additions": 5,
+  "deletions": 8,
+  "files": 2
+ },
+ {
+  "date": "2026-03-27T21:24:02Z",
+  "kind": "author",
+  "peers": [
+   "jhimawan@google.com"
+  ],
+  "additions": 217,
+  "deletions": 12,
+  "files": 7
+ },
+ {
+  "date": "2026-03-27T17:34:07Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 4,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-03-30T20:24:35Z",
+  "kind": "author",
+  "peers": [
+   "jhimawan@google.com"
+  ],
+  "additions": 40,
+  "deletions": 3,
+  "files": 3
+ },
+ {
+  "date": "2026-03-31T17:08:12Z",
+  "kind": "author",
+  "peers": [
+   "jhimawan@google.com"
+  ],
+  "additions": 37,
+  "deletions": 1,
+  "files": 4
+ },
+ {
+  "date": "2026-03-31T16:55:14Z",
+  "kind": "review",
+  "peers": [
+   "mschillaci@google.com"
+  ],
+  "additions": 94,
+  "deletions": 2,
+  "files": 5
+ },
+ {
+  "date": "2026-03-31T15:16:42Z",
+  "kind": "author",
+  "peers": [
+   "jhimawan@google.com"
+  ],
+  "additions": 78,
+  "deletions": 3,
+  "files": 3
+ },
+ {
+  "date": "2026-03-31T00:43:29Z",
+  "kind": "author",
+  "peers": [
+   "shaktisahu@chromium.org",
+   "twellington@chromium.org",
+   "mschillaci@google.com"
+  ],
+  "additions": 32,
+  "deletions": 1,
+  "files": 10
+ },
+ {
+  "date": "2026-04-01T19:53:38Z",
+  "kind": "author",
+  "peers": [
+   "spvm@chromium.org",
+   "jhimawan@google.com",
+   "twellington@chromium.org"
+  ],
+  "additions": 68,
+  "deletions": 34,
+  "files": 5
+ },
+ {
+  "date": "2026-04-01T16:03:43Z",
+  "kind": "author",
+  "peers": [
+   "jhimawan@google.com"
+  ],
+  "additions": 19,
+  "deletions": 1,
+  "files": 2
+ },
+ {
+  "date": "2026-04-02T21:40:27Z",
+  "kind": "author",
+  "peers": [
+   "jhimawan@google.com"
+  ],
+  "additions": 29,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-04-02T15:44:22Z",
+  "kind": "author",
+  "peers": [
+   "stluong@chromium.org"
+  ],
+  "additions": 12,
+  "deletions": 10,
+  "files": 3
+ },
+ {
+  "date": "2026-04-02T03:05:16Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org",
+   "jhimawan@google.com"
+  ],
+  "additions": 156,
+  "deletions": 2,
+  "files": 6
+ },
+ {
+  "date": "2026-04-03T06:03:06Z",
+  "kind": "author",
+  "peers": [
+   "evliu@google.com",
+   "jdiggs@igalia.com"
+  ],
+  "additions": 0,
+  "deletions": 43,
+  "files": 3
+ },
+ {
+  "date": "2026-04-06T18:21:39Z",
+  "kind": "author",
+  "peers": [
+   "sophiechang@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 9,
+  "files": 2
+ },
+ {
+  "date": "2026-04-07T14:12:49Z",
+  "kind": "author",
+  "peers": [
+   "dullweber@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 11,
+  "files": 2
+ },
+ {
+  "date": "2026-04-08T21:49:08Z",
+  "kind": "author",
+  "peers": [
+   "evliu@google.com",
+   "ziegltrum@google.com"
+  ],
+  "additions": 1,
+  "deletions": 35,
+  "files": 3
+ },
+ {
+  "date": "2026-04-08T19:44:41Z",
+  "kind": "author",
+  "peers": [
+   "olivierli@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 10,
+  "files": 1
+ },
+ {
+  "date": "2026-04-08T00:47:40Z",
+  "kind": "author",
+  "peers": [
+   "jhimawan@google.com"
+  ],
+  "additions": 8,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-04-09T20:19:34Z",
+  "kind": "author",
+  "peers": [
+   "shaktisahu@chromium.org",
+   "mschillaci@google.com"
+  ],
+  "additions": 28,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2026-04-09T03:02:14Z",
+  "kind": "author",
+  "peers": [
+   "jhimawan@google.com"
+  ],
+  "additions": 9,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-04-09T01:30:09Z",
+  "kind": "review",
+  "peers": [
+   "jhimawan@google.com"
+  ],
+  "additions": 5,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-04-11T02:20:41Z",
+  "kind": "author",
+  "peers": [
+   "kelvinjiang@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 10,
+  "files": 1
+ },
+ {
+  "date": "2026-04-10T21:24:24Z",
+  "kind": "author",
+  "peers": [
+   "estaab@chromium.org"
+  ],
+  "additions": 719,
+  "deletions": 0,
+  "files": 9
+ },
+ {
+  "date": "2026-04-10T20:25:39Z",
+  "kind": "author",
+  "peers": [
+   "rkgibson@google.com"
+  ],
+  "additions": 0,
+  "deletions": 17,
+  "files": 2
+ },
+ {
+  "date": "2026-04-10T18:47:07Z",
+  "kind": "author",
+  "peers": [
+   "iclelland@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 33,
+  "files": 1
+ },
+ {
+  "date": "2026-04-10T18:20:14Z",
+  "kind": "author",
+  "peers": [
+   "liberato@chromium.org",
+   "evliu@google.com"
+  ],
+  "additions": 0,
+  "deletions": 161,
+  "files": 7
+ },
+ {
+  "date": "2026-04-10T17:53:46Z",
+  "kind": "author",
+  "peers": [
+   "wenyufu@chromium.org",
+   "mklw@google.com"
+  ],
+  "additions": 2,
+  "deletions": 28,
+  "files": 2
+ },
+ {
+  "date": "2026-04-10T17:01:13Z",
+  "kind": "author",
+  "peers": [
+   "mek@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 193,
+  "files": 2
+ },
+ {
+  "date": "2026-04-10T17:01:00Z",
+  "kind": "author",
+  "peers": [
+   "chrishtr@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 29,
+  "files": 2
+ },
+ {
+  "date": "2026-04-10T15:51:19Z",
+  "kind": "author",
+  "peers": [
+   "kenrb@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 46,
+  "files": 2
+ },
+ {
+  "date": "2026-04-10T15:45:13Z",
+  "kind": "author",
+  "peers": [
+   "igorruvinov@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 43,
+  "files": 3
+ },
+ {
+  "date": "2026-04-10T15:07:36Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 31,
+  "files": 2
+ },
+ {
+  "date": "2026-04-10T14:39:42Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 4,
+  "deletions": 69,
+  "files": 4
+ },
+ {
+  "date": "2026-04-10T12:46:06Z",
+  "kind": "author",
+  "peers": [
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 10,
+  "files": 1
+ },
+ {
+  "date": "2026-04-10T11:19:11Z",
+  "kind": "author",
+  "peers": [
+   "alexilin@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 15,
+  "files": 2
+ },
+ {
+  "date": "2026-04-10T10:52:10Z",
+  "kind": "author",
+  "peers": [
+   "dullweber@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 27,
+  "files": 2
+ },
+ {
+  "date": "2026-04-10T10:50:38Z",
+  "kind": "author",
+  "peers": [
+   "dullweber@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 24,
+  "files": 2
+ },
+ {
+  "date": "2026-04-10T10:48:05Z",
+  "kind": "author",
+  "peers": [
+   "dullweber@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 9,
+  "files": 1
+ },
+ {
+  "date": "2026-04-10T06:49:33Z",
+  "kind": "author",
+  "peers": [
+   "mlippautz@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 60,
+  "files": 1
+ },
+ {
+  "date": "2026-04-14T00:09:32Z",
+  "kind": "author",
+  "peers": [
+   "twellington@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-04-13T23:33:55Z",
+  "kind": "author",
+  "peers": [
+   "dschinazi@chromium.org"
+  ],
+  "additions": 4,
+  "deletions": 73,
+  "files": 4
+ },
+ {
+  "date": "2026-04-13T21:35:08Z",
+  "kind": "author",
+  "peers": [
+   "gavinwill@chromium.org",
+   "estalin@chromium.org"
+  ],
+  "additions": 6,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-04-13T21:07:38Z",
+  "kind": "author",
+  "peers": [
+   "mthiesse@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 22,
+  "files": 2
+ },
+ {
+  "date": "2026-04-13T19:31:19Z",
+  "kind": "author",
+  "peers": [
+   "rushans@google.com"
+  ],
+  "additions": 0,
+  "deletions": 9,
+  "files": 1
+ },
+ {
+  "date": "2026-04-13T17:51:14Z",
+  "kind": "author",
+  "peers": [
+   "bsazonov@chromium.org"
+  ],
+  "additions": 6,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-04-13T17:50:12Z",
+  "kind": "author",
+  "peers": [
+   "vasilii@chromium.org"
+  ],
+  "additions": 6,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-04-13T17:41:47Z",
+  "kind": "author",
+  "peers": [
+   "spvm@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 21,
+  "files": 1
+ },
+ {
+  "date": "2026-04-13T17:18:57Z",
+  "kind": "author",
+  "peers": [
+   "olivierrobin@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 84,
+  "files": 2
+ },
+ {
+  "date": "2026-04-13T17:02:54Z",
+  "kind": "author",
+  "peers": [
+   "ellyjones@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 45,
+  "files": 3
+ },
+ {
+  "date": "2026-04-13T15:56:02Z",
+  "kind": "author",
+  "peers": [
+   "lucnguyen@google.com"
+  ],
+  "additions": 6,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-04-13T15:43:32Z",
+  "kind": "author",
+  "peers": [
+   "liu@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 30,
+  "files": 1
+ },
+ {
+  "date": "2026-04-13T15:01:28Z",
+  "kind": "author",
+  "peers": [
+   "dfried@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 272,
+  "files": 2
+ },
+ {
+  "date": "2026-04-13T14:34:40Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 133,
+  "files": 2
+ },
+ {
+  "date": "2026-04-13T10:06:52Z",
+  "kind": "author",
+  "peers": [
+   "toyoshim@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 65,
+  "files": 1
+ },
+ {
+  "date": "2026-04-13T09:24:57Z",
+  "kind": "author",
+  "peers": [
+   "yangguo@chromium.org"
+  ],
+  "additions": 6,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-04-13T07:06:33Z",
+  "kind": "author",
+  "peers": [
+   "fergal@chromium.org",
+   "cthomp@chromium.org",
+   "kevers@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 65,
+  "files": 3
+ },
+ {
+  "date": "2026-04-13T04:02:40Z",
+  "kind": "author",
+  "peers": [
+   "leimy@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 107,
+  "files": 2
+ },
+ {
+  "date": "2026-04-14T21:42:29Z",
+  "kind": "author",
+  "peers": [
+   "mschillaci@google.com"
+  ],
+  "additions": 432,
+  "deletions": 332,
+  "files": 7
+ },
+ {
+  "date": "2026-04-14T20:25:22Z",
+  "kind": "author",
+  "peers": [
+   "ravjit@chromium.org",
+   "reillyg@chromium.org"
+  ],
+  "additions": 7,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2026-04-14T18:10:17Z",
+  "kind": "author",
+  "peers": [
+   "pnoland@chromium.org",
+   "hujasonx@google.com"
+  ],
+  "additions": 31,
+  "deletions": 10,
+  "files": 2
+ },
+ {
+  "date": "2026-04-14T17:26:34Z",
+  "kind": "author",
+  "peers": [
+   "dibyapal@chromium.org",
+   "blundell@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 42,
+  "files": 4
+ },
+ {
+  "date": "2026-04-14T15:26:56Z",
+  "kind": "author",
+  "peers": [
+   "mschillaci@google.com",
+   "estalin@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 38,
+  "files": 4
+ },
+ {
+  "date": "2026-04-14T14:36:33Z",
+  "kind": "author",
+  "peers": [
+   "mthiesse@chromium.org",
+   "shaktisahu@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 96,
+  "files": 3
+ },
+ {
+  "date": "2026-04-14T02:22:38Z",
+  "kind": "author",
+  "peers": [
+   "jimmyxgong@chromium.org",
+   "evliu@google.com"
+  ],
+  "additions": 1,
+  "deletions": 90,
+  "files": 6
+ },
+ {
+  "date": "2026-04-14T01:03:45Z",
+  "kind": "review",
+  "peers": [
+   "mklw@google.com"
+  ],
+  "additions": 60,
+  "deletions": 154,
+  "files": 32
+ },
+ {
+  "date": "2026-04-15T23:55:15Z",
+  "kind": "review",
+  "peers": [
+   "ziwlin@microsoft.com"
+  ],
+  "additions": 12,
+  "deletions": 6,
+  "files": 6
+ },
+ {
+  "date": "2026-04-15T23:21:16Z",
+  "kind": "author",
+  "peers": [
+   "tbarzic@chromium.org",
+   "jimmyxgong@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 298,
+  "files": 8
+ },
+ {
+  "date": "2026-04-15T16:49:17Z",
+  "kind": "author",
+  "peers": [
+   "gavinwill@chromium.org",
+   "tbarzic@chromium.org"
+  ],
+  "additions": 12,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-04-15T15:46:28Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-04-15T14:17:17Z",
+  "kind": "author",
+  "peers": [
+   "rkaplow@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 34,
+  "files": 1
+ },
+ {
+  "date": "2026-04-15T09:55:26Z",
+  "kind": "author",
+  "peers": [
+   "mvanouwerkerk@chromium.org",
+   "yfriedman@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 94,
+  "files": 4
+ },
+ {
+  "date": "2026-04-15T04:59:32Z",
+  "kind": "author",
+  "peers": [
+   "mschillaci@google.com"
+  ],
+  "additions": 0,
+  "deletions": 16,
+  "files": 2
+ },
+ {
+  "date": "2026-04-15T00:42:19Z",
+  "kind": "author",
+  "peers": [
+   "ellyjones@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 87,
+  "files": 6
+ },
+ {
+  "date": "2026-04-16T23:28:42Z",
+  "kind": "author",
+  "peers": [
+   "osaul@google.com"
+  ],
+  "additions": 24,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-04-16T22:07:39Z",
+  "kind": "author",
+  "peers": [
+   "thakis@chromium.org",
+   "olivierli@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 86,
+  "files": 2
+ },
+ {
+  "date": "2026-04-16T21:10:15Z",
+  "kind": "author",
+  "peers": [
+   "xzonghan@chromium.org",
+   "igorruvinov@chromium.org"
+  ],
+  "additions": 28,
+  "deletions": 11,
+  "files": 2
+ },
+ {
+  "date": "2026-04-16T19:40:51Z",
+  "kind": "review",
+  "peers": [
+   "mschillaci@google.com"
+  ],
+  "additions": 0,
+  "deletions": 54,
+  "files": 4
+ },
+ {
+  "date": "2026-04-16T17:40:15Z",
+  "kind": "author",
+  "peers": [
+   "szager@chromium.org",
+   "wenyufu@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 17,
+  "files": 3
+ },
+ {
+  "date": "2026-04-16T16:50:12Z",
+  "kind": "author",
+  "peers": [
+   "mschillaci@google.com"
+  ],
+  "additions": 0,
+  "deletions": 50,
+  "files": 2
+ },
+ {
+  "date": "2026-04-16T16:26:56Z",
+  "kind": "review",
+  "peers": [
+   "mschillaci@google.com"
+  ],
+  "additions": 0,
+  "deletions": 12,
+  "files": 1
+ },
+ {
+  "date": "2026-04-16T15:35:51Z",
+  "kind": "author",
+  "peers": [
+   "thakis@chromium.org"
+  ],
+  "additions": 14,
+  "deletions": 4,
+  "files": 2
+ },
+ {
+  "date": "2026-04-16T14:48:44Z",
+  "kind": "author",
+  "peers": [
+   "antoniosartori@chromium.org",
+   "kouhei@chromium.org",
+   "boliu@chromium.org"
+  ],
+  "additions": 8,
+  "deletions": 30,
+  "files": 3
+ },
+ {
+  "date": "2026-04-16T05:24:21Z",
+  "kind": "author",
+  "peers": [
+   "sophiechang@chromium.org"
+  ],
+  "additions": 6,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2026-04-16T00:23:47Z",
+  "kind": "author",
+  "peers": [
+   "tby@chromium.org",
+   "olivierli@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 136,
+  "files": 1
+ },
+ {
+  "date": "2026-04-17T23:02:34Z",
+  "kind": "author",
+  "peers": [
+   "mschillaci@google.com"
+  ],
+  "additions": 555,
+  "deletions": 100,
+  "files": 9
+ },
+ {
+  "date": "2026-04-17T20:51:07Z",
+  "kind": "author",
+  "peers": [
+   "jinsukkim@chromium.org",
+   "lazzzis@google.com"
+  ],
+  "additions": 2,
+  "deletions": 35,
+  "files": 4
+ },
+ {
+  "date": "2026-04-17T07:06:31Z",
+  "kind": "author",
+  "peers": [
+   "alancutter@chromium.org"
+  ],
+  "additions": 18,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-04-17T06:27:29Z",
+  "kind": "author",
+  "peers": [
+   "bzielinski@google.com"
+  ],
+  "additions": 31,
+  "deletions": 3,
+  "files": 2
+ },
+ {
+  "date": "2026-04-17T06:20:54Z",
+  "kind": "author",
+  "peers": [
+   "sophiechang@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 28,
+  "files": 3
+ },
+ {
+  "date": "2026-04-17T05:15:29Z",
+  "kind": "author",
+  "peers": [
+   "yuhsuan@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 40,
+  "files": 1
+ },
+ {
+  "date": "2026-04-17T04:05:04Z",
+  "kind": "author",
+  "peers": [
+   "osamafathy@google.com"
+  ],
+  "additions": 6,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-04-17T03:56:55Z",
+  "kind": "author",
+  "peers": [
+   "dullweber@chromium.org",
+   "dewittj@chromium.org"
+  ],
+  "additions": 37,
+  "deletions": 11,
+  "files": 2
+ },
+ {
+  "date": "2026-04-17T03:52:38Z",
+  "kind": "author",
+  "peers": [
+   "jimmyxgong@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 137,
+  "files": 2
+ },
+ {
+  "date": "2026-04-17T02:42:13Z",
+  "kind": "author",
+  "peers": [
+   "osaul@google.com"
+  ],
+  "additions": 12,
+  "deletions": 159,
+  "files": 4
+ },
+ {
+  "date": "2026-04-17T02:17:29Z",
+  "kind": "author",
+  "peers": [
+   "boliu@chromium.org",
+   "mklw@google.com"
+  ],
+  "additions": 1,
+  "deletions": 38,
+  "files": 4
+ },
+ {
+  "date": "2026-04-20T17:50:44Z",
+  "kind": "author",
+  "peers": [
+   "erikchen@chromium.org",
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 4,
+  "deletions": 168,
+  "files": 4
+ },
+ {
+  "date": "2026-04-20T16:22:41Z",
+  "kind": "author",
+  "peers": [
+   "pmonette@chromium.org",
+   "mvanouwerkerk@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 331,
+  "files": 5
+ },
+ {
+  "date": "2026-04-20T09:20:03Z",
+  "kind": "author",
+  "peers": [
+   "hidehiko@chromium.org",
+   "mek@chromium.org"
+  ],
+  "additions": 18,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-04-21T16:42:51Z",
+  "kind": "author",
+  "peers": [
+   "mvanouwerkerk@chromium.org",
+   "nyquist@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 29,
+  "files": 4
+ },
+ {
+  "date": "2026-04-21T00:39:22Z",
+  "kind": "author",
+  "peers": [
+   "mschillaci@google.com",
+   "dfried@chromium.org"
+  ],
+  "additions": 11,
+  "deletions": 1,
+  "files": 2
+ },
+ {
+  "date": "2026-04-23T00:33:52Z",
+  "kind": "author",
+  "peers": [
+   "dewittj@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 25,
+  "files": 3
+ },
+ {
+  "date": "2026-04-22T21:10:31Z",
+  "kind": "author",
+  "peers": [
+   "batoon@google.com",
+   "lgcheng@google.com"
+  ],
+  "additions": 12,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-04-22T15:52:14Z",
+  "kind": "author",
+  "peers": [
+   "xinyiji@chromium.org"
+  ],
+  "additions": 17,
+  "deletions": 14,
+  "files": 2
+ },
+ {
+  "date": "2026-04-22T02:00:10Z",
+  "kind": "author",
+  "peers": [
+   "thefrog@chromium.org",
+   "ntfschr@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 16,
+  "files": 2
+ },
+ {
+  "date": "2026-04-23T03:33:31Z",
+  "kind": "author",
+  "peers": [
+   "yuhsuan@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 22,
+  "files": 2
+ },
+ {
+  "date": "2026-04-24T16:22:19Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org",
+   "torne@chromium.org",
+   "jfernandez@igalia.com"
+  ],
+  "additions": 0,
+  "deletions": 19,
+  "files": 2
+ },
+ {
+  "date": "2026-04-27T20:13:53Z",
+  "kind": "author",
+  "peers": [
+   "achuith@chromium.org",
+   "hcyang@google.com"
+  ],
+  "additions": 0,
+  "deletions": 175,
+  "files": 2
+ },
+ {
+  "date": "2026-04-27T15:47:17Z",
+  "kind": "author",
+  "peers": [
+   "kojii@chromium.org",
+   "iclelland@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 34,
+  "files": 3
+ },
+ {
+  "date": "2026-04-27T07:51:17Z",
+  "kind": "author",
+  "peers": [
+   "mlippautz@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 16,
+  "files": 1
+ },
+ {
+  "date": "2026-04-27T04:50:53Z",
+  "kind": "author",
+  "peers": [
+   "nyquist@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 61,
+  "files": 7
+ },
+ {
+  "date": "2026-04-28T16:42:46Z",
+  "kind": "author",
+  "peers": [
+   "hanxi@chromium.org"
+  ],
+  "additions": 5,
+  "deletions": 9,
+  "files": 7
+ },
+ {
+  "date": "2026-05-09T01:25:40Z",
+  "kind": "review",
+  "peers": [
+   "adelm@google.com"
+  ],
+  "additions": 2,
+  "deletions": 17,
+  "files": 3
+ },
+ {
+  "date": "2026-05-11T21:07:54Z",
+  "kind": "author",
+  "peers": [
+   "cthomp@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 23,
+  "files": 3
+ },
+ {
+  "date": "2026-05-11T17:09:16Z",
+  "kind": "review",
+  "peers": [
+   "mschillaci@google.com"
+  ],
+  "additions": 2,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-05-11T15:56:18Z",
+  "kind": "author",
+  "peers": [
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 25,
+  "deletions": 1,
+  "files": 7
+ },
+ {
+  "date": "2026-05-11T15:25:17Z",
+  "kind": "review",
+  "peers": [
+   "mschillaci@google.com"
+  ],
+  "additions": 26,
+  "deletions": 60,
+  "files": 3
+ },
+ {
+  "date": "2026-05-12T06:12:48Z",
+  "kind": "author",
+  "peers": [
+   "pnoland@chromium.org",
+   "jinsukkim@chromium.org",
+   "dljames@chromium.org"
+  ],
+  "additions": 42,
+  "deletions": 136,
+  "files": 17
+ },
+ {
+  "date": "2026-05-12T02:11:27Z",
+  "kind": "author",
+  "peers": [
+   "spvm@chromium.org",
+   "kelvinjiang@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 40,
+  "files": 2
+ },
+ {
+  "date": "2026-05-15T23:58:29Z",
+  "kind": "review",
+  "peers": [
+   "eleanorlee@google.com"
+  ],
+  "additions": 1,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-05-15T20:47:24Z",
+  "kind": "author",
+  "peers": [
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 4,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-05-15T16:50:41Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 26,
+  "deletions": 26,
+  "files": 7
+ },
+ {
+  "date": "2026-05-19T21:31:00Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-05-19T18:14:24Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 420,
+  "deletions": 6,
+  "files": 10
+ },
+ {
+  "date": "2026-05-21T23:49:48Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 315,
+  "deletions": 32,
+  "files": 10
+ },
+ {
+  "date": "2026-05-21T20:16:22Z",
+  "kind": "author",
+  "peers": [
+   "jinsukkim@chromium.org",
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 1014,
+  "deletions": 181,
+  "files": 20
+ },
+ {
+  "date": "2026-05-22T23:13:36Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 425,
+  "deletions": 74,
+  "files": 9
+ },
+ {
+  "date": "2026-05-22T17:34:04Z",
+  "kind": "review",
+  "peers": [
+   "spdonghao@google.com"
+  ],
+  "additions": 33,
+  "deletions": 5,
+  "files": 2
+ },
+ {
+  "date": "2026-05-25T17:50:13Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 164,
+  "deletions": 90,
+  "files": 19
+ },
+ {
+  "date": "2026-05-27T17:42:14Z",
+  "kind": "review",
+  "peers": [
+   "spdonghao@google.com"
+  ],
+  "additions": 7,
+  "deletions": 15,
+  "files": 2
+ },
+ {
+  "date": "2026-05-28T22:47:31Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 66,
+  "deletions": 67,
+  "files": 15
+ },
+ {
+  "date": "2026-05-28T19:48:46Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 783,
+  "deletions": 186,
+  "files": 11
+ },
+ {
+  "date": "2026-05-30T05:58:12Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 170,
+  "deletions": 45,
+  "files": 5
+ },
+ {
+  "date": "2026-05-30T00:25:47Z",
+  "kind": "review",
+  "peers": [
+   "clhager@google.com"
+  ],
+  "additions": 22,
+  "deletions": 1,
+  "files": 5
+ },
+ {
+  "date": "2026-05-29T20:05:44Z",
+  "kind": "review",
+  "peers": [
+   "linyuh@google.com"
+  ],
+  "additions": 32,
+  "deletions": 1,
+  "files": 6
+ },
+ {
+  "date": "2026-05-29T01:42:30Z",
+  "kind": "review",
+  "peers": [
+   "spdonghao@google.com"
+  ],
+  "additions": 4,
+  "deletions": 0,
+  "files": 3
+ },
+ {
+  "date": "2026-05-29T00:56:41Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org",
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 77,
+  "deletions": 48,
+  "files": 2
+ },
+ {
+  "date": "2026-05-29T00:49:48Z",
+  "kind": "review",
+  "peers": [
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 294,
+  "deletions": 189,
+  "files": 13
+ },
+ {
+  "date": "2026-06-01T20:07:19Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 519,
+  "deletions": 316,
+  "files": 6
+ },
+ {
+  "date": "2026-06-01T18:51:56Z",
+  "kind": "review",
+  "peers": [
+   "eleanorlee@google.com"
+  ],
+  "additions": 119,
+  "deletions": 0,
+  "files": 7
+ },
+ {
+  "date": "2026-06-01T18:51:40Z",
+  "kind": "review",
+  "peers": [
+   "eleanorlee@google.com"
+  ],
+  "additions": 143,
+  "deletions": 0,
+  "files": 9
+ },
+ {
+  "date": "2026-06-01T18:41:52Z",
+  "kind": "review",
+  "peers": [
+   "spdonghao@google.com"
+  ],
+  "additions": 329,
+  "deletions": 0,
+  "files": 6
+ },
+ {
+  "date": "2026-06-01T18:04:15Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 25,
+  "deletions": 14,
+  "files": 2
+ },
+ {
+  "date": "2026-06-02T23:30:59Z",
+  "kind": "author",
+  "peers": [
+   "nemco@google.com"
+  ],
+  "additions": 1,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-06-02T17:11:17Z",
+  "kind": "review",
+  "peers": [
+   "jtanaristy@google.com"
+  ],
+  "additions": 23,
+  "deletions": 2,
+  "files": 3
+ },
+ {
+  "date": "2026-06-02T16:48:22Z",
+  "kind": "review",
+  "peers": [
+   "spdonghao@google.com"
+  ],
+  "additions": 135,
+  "deletions": 17,
+  "files": 29
+ },
+ {
+  "date": "2026-06-02T16:39:37Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 53,
+  "deletions": 5,
+  "files": 5
+ },
+ {
+  "date": "2026-06-02T03:49:08Z",
+  "kind": "review",
+  "peers": [
+   "jinsukkim@google.com"
+  ],
+  "additions": 132,
+  "deletions": 21,
+  "files": 21
+ },
+ {
+  "date": "2026-06-02T01:06:08Z",
+  "kind": "review",
+  "peers": [
+   "spdonghao@google.com"
+  ],
+  "additions": 10,
+  "deletions": 5,
+  "files": 1
+ },
+ {
+  "date": "2026-06-03T16:28:17Z",
+  "kind": "review",
+  "peers": [
+   "jtanaristy@google.com"
+  ],
+  "additions": 50,
+  "deletions": 15,
+  "files": 5
+ },
+ {
+  "date": "2026-06-03T04:15:23Z",
+  "kind": "review",
+  "peers": [
+   "spdonghao@google.com"
+  ],
+  "additions": 17,
+  "deletions": 0,
+  "files": 4
+ },
+ {
+  "date": "2026-06-03T00:37:07Z",
+  "kind": "review",
+  "peers": [
+   "adelm@google.com"
+  ],
+  "additions": 46,
+  "deletions": 272,
+  "files": 12
+ },
+ {
+  "date": "2026-06-03T00:35:43Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 364,
+  "deletions": 8,
+  "files": 2
+ },
+ {
+  "date": "2026-06-04T19:08:37Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 12,
+  "deletions": 10,
+  "files": 1
+ },
+ {
+  "date": "2026-06-04T18:01:21Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 127,
+  "deletions": 65,
+  "files": 2
+ },
+ {
+  "date": "2026-06-04T17:57:45Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 40,
+  "deletions": 9,
+  "files": 5
+ },
+ {
+  "date": "2026-06-05T22:48:01Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 152,
+  "deletions": 234,
+  "files": 1
+ },
+ {
+  "date": "2026-06-05T22:32:02Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 130,
+  "deletions": 109,
+  "files": 2
+ },
+ {
+  "date": "2026-06-05T18:11:22Z",
+  "kind": "review",
+  "peers": [
+   "spdonghao@google.com"
+  ],
+  "additions": 21,
+  "deletions": 0,
+  "files": 7
+ },
+ {
+  "date": "2026-06-05T14:04:53Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 133,
+  "deletions": 119,
+  "files": 4
+ },
+ {
+  "date": "2026-06-05T05:53:33Z",
+  "kind": "review",
+  "peers": [
+   "spdonghao@google.com"
+  ],
+  "additions": 327,
+  "deletions": 14,
+  "files": 19
+ },
+ {
+  "date": "2026-06-08T22:55:53Z",
+  "kind": "review",
+  "peers": [
+   "jtanaristy@google.com"
+  ],
+  "additions": 190,
+  "deletions": 16,
+  "files": 8
+ },
+ {
+  "date": "2026-06-08T22:55:10Z",
+  "kind": "review",
+  "peers": [
+   "spdonghao@google.com"
+  ],
+  "additions": 34,
+  "deletions": 5,
+  "files": 2
+ },
+ {
+  "date": "2026-06-08T17:27:11Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 51,
+  "deletions": 23,
+  "files": 2
+ },
+ {
+  "date": "2026-06-08T15:40:33Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 112,
+  "deletions": 16,
+  "files": 2
+ },
+ {
+  "date": "2026-06-09T22:59:15Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 481,
+  "deletions": 402,
+  "files": 2
+ },
+ {
+  "date": "2026-06-09T22:23:25Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 213,
+  "deletions": 14,
+  "files": 2
+ },
+ {
+  "date": "2026-06-09T22:18:39Z",
+  "kind": "review",
+  "peers": [
+   "spdonghao@google.com"
+  ],
+  "additions": 2,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2026-06-09T21:53:44Z",
+  "kind": "review",
+  "peers": [
+   "jtanaristy@google.com"
+  ],
+  "additions": 32,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-09T17:13:19Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 49,
+  "deletions": 7,
+  "files": 2
+ },
+ {
+  "date": "2026-06-09T16:45:07Z",
+  "kind": "review",
+  "peers": [
+   "sxm@google.com"
+  ],
+  "additions": 17,
+  "deletions": 0,
+  "files": 4
+ },
+ {
+  "date": "2026-06-09T14:57:05Z",
+  "kind": "review",
+  "peers": [
+   "jinsukkim@google.com"
+  ],
+  "additions": 338,
+  "deletions": 183,
+  "files": 7
+ },
+ {
+  "date": "2026-06-10T16:06:14Z",
+  "kind": "review",
+  "peers": [
+   "jtanaristy@google.com"
+  ],
+  "additions": 27,
+  "deletions": 27,
+  "files": 5
+ },
+ {
+  "date": "2026-06-12T00:42:35Z",
+  "kind": "review",
+  "peers": [
+   "clhager@google.com"
+  ],
+  "additions": 2,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-11T23:21:35Z",
+  "kind": "review",
+  "peers": [
+   "eleanorlee@google.com"
+  ],
+  "additions": 327,
+  "deletions": 64,
+  "files": 6
+ },
+ {
+  "date": "2026-06-11T19:38:42Z",
+  "kind": "review",
+  "peers": [
+   "mschillaci@google.com"
+  ],
+  "additions": 879,
+  "deletions": 0,
+  "files": 6
+ },
+ {
+  "date": "2026-06-11T16:58:12Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 30,
+  "deletions": 76,
+  "files": 2
+ },
+ {
+  "date": "2026-06-11T08:06:52Z",
+  "kind": "review",
+  "peers": [
+   "mtatarski@google.com"
+  ],
+  "additions": 101,
+  "deletions": 133,
+  "files": 18
+ },
+ {
+  "date": "2026-06-11T01:31:07Z",
+  "kind": "review",
+  "peers": [
+   "jinsukkim@google.com"
+  ],
+  "additions": 558,
+  "deletions": 9,
+  "files": 14
+ },
+ {
+  "date": "2026-06-14T07:09:26Z",
+  "kind": "review",
+  "peers": [
+   "eleanorlee@google.com"
+  ],
+  "additions": 11,
+  "deletions": 13,
+  "files": 1
+ },
+ {
+  "date": "2026-06-12T23:34:23Z",
+  "kind": "review",
+  "peers": [
+   "spdonghao@google.com"
+  ],
+  "additions": 227,
+  "deletions": 54,
+  "files": 10
+ },
+ {
+  "date": "2026-06-12T22:39:17Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org",
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 36,
+  "deletions": 5,
+  "files": 2
+ },
+ {
+  "date": "2026-06-12T22:27:43Z",
+  "kind": "review",
+  "peers": [
+   "spdonghao@google.com"
+  ],
+  "additions": 23,
+  "deletions": 22,
+  "files": 3
+ },
+ {
+  "date": "2026-06-12T22:25:08Z",
+  "kind": "review",
+  "peers": [
+   "spdonghao@google.com"
+  ],
+  "additions": 83,
+  "deletions": 65,
+  "files": 32
+ },
+ {
+  "date": "2026-06-12T19:42:17Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 45,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-06-12T18:07:37Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 649,
+  "deletions": 292,
+  "files": 2
+ },
+ {
+  "date": "2026-06-12T16:43:26Z",
+  "kind": "author",
+  "peers": [
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-12T01:00:22Z",
+  "kind": "review",
+  "peers": [
+   "clhager@google.com"
+  ],
+  "additions": 1,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-06-15T20:16:06Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 34,
+  "deletions": 6,
+  "files": 2
+ },
+ {
+  "date": "2026-06-15T18:32:50Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 72,
+  "deletions": 71,
+  "files": 8
+ },
+ {
+  "date": "2026-06-16T20:03:16Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org",
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 6,
+  "deletions": 6,
+  "files": 3
+ },
+ {
+  "date": "2026-06-16T19:40:52Z",
+  "kind": "review",
+  "peers": [
+   "spdonghao@google.com"
+  ],
+  "additions": 239,
+  "deletions": 17,
+  "files": 10
+ },
+ {
+  "date": "2026-06-16T18:57:03Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org",
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 172,
+  "deletions": 103,
+  "files": 2
+ },
+ {
+  "date": "2026-06-16T01:28:04Z",
+  "kind": "review",
+  "peers": [
+   "jtanaristy@google.com"
+  ],
+  "additions": 70,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2026-06-15T23:45:33Z",
+  "kind": "review",
+  "peers": [
+   "eleanorlee@google.com"
+  ],
+  "additions": 34,
+  "deletions": 5,
+  "files": 1
+ },
+ {
+  "date": "2026-06-17T22:58:49Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 212,
+  "deletions": 19,
+  "files": 6
+ },
+ {
+  "date": "2026-06-17T21:56:15Z",
+  "kind": "review",
+  "peers": [
+   "jtanaristy@google.com"
+  ],
+  "additions": 95,
+  "deletions": 8,
+  "files": 2
+ },
+ {
+  "date": "2026-06-17T18:23:12Z",
+  "kind": "review",
+  "peers": [
+   "jthiesen@chromium.org"
+  ],
+  "additions": 499,
+  "deletions": 3,
+  "files": 5
+ },
+ {
+  "date": "2026-06-17T17:24:22Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 451,
+  "deletions": 3,
+  "files": 3
+ },
+ {
+  "date": "2026-06-17T17:08:51Z",
+  "kind": "author",
+  "peers": [
+   "skym@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 8,
+  "files": 2
+ },
+ {
+  "date": "2026-06-17T14:09:16Z",
+  "kind": "author",
+  "peers": [
+   "jinsukkim@chromium.org"
+  ],
+  "additions": 19,
+  "deletions": 1,
+  "files": 2
+ },
+ {
+  "date": "2026-06-17T14:07:59Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 38,
+  "deletions": 11,
+  "files": 2
+ },
+ {
+  "date": "2026-06-18T21:49:30Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 98,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-06-18T05:45:26Z",
+  "kind": "review",
+  "peers": [
+   "eleanorlee@google.com"
+  ],
+  "additions": 253,
+  "deletions": 77,
+  "files": 8
+ },
+ {
+  "date": "2026-06-19T22:07:43Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 186,
+  "deletions": 30,
+  "files": 11
+ },
+ {
+  "date": "2026-06-19T21:24:24Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 4,
+  "deletions": 20,
+  "files": 3
+ },
+ {
+  "date": "2026-06-19T21:00:26Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 103,
+  "deletions": 20,
+  "files": 2
+ },
+ {
+  "date": "2026-06-19T20:59:27Z",
+  "kind": "review",
+  "peers": [
+   "spdonghao@google.com"
+  ],
+  "additions": 424,
+  "deletions": 2,
+  "files": 7
+ },
+ {
+  "date": "2026-06-19T17:10:26Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 27,
+  "deletions": 24,
+  "files": 4
+ },
+ {
+  "date": "2026-06-19T16:33:18Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 19,
+  "deletions": 1,
+  "files": 2
+ },
+ {
+  "date": "2026-06-23T00:00:52Z",
+  "kind": "author",
+  "peers": [
+   "jinsukkim@chromium.org",
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 127,
+  "deletions": 22,
+  "files": 6
+ },
+ {
+  "date": "2026-06-22T21:03:31Z",
+  "kind": "author",
+  "peers": [
+   "nemco@google.com",
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 65,
+  "deletions": 34,
+  "files": 6
+ },
+ {
+  "date": "2026-06-22T19:01:45Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 49,
+  "deletions": 4,
+  "files": 4
+ },
+ {
+  "date": "2026-06-22T18:59:44Z",
+  "kind": "author",
+  "peers": [
+   "ckitagawa@chromium.org"
+  ],
+  "additions": 189,
+  "deletions": 8,
+  "files": 6
+ },
+ {
+  "date": "2026-06-22T18:14:17Z",
+  "kind": "review",
+  "peers": [
+   "eleanorlee@google.com"
+  ],
+  "additions": 191,
+  "deletions": 28,
+  "files": 4
+ }
+]

@@ -1,0 +1,44 @@
+{
+ "Google": {
+  "2010": 2046301,
+  "2020": 1287726
+ },
+ "Individuals": {
+  "2020": 0
+ },
+ "Microsoft": {},
+ "Unknown": {
+  "2020": 0
+ },
+ "Intel": {
+  "2020": 43
+ },
+ "Amazon": {},
+ "ARM": {},
+ "Meta": {},
+ "Igalia": {},
+ "Imagination": {},
+ "Opera": {
+  "2020": 0
+ },
+ "Adobe": {},
+ "Nvidia": {
+  "2010": 0,
+  "2020": 0
+ },
+ "Samsung": {},
+ "Loongson": {},
+ "LGE": {},
+ "Mozilla": {
+  "2010": 0
+ },
+ "Yandex": {},
+ "Naver": {},
+ "Collabora": {},
+ "Jetbrains": {},
+ "AMD": {},
+ "Gentoo": {},
+ "Linaro": {},
+ "Sony": {},
+ "ByteDance": {}
+}

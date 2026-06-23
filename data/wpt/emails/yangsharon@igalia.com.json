@@ -1,0 +1,42 @@
+[
+ {
+  "date": "2026-05-15T21:08:14Z",
+  "kind": "author",
+  "peers": [
+   "futhark@chromium.org"
+  ],
+  "additions": 9,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-05-22T18:36:04Z",
+  "kind": "author",
+  "peers": [
+   "obrufau@igalia.com"
+  ],
+  "additions": 280,
+  "deletions": 0,
+  "files": 6
+ },
+ {
+  "date": "2026-05-22T18:36:00Z",
+  "kind": "author",
+  "peers": [
+   "obrufau@igalia.com"
+  ],
+  "additions": 344,
+  "deletions": 0,
+  "files": 6
+ },
+ {
+  "date": "2026-06-22T17:43:11Z",
+  "kind": "author",
+  "peers": [
+   "cbiesinger@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 0,
+  "files": 1
+ }
+]

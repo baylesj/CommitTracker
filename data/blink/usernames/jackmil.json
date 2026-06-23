@@ -1,0 +1,13 @@
+[
+ {
+  "date": "2026-06-15T19:01:20Z",
+  "kind": "author",
+  "peers": [
+   "daniec",
+   "jessemckenna"
+  ],
+  "additions": 222,
+  "deletions": 4,
+  "files": 5
+ }
+]

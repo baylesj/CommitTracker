@@ -1,0 +1,46 @@
+[
+ {
+  "date": "2026-04-28T00:39:17Z",
+  "kind": "author",
+  "peers": [
+   "alshawwa@chromium.org",
+   "ortuno@chromium.org"
+  ],
+  "additions": 141,
+  "deletions": 38,
+  "files": 7
+ },
+ {
+  "date": "2026-04-30T15:13:30Z",
+  "kind": "author",
+  "peers": [
+   "alshawwa@chromium.org",
+   "ortuno@chromium.org"
+  ],
+  "additions": 119,
+  "deletions": 38,
+  "files": 7
+ },
+ {
+  "date": "2026-05-11T23:06:17Z",
+  "kind": "author",
+  "peers": [
+   "domfc@chromium.org",
+   "erikchen@chromium.org"
+  ],
+  "additions": 233,
+  "deletions": 230,
+  "files": 8
+ },
+ {
+  "date": "2026-05-21T14:40:07Z",
+  "kind": "author",
+  "peers": [
+   "zmin@chromium.org",
+   "xzonghan@chromium.org"
+  ],
+  "additions": 104,
+  "deletions": 1,
+  "files": 5
+ }
+]

@@ -1,0 +1,31 @@
+{
+ "Individuals": {
+  "forever": 45
+ },
+ "Google": {
+  "forever": 23016
+ },
+ "Unknown": {
+  "forever": 5
+ },
+ "ARM": {
+  "forever": 2
+ },
+ "Collabora": {},
+ "Autodesk": {},
+ "Microsoft": {
+  "forever": 78
+ },
+ "Intel": {
+  "forever": 276
+ },
+ "Hyperconnect": {},
+ "Opera": {},
+ "Igalia": {},
+ "LGE": {},
+ "Canonical": {},
+ "Huawei": {},
+ "Vewd": {},
+ "Loongson": {},
+ "ByteDance": {}
+}

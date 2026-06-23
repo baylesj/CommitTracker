@@ -1,0 +1,38 @@
+<svg width="4000" height="2000" viewBox="-0.025 -0.025 2.05 1.05" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    path {
+      fill: none;
+      stroke-linecap: round;
+      stroke-opacity: 0.4;
+    }
+
+    text {
+      text-anchor: middle;
+      alignment-baseline: hanging;
+    }
+  </style>
+  <g opacity="0.4">
+<path d="M0.809 0.613 Q0.491 0.802 0.789 0.999" stroke="hsl(0.0,100%,35%)" stroke-width="0.03589"></path>
+<path d="M0.809 0.613 Q1.277 0.763 1.671 0.568" stroke="hsl(0.0,100%,35%)" stroke-width="0.00108"></path>
+<path d="M0.809 0.613 Q0.957 0.878 1.506 0.865" stroke="hsl(0.0,100%,35%)" stroke-width="0.00036"></path>
+<path d="M0.789 0.999 Q1.575 0.960 1.671 0.568" stroke="hsl(0.0,100%,35%)" stroke-width="0.18696"></path>
+<path d="M0.789 0.999 Q0.913 0.832 0.614 0.735" stroke="hsl(0.0,100%,35%)" stroke-width="0.00072"></path>
+<path d="M0.789 0.999 Q1.375 0.751 1.019 0.410" stroke="hsl(0.0,100%,35%)" stroke-width="0.00502"></path>
+<path d="M0.789 0.999 Q1.255 1.075 1.506 0.865" stroke="hsl(0.0,100%,35%)" stroke-width="0.00323"></path>
+<path d="M0.789 0.999 Q1.235 0.868 1.077 0.622" stroke="hsl(0.0,100%,35%)" stroke-width="0.00036"></path>
+<path d="M1.671 0.568 Q0.885 0.607 0.789 0.999" stroke="hsl(0.0,100%,35%)" stroke-width="0.05885"></path>
+<path d="M1.671 0.568 Q1.331 0.476 1.077 0.622" stroke="hsl(0.0,100%,35%)" stroke-width="0.00036"></path>
+<path d="M0.106 0.597 Q0.126 0.935 0.789 0.999" stroke="hsl(0.0,100%,35%)" stroke-width="0.00359"></path>
+<path d="M0.106 0.597 Q0.912 0.896 1.671 0.568" stroke="hsl(0.0,100%,35%)" stroke-width="0.00323"></path>
+<path d="M0.106 0.597 Q0.202 0.617 0.261 0.574" stroke="hsl(0.0,100%,35%)" stroke-width="0.00036"></path>
+</g>
+<text x="0.809" y="0.589" font-size="0.049880" fill="hsl(0.0,100%,20%)">andyphan</text>
+<text x="0.789" y="0.929" font-size="0.140147" fill="hsl(0.0,100%,20%)">thestig</text>
+<text x="1.671" y="0.504" font-size="0.129223" fill="hsl(0.0,100%,20%)">tsepez</text>
+<text x="1.506" y="0.857" font-size="0.015467" fill="hsl(0.0,100%,20%)">bungeman</text>
+<text x="0.106" y="0.586" font-size="0.021874" fill="hsl(0.0,100%,20%)">helmut</text>
+<text x="0.261" y="0.572" font-size="0.004891" fill="hsl(0.0,100%,20%)">npm</text>
+<text x="0.614" y="0.731" font-size="0.006917" fill="hsl(0.0,100%,20%)">drott</text>
+<text x="1.019" y="0.401" font-size="0.018301" fill="hsl(0.0,100%,20%)">dsinclair</text>
+<text x="1.077" y="0.619" font-size="0.006917" fill="hsl(0.0,100%,20%)">thakis</text>
+</svg>

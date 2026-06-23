@@ -1,0 +1,93 @@
+[
+ {
+  "date": "2026-03-19T19:34:58Z",
+  "kind": "author",
+  "peers": [
+   "jonathanjlee",
+   "ynovikov"
+  ],
+  "additions": 1437,
+  "deletions": 2,
+  "files": 28
+ },
+ {
+  "date": "2026-06-02T16:20:07Z",
+  "kind": "author",
+  "peers": [
+   "jonathanjlee",
+   "megjablon"
+  ],
+  "additions": 17,
+  "deletions": 252,
+  "files": 8
+ },
+ {
+  "date": "2026-06-06T00:34:31Z",
+  "kind": "author",
+  "peers": [
+   "jonathanjlee",
+   "kouhei",
+   "nasko"
+  ],
+  "additions": 25,
+  "deletions": 32,
+  "files": 5
+ },
+ {
+  "date": "2026-06-05T23:08:25Z",
+  "kind": "author",
+  "peers": [
+   "dcheng",
+   "dsv",
+   "jonathanjlee"
+  ],
+  "additions": 4,
+  "deletions": 71,
+  "files": 4
+ },
+ {
+  "date": "2026-06-09T22:08:57Z",
+  "kind": "author",
+  "peers": [
+   "ellyjones",
+   "hcutts"
+  ],
+  "additions": 1,
+  "deletions": 26,
+  "files": 7
+ },
+ {
+  "date": "2026-06-15T17:34:37Z",
+  "kind": "author",
+  "peers": [
+   "jonathanjlee",
+   "xzonghan"
+  ],
+  "additions": 1,
+  "deletions": 38,
+  "files": 5
+ },
+ {
+  "date": "2026-06-15T16:50:25Z",
+  "kind": "author",
+  "peers": [
+   "jamescook",
+   "jonathanjlee"
+  ],
+  "additions": 11,
+  "deletions": 258,
+  "files": 15
+ },
+ {
+  "date": "2026-06-16T19:58:12Z",
+  "kind": "author",
+  "peers": [
+   "afakhry",
+   "dmurph",
+   "jonathanjlee"
+  ],
+  "additions": 0,
+  "deletions": 53,
+  "files": 23
+ }
+]
