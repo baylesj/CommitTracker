@@ -1,0 +1,57 @@
+[
+ {
+  "date": "2026-05-30T02:37:37Z",
+  "kind": "author",
+  "peers": [
+   "vizcay@google.com",
+   "osaul@google.com"
+  ],
+  "additions": 41,
+  "deletions": 1,
+  "files": 8
+ },
+ {
+  "date": "2026-06-08T11:09:39Z",
+  "kind": "author",
+  "peers": [
+   "vizcay@google.com",
+   "mamir@chromium.org"
+  ],
+  "additions": 63,
+  "deletions": 14,
+  "files": 12
+ },
+ {
+  "date": "2026-06-08T10:04:51Z",
+  "kind": "author",
+  "peers": [
+   "brunobraga@google.com",
+   "mamir@chromium.org"
+  ],
+  "additions": 71,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2026-06-16T01:18:34Z",
+  "kind": "author",
+  "peers": [
+   "jihadghanna@google.com",
+   "mamir@chromium.org"
+  ],
+  "additions": 47,
+  "deletions": 5,
+  "files": 8
+ },
+ {
+  "date": "2026-06-22T02:58:32Z",
+  "kind": "author",
+  "peers": [
+   "jihadghanna@google.com",
+   "mamir@chromium.org"
+  ],
+  "additions": 50,
+  "deletions": 10,
+  "files": 8
+ }
+]

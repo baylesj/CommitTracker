@@ -1,0 +1,22 @@
+[
+ {
+  "date": "2026-05-28T08:16:05Z",
+  "kind": "author",
+  "peers": [
+   "tasak@google.com"
+  ],
+  "additions": 636,
+  "deletions": 1,
+  "files": 4
+ },
+ {
+  "date": "2026-05-29T06:54:16Z",
+  "kind": "author",
+  "peers": [
+   "nuskos@chromium.org"
+  ],
+  "additions": 34,
+  "deletions": 9,
+  "files": 3
+ }
+]

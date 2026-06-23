@@ -1,0 +1,35 @@
+[
+ {
+  "date": "2026-03-26T20:15:32Z",
+  "kind": "author",
+  "peers": [
+   "kristislee@google.com",
+   "lwinston@google.com"
+  ],
+  "additions": 260,
+  "deletions": 223,
+  "files": 12
+ },
+ {
+  "date": "2026-04-09T16:38:42Z",
+  "kind": "author",
+  "peers": [
+   "lwinston@google.com",
+   "kristislee@google.com"
+  ],
+  "additions": 240,
+  "deletions": 4,
+  "files": 8
+ },
+ {
+  "date": "2026-04-15T15:31:52Z",
+  "kind": "author",
+  "peers": [
+   "kristislee@google.com",
+   "lwinston@google.com"
+  ],
+  "additions": 29,
+  "deletions": 0,
+  "files": 6
+ }
+]

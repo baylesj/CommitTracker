@@ -1,0 +1,24 @@
+[
+ {
+  "date": "2026-06-12T20:02:32Z",
+  "kind": "author",
+  "peers": [
+   "evliu@google.com",
+   "lwinston@google.com"
+  ],
+  "additions": 126,
+  "deletions": 0,
+  "files": 7
+ },
+ {
+  "date": "2026-06-22T18:46:13Z",
+  "kind": "author",
+  "peers": [
+   "kristislee@google.com",
+   "jatapiaro@google.com"
+  ],
+  "additions": 7,
+  "deletions": 1,
+  "files": 3
+ }
+]

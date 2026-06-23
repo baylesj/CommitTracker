@@ -1,0 +1,36 @@
+[
+ {
+  "date": "2026-04-01T23:26:23Z",
+  "kind": "author",
+  "peers": [
+   "jonathanjlee@google.com"
+  ],
+  "additions": 992,
+  "deletions": 2,
+  "files": 35
+ },
+ {
+  "date": "2026-04-13T18:05:31Z",
+  "kind": "author",
+  "peers": [
+   "luhua@microsoft.com",
+   "dmurph@chromium.org",
+   "dbaron@chromium.org"
+  ],
+  "additions": 229,
+  "deletions": 0,
+  "files": 5
+ },
+ {
+  "date": "2026-06-18T20:03:01Z",
+  "kind": "author",
+  "peers": [
+   "mkwst@chromium.org",
+   "luhua@microsoft.com",
+   "dmurph@chromium.org"
+  ],
+  "additions": 58,
+  "deletions": 0,
+  "files": 2
+ }
+]

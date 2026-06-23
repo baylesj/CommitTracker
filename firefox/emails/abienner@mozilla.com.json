@@ -1,0 +1,218 @@
+[
+ {
+  "date": "2026-03-04T01:09:37Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 3,
+  "deletions": 3,
+  "files": 1
+ },
+ {
+  "date": "2026-03-05T04:39:56Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 4,
+  "deletions": 4,
+  "files": 2
+ },
+ {
+  "date": "2026-03-05T04:39:31Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 2,
+  "deletions": 5,
+  "files": 1
+ },
+ {
+  "date": "2026-03-17T09:06:08Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-03-24T08:02:47Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-03-26T18:04:26Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 13,
+  "deletions": 13,
+  "files": 3
+ },
+ {
+  "date": "2026-04-02T14:39:52Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 15,
+  "deletions": 4,
+  "files": 2
+ },
+ {
+  "date": "2026-04-06T09:43:57Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 32,
+  "deletions": 3,
+  "files": 3
+ },
+ {
+  "date": "2026-04-08T16:33:05Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 8,
+  "deletions": 6,
+  "files": 4
+ },
+ {
+  "date": "2026-04-10T16:17:45Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 75,
+  "deletions": 9,
+  "files": 5
+ },
+ {
+  "date": "2026-04-15T16:03:10Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 11,
+  "deletions": 9,
+  "files": 6
+ },
+ {
+  "date": "2026-04-17T15:03:11Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-04-16T22:14:51Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 7,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-05-12T08:39:01Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 1,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-05-11T21:53:43Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 171,
+  "deletions": 0,
+  "files": 2
+ },
+ {
+  "date": "2026-05-13T15:56:48Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 37,
+  "deletions": 5,
+  "files": 3
+ },
+ {
+  "date": "2026-05-13T15:55:35Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 38,
+  "deletions": 8,
+  "files": 3
+ },
+ {
+  "date": "2026-05-13T15:55:00Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 12,
+  "deletions": 3,
+  "files": 1
+ },
+ {
+  "date": "2026-05-20T16:15:25Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 24,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-05-28T13:41:44Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 7,
+  "deletions": 7,
+  "files": 5
+ },
+ {
+  "date": "2026-05-28T12:14:29Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 27,
+  "deletions": 33,
+  "files": 2
+ },
+ {
+  "date": "2026-05-28T05:16:57Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 1232,
+  "deletions": 871,
+  "files": 30
+ },
+ {
+  "date": "2026-05-28T05:16:55Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 394,
+  "deletions": 839,
+  "files": 14
+ },
+ {
+  "date": "2026-05-28T05:16:52Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 15,
+  "deletions": 111,
+  "files": 5
+ },
+ {
+  "date": "2026-05-28T05:16:49Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 182,
+  "deletions": 551,
+  "files": 20
+ },
+ {
+  "date": "2026-06-11T08:11:04Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 63,
+  "deletions": 14,
+  "files": 3
+ },
+ {
+  "date": "2026-06-18T11:11:26Z",
+  "kind": "author",
+  "peers": [],
+  "additions": 325,
+  "deletions": 97,
+  "files": 15
+ }
+]

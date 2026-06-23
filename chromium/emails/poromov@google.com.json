@@ -1,0 +1,81 @@
+[
+ {
+  "date": "2026-04-16T00:06:28Z",
+  "kind": "author",
+  "peers": [
+   "thestig@chromium.org"
+  ],
+  "additions": 157,
+  "deletions": 512,
+  "files": 17
+ },
+ {
+  "date": "2026-05-29T22:46:55Z",
+  "kind": "author",
+  "peers": [
+   "zmin@chromium.org"
+  ],
+  "additions": 32,
+  "deletions": 31,
+  "files": 6
+ },
+ {
+  "date": "2026-05-29T16:40:23Z",
+  "kind": "author",
+  "peers": [
+   "fsenra@google.com",
+   "zmin@chromium.org",
+   "gab@chromium.org",
+   "engedy@chromium.org",
+   "anqing@chromium.org"
+  ],
+  "additions": 192,
+  "deletions": 11,
+  "files": 11
+ },
+ {
+  "date": "2026-06-10T15:27:09Z",
+  "kind": "author",
+  "peers": [
+   "aidazolic@chromium.org"
+  ],
+  "additions": 128,
+  "deletions": 19,
+  "files": 4
+ },
+ {
+  "date": "2026-06-19T13:43:03Z",
+  "kind": "author",
+  "peers": [
+   "fahadmansoor@google.com",
+   "edman@chromium.org"
+  ],
+  "additions": 351,
+  "deletions": 55,
+  "files": 15
+ },
+ {
+  "date": "2026-06-22T10:47:00Z",
+  "kind": "author",
+  "peers": [
+   "igorcov@chromium.org",
+   "shaktisahu@chromium.org",
+   "dullweber@chromium.org"
+  ],
+  "additions": 354,
+  "deletions": 0,
+  "files": 14
+ },
+ {
+  "date": "2026-06-22T09:28:29Z",
+  "kind": "author",
+  "peers": [
+   "edman@chromium.org",
+   "blundell@chromium.org",
+   "fahadmansoor@google.com"
+  ],
+  "additions": 242,
+  "deletions": 28,
+  "files": 13
+ }
+]

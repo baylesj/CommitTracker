@@ -1,0 +1,33 @@
+[
+ {
+  "date": "2026-06-17T03:43:14Z",
+  "kind": "author",
+  "peers": [
+   "wfh@chromium.org",
+   "tiborg@chromium.org"
+  ],
+  "additions": 54,
+  "deletions": 23,
+  "files": 7
+ },
+ {
+  "date": "2026-06-20T07:54:18Z",
+  "kind": "author",
+  "peers": [
+   "rtatum@google.com"
+  ],
+  "additions": 12,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-06-20T07:33:19Z",
+  "kind": "author",
+  "peers": [
+   "rtatum@google.com"
+  ],
+  "additions": 94,
+  "deletions": 16,
+  "files": 3
+ }
+]

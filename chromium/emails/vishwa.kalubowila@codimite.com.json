@@ -1,0 +1,50 @@
+[
+ {
+  "date": "2026-06-09T20:07:02Z",
+  "kind": "author",
+  "peers": [
+   "miersh@google.com",
+   "seblalancette@chromium.org",
+   "rsult@google.com",
+   "poromov@chromium.org"
+  ],
+  "additions": 157,
+  "deletions": 26,
+  "files": 19
+ },
+ {
+  "date": "2026-06-18T03:41:16Z",
+  "kind": "author",
+  "peers": [
+   "miersh@google.com",
+   "seblalancette@chromium.org",
+   "gab@chromium.org"
+  ],
+  "additions": 492,
+  "deletions": 0,
+  "files": 7
+ },
+ {
+  "date": "2026-06-19T08:10:52Z",
+  "kind": "author",
+  "peers": [
+   "seblalancette@chromium.org",
+   "miersh@google.com"
+  ],
+  "additions": 549,
+  "deletions": 4,
+  "files": 5
+ },
+ {
+  "date": "2026-06-22T17:10:15Z",
+  "kind": "author",
+  "peers": [
+   "miersh@google.com",
+   "domfc@chromium.org",
+   "antoli@google.com"
+  ],
+  "additions": 792,
+  "deletions": 2,
+  "files": 10
+ }
+]

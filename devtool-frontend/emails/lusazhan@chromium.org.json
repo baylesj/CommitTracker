@@ -1,0 +1,43 @@
+[
+ {
+  "date": "2026-04-08T18:40:57Z",
+  "kind": "author",
+  "peers": [
+   "cjamcl@chromium.org",
+   "paulirish@chromium.org"
+  ],
+  "additions": 5706,
+  "deletions": 1518,
+  "files": 12
+ },
+ {
+  "date": "2026-05-04T20:48:12Z",
+  "kind": "author",
+  "peers": [
+   "paulirish@chromium.org"
+  ],
+  "additions": 9039,
+  "deletions": 6887,
+  "files": 54
+ },
+ {
+  "date": "2026-05-09T00:07:23Z",
+  "kind": "author",
+  "peers": [
+   "paulirish@chromium.org"
+  ],
+  "additions": 22,
+  "deletions": 2,
+  "files": 5
+ },
+ {
+  "date": "2026-05-09T00:06:18Z",
+  "kind": "author",
+  "peers": [
+   "paulirish@chromium.org"
+  ],
+  "additions": 4269,
+  "deletions": 4228,
+  "files": 6
+ }
+]

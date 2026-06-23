@@ -1,0 +1,58 @@
+[
+ {
+  "date": "2026-05-27T20:20:19Z",
+  "kind": "author",
+  "peers": [
+   "musalmaan@chromium.org",
+   "agale@chromium.org",
+   "atharvmaan@chromium.org",
+   "koretadaniel@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-05-28T17:10:05Z",
+  "kind": "author",
+  "peers": [
+   "agale@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-05-29T17:01:45Z",
+  "kind": "author",
+  "peers": [
+   "atharvmaan@chromium.org",
+   "tluk@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-06-09T20:06:16Z",
+  "kind": "author",
+  "peers": [
+   "agale@chromium.org",
+   "emshack@chromium.org"
+  ],
+  "additions": 6,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-06-09T15:39:07Z",
+  "kind": "author",
+  "peers": [
+   "dfried@chromium.org",
+   "dominicaustria@google.com"
+  ],
+  "additions": 93,
+  "deletions": 14,
+  "files": 5
+ }
+]

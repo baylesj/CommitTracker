@@ -1,0 +1,332 @@
+[
+ {
+  "date": "2026-03-05T13:26:20Z",
+  "kind": "author",
+  "peers": [
+   "rakina@chromium.org"
+  ],
+  "additions": 16,
+  "deletions": 16,
+  "files": 6
+ },
+ {
+  "date": "2026-03-10T20:00:21Z",
+  "kind": "author",
+  "peers": [
+   "pkotwicz@chromium.org"
+  ],
+  "additions": 8,
+  "deletions": 12,
+  "files": 3
+ },
+ {
+  "date": "2026-03-10T19:42:26Z",
+  "kind": "author",
+  "peers": [
+   "flackr@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 5,
+  "files": 3
+ },
+ {
+  "date": "2026-03-10T16:55:11Z",
+  "kind": "author",
+  "peers": [
+   "mstensho@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-03-10T16:46:55Z",
+  "kind": "author",
+  "peers": [
+   "alexmos@chromium.org"
+  ],
+  "additions": 2,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-03-11T22:58:57Z",
+  "kind": "author",
+  "peers": [
+   "clamy@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 9,
+  "files": 1
+ },
+ {
+  "date": "2026-03-19T16:09:47Z",
+  "kind": "author",
+  "peers": [
+   "tkent@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 93,
+  "files": 7
+ },
+ {
+  "date": "2026-04-02T21:49:28Z",
+  "kind": "author",
+  "peers": [
+   "carlosil@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 136,
+  "files": 8
+ },
+ {
+  "date": "2026-04-02T21:49:16Z",
+  "kind": "author",
+  "peers": [
+   "carlosil@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 129,
+  "files": 12
+ },
+ {
+  "date": "2026-04-07T19:48:40Z",
+  "kind": "author",
+  "peers": [
+   "carlosil@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 62,
+  "files": 4
+ },
+ {
+  "date": "2026-04-07T19:48:27Z",
+  "kind": "author",
+  "peers": [
+   "carlosil@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 86,
+  "files": 7
+ },
+ {
+  "date": "2026-04-07T19:43:31Z",
+  "kind": "author",
+  "peers": [
+   "carlosil@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 36,
+  "files": 5
+ },
+ {
+  "date": "2026-04-14T22:59:58Z",
+  "kind": "author",
+  "peers": [
+   "ikilpatrick@chromium.org",
+   "mstensho@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-04-16T22:05:30Z",
+  "kind": "author",
+  "peers": [
+   "roraja@microsoft.com",
+   "mstensho@chromium.org",
+   "cbiesinger@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-04-20T14:54:53Z",
+  "kind": "author",
+  "peers": [
+   "lucasradaelli@google.com",
+   "futhark@chromium.org"
+  ],
+  "additions": 4,
+  "deletions": 6,
+  "files": 2
+ },
+ {
+  "date": "2026-05-01T20:23:47Z",
+  "kind": "author",
+  "peers": [
+   "kojii@chromium.org",
+   "pdr@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-05-01T15:35:08Z",
+  "kind": "author",
+  "peers": [
+   "kojii@chromium.org",
+   "pdr@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 4,
+  "files": 2
+ },
+ {
+  "date": "2026-05-05T20:04:40Z",
+  "kind": "author",
+  "peers": [
+   "pdr@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 9,
+  "files": 2
+ },
+ {
+  "date": "2026-05-06T22:36:39Z",
+  "kind": "author",
+  "peers": [
+   "kojii@chromium.org",
+   "cbiesinger@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 9,
+  "files": 1
+ },
+ {
+  "date": "2026-05-07T22:40:17Z",
+  "kind": "author",
+  "peers": [
+   "pdr@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 3,
+  "files": 1
+ },
+ {
+  "date": "2026-05-11T14:58:09Z",
+  "kind": "author",
+  "peers": [
+   "kojii@chromium.org",
+   "futhark@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 12,
+  "files": 1
+ },
+ {
+  "date": "2026-05-12T17:12:46Z",
+  "kind": "author",
+  "peers": [
+   "kojii@chromium.org",
+   "futhark@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 4,
+  "files": 1
+ },
+ {
+  "date": "2026-05-13T23:05:14Z",
+  "kind": "author",
+  "peers": [
+   "futhark@chromium.org"
+  ],
+  "additions": 9,
+  "deletions": 2,
+  "files": 2
+ },
+ {
+  "date": "2026-05-22T20:32:34Z",
+  "kind": "author",
+  "peers": [
+   "cbiesinger@chromium.org",
+   "kojii@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 13,
+  "files": 1
+ },
+ {
+  "date": "2026-05-22T16:36:36Z",
+  "kind": "author",
+  "peers": [
+   "obrufau@igalia.com"
+  ],
+  "additions": 0,
+  "deletions": 0,
+  "files": 6
+ },
+ {
+  "date": "2026-05-22T16:34:44Z",
+  "kind": "author",
+  "peers": [
+   "obrufau@igalia.com"
+  ],
+  "additions": 0,
+  "deletions": 0,
+  "files": 6
+ },
+ {
+  "date": "2026-05-29T15:55:44Z",
+  "kind": "author",
+  "peers": [
+   "dcheng@chromium.org"
+  ],
+  "additions": 4,
+  "deletions": 0,
+  "files": 1
+ },
+ {
+  "date": "2026-06-01T10:27:04Z",
+  "kind": "author",
+  "peers": [
+   "pdr@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-18T15:24:19Z",
+  "kind": "author",
+  "peers": [
+   "futhark@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 2,
+  "files": 1
+ },
+ {
+  "date": "2026-06-18T08:44:56Z",
+  "kind": "author",
+  "peers": [
+   "futhark@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-18T08:43:59Z",
+  "kind": "author",
+  "peers": [
+   "futhark@chromium.org"
+  ],
+  "additions": 0,
+  "deletions": 1,
+  "files": 1
+ },
+ {
+  "date": "2026-06-22T15:56:35Z",
+  "kind": "author",
+  "peers": [
+   "cbiesinger@chromium.org"
+  ],
+  "additions": 1,
+  "deletions": 6,
+  "files": 2
+ }
+]
